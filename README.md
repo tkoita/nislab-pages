@@ -8,4 +8,6 @@
 - 案2 物語型：https://tkoita.github.io/nislab-pages/story2.html
 - 案3 みんなの4年間：https://tkoita.github.io/nislab-pages/story3.html
 
+どの案も，最初の画面は研究室紹介（ロゴと紹介動画）で，開くたびに10種類のデザインから1つがランダムに選ばれます（URLの末尾に `?d=3` のように1〜10を付けると，そのデザインに固定）．
+
 このリポジトリのファイルは，原本（tkoita/movie の labpage，private）から書き出したものです．
