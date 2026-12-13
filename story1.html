@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NISLabの研究 — 案1 納得型</title>
+<meta name="claude:search" content="同志社大学 ネットワーク情報システム研究室（NISLab）の紹介ページに置く「NISLabの研究」の案1 納得型（ばらばら → つなぐ → 動いた → どこから始める？）．見出し「AI社会のOSをつくる。」と4段階のストーリー，研究発表・主な受賞・スタートアップ・主な内定先．">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE  配属前の3回生が「面白そう，ここでやってみたい」と思う1本のストーリー
+   IDEA   AI社会のOSをつくる。— 4段階で納得させ，最後に自分の番が来る
+   PICTURE 大きなアイコンと一枚絵，写真は研究そのもの．段階ごとに色が変わる
+   COLOUR 夜の紺，4つの力の色（緑・青・黄・橙）を段階の色にも使う
+   TYPE   Inter 900＋Noto Sans JP 900，本文18px以上．LAYOUT 1本の縦の流れ，スマホは1列 */
+:root{--bg:#03060f;--ink:#f4f7ff;--sub:#c3cdea;--line:rgba(170,195,255,.22);--card:#0d1a3d;--c1:#3d8bff;--c2:#ff7a2f;--c3:#ffcf3a;--c4:#2fe0a0}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.nb{display:inline-block}
+.in{max-width:1280px;margin:0 auto}
+.gr{background:linear-gradient(90deg,var(--c4),var(--c1) 34%,var(--c3) 67%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* iOS Safari: background-clip:text does not paint inline-block children, so inside .gr keep them inline */
+.gr .nb{display:inline;white-space:nowrap}
+.gr{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.note{color:#8f9cc2;font-size:15px;margin:14px 0 0}
+.ph{position:relative;margin:0;overflow:hidden;background:#0b2350}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;font:700 15px/1.4 "Noto Sans JP",sans-serif;color:#fff;background:linear-gradient(transparent,rgba(3,6,15,.9))}
+.you{margin:0;padding:10px 12px;border-radius:12px;background:rgba(255,207,58,.1);border:1px solid rgba(255,207,58,.35);font-size:17px;line-height:1.55}
+.you i{display:block;font-style:normal;font:900 14px "Noto Sans JP",sans-serif;color:var(--c3);letter-spacing:.06em;margin-bottom:2px}
+
+/* page header and option labels */
+.top{max-width:1280px;margin:0 auto;padding:clamp(28px,5vw,56px) max(4vw,16px) 0;text-align:center}
+.top img{width:64px;margin:0 auto}
+.top h1{font:900 clamp(24px,3.6vw,40px)/1.3 "Noto Sans JP",sans-serif;margin:12px 0 0}
+.top p{color:var(--sub);margin:10px auto 0;max-width:44em;font-size:17px}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.jump a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:980px;padding:10px 18px;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+.lab{max-width:1280px;margin:0 auto;padding:clamp(56px,7vw,96px) max(4vw,16px) 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;border-top:1px solid var(--line)}
+.lab b{font:900 clamp(21px,2.4vw,28px)/1.35 "Noto Sans JP",sans-serif}
+.lab span{color:var(--sub);font-size:16px}
+
+/* hero = the 「AI社会のOSをつくる。」 block, now a map of the 4 stages */
+.hero{position:relative;overflow:hidden;padding:clamp(36px,5.5vw,84px) max(4vw,16px) clamp(30px,4vw,56px);background:radial-gradient(ellipse at 80% 0%,#16306b,#03060f 62%)}
+.hg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 48px;align-items:end}
+@media(min-width:980px){.hg{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.kw{display:inline-flex;align-items:center;gap:10px;font:800 15px/1 "Inter",sans-serif;letter-spacing:.18em;color:var(--sub)}
+.kw i{font-style:normal;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:980px;padding:8px 16px;font:900 16px "Noto Sans JP",sans-serif;letter-spacing:.04em}
+.h{font:900 clamp(46px,7.6vw,112px)/1.06 "Noto Sans JP",sans-serif;margin:16px 0 0;letter-spacing:-.01em}
+.lead{color:#dbe3f8;font-size:clamp(18px,1.75vw,23px);line-height:1.8;margin:0}
+.eq{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:16px;padding:12px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid var(--line);font:900 clamp(18px,1.7vw,22px) "Noto Sans JP",sans-serif}
+.eq em{font-style:normal;color:var(--sub)}
+.steps4{list-style:none;margin:clamp(26px,3.5vw,44px) 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;position:relative}
+@media(min-width:900px){.steps4{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .steps4::before{content:"";position:absolute;left:5%;right:5%;top:38px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--c4),var(--c1),var(--c3),var(--c2));opacity:.55}}
+.steps4 a{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-items:center;text-decoration:none;color:var(--ink);padding:14px 16px;border-radius:20px;background:rgba(10,20,52,.86);border:2px solid color-mix(in srgb,var(--k) 55%,transparent);transition:transform .25s,background .25s,box-shadow .25s;min-height:44px}
+@media(min-width:900px){.steps4 a{grid-template-columns:minmax(0,1fr);text-align:left;padding:16px 18px 18px}}
+.steps4 a:hover,.steps4 li.cur a{transform:translateY(-3px);background:color-mix(in srgb,var(--k) 20%,#0a1434);box-shadow:0 0 28px color-mix(in srgb,var(--k) 35%,transparent)}
+.steps4 .sn{grid-row:span 2;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--k);color:#06102a;font:900 22px "Inter",sans-serif}
+@media(min-width:900px){.steps4 .sn{grid-row:auto;margin-bottom:10px;width:46px;height:46px;font-size:19px}}
+.steps4 .st{font:900 clamp(22px,2.1vw,28px)/1.2 "Noto Sans JP",sans-serif;color:var(--k)}
+.steps4 .ss{font-size:16px;color:#dbe3f8;line-height:1.5;margin-top:2px}
+.steps4 a:focus-visible{outline:3px solid var(--c3);outline-offset:3px}
+
+/* stage */
+.stage{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) max(4vw,16px)}
+.stage::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--k),transparent);opacity:.6}
+.sthd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px clamp(14px,2vw,26px);align-items:start;margin-bottom:clamp(22px,3vw,40px)}
+.sthd .n{font:900 clamp(56px,8.4vw,124px)/.86 "Inter",sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--k);text-shadow:0 0 40px color-mix(in srgb,var(--k) 35%,transparent)}
+.sthd h3{margin:0;font:900 clamp(32px,4.6vw,64px)/1.15 "Noto Sans JP",sans-serif}
+.sthd p{margin:12px 0 0;font-size:clamp(18px,1.7vw,22px);line-height:1.75;color:#dbe3f8;max-width:46em}
+@media(max-width:560px){.sthd{grid-template-columns:minmax(0,1fr)}.sthd .n{font-size:56px}}
+.js .rvs .in>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.js .rvs.shown .in>*{opacity:1;transform:none}
+.js .rvs.shown .in>*:nth-child(2){transition-delay:.12s}.js .rvs.shown .in>*:nth-child(3){transition-delay:.22s}
+
+/* four forces */
+.f4{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px}
+@media(min-width:620px){.f4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.f4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ft{position:relative;border-radius:24px;padding:clamp(16px,1.8vw,22px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,#0a1430),#0a1430 75%);border:2px solid color-mix(in srgb,var(--c) 70%,transparent);transition:filter .8s,opacity .8s,transform .8s}
+@media(min-width:1040px){.ft{grid-template-columns:minmax(0,1fr)}}
+.fi{width:clamp(76px,7.6vw,104px);filter:drop-shadow(0 8px 18px color-mix(in srgb,var(--c) 45%,transparent))}
+.fx b{display:block;font:900 clamp(24px,2.3vw,30px)/1.1 "Inter",sans-serif;color:var(--c)}
+.fx strong{display:block;font:900 clamp(22px,2.1vw,27px)/1.3 "Noto Sans JP",sans-serif;margin-top:4px}
+.fx p{margin:8px 0 0;font-size:17.5px;line-height:1.6;color:#e2e8fa}
+.f4.off .ft{filter:grayscale(1) brightness(.85);border-style:dashed;border-color:rgba(200,210,235,.35);background:#0b1124;transform:rotate(var(--r))}
+.f4.off .ft::after{content:"つながっていない";position:absolute;right:12px;top:12px;font:900 13px "Noto Sans JP",sans-serif;color:#cfd6ea;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.3);border-radius:980px;padding:3px 10px}
+@media(max-width:560px){.f4.off .ft{transform:none}}
+.f4.compact .fx p{font-size:16.5px}
+.go{display:inline-block;margin-top:12px;font:900 16px "Noto Sans JP",sans-serif;color:var(--c)}
+.f4.you .ft{cursor:default}
+.f4.you .ft:hover{transform:translateY(-4px);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
+.punch{margin:clamp(24px,3vw,38px) 0 0;text-align:center;font:900 clamp(26px,3.6vw,48px)/1.4 "Noto Sans JP",sans-serif}
+
+/* OS band and connectors */
+.conn{display:block;width:100%;height:70px;margin-top:6px}
+.conn .base{fill:none;stroke:rgba(200,215,255,.22);stroke-width:3;vector-effect:non-scaling-stroke}
+.conn .flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:3 16;vector-effect:non-scaling-stroke;animation:dn 1s linear infinite}
+@keyframes dn{to{stroke-dashoffset:-38}}
+.mobArrow{display:none;text-align:center;color:var(--sub);font:900 17px "Noto Sans JP",sans-serif;padding:12px 0}
+@media(max-width:1039px){.conn{display:none}.mobArrow{display:block}}
+.kern{position:relative;border-radius:26px;padding:clamp(16px,2.2vw,26px);display:grid;grid-template-columns:minmax(0,1fr);gap:14px 26px;align-items:center;background:linear-gradient(100deg,rgba(47,224,160,.3),rgba(61,139,255,.32) 35%,rgba(255,207,58,.24) 65%,rgba(255,122,47,.28));border:2px solid rgba(255,255,255,.45);box-shadow:0 0 60px rgba(120,170,255,.3);overflow:hidden}
+@media(min-width:900px){.kern{grid-template-columns:minmax(0,.85fr) minmax(0,2fr)}}
+.kern::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 4s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{55%,100%{transform:translateX(100%)}}
+.kn{display:flex;align-items:center;gap:14px}
+.kn img{width:clamp(60px,6.4vw,84px)}
+.kn b{display:block;font:900 clamp(28px,3vw,40px)/1.1 "Noto Sans JP",sans-serif}
+.kn span{display:block;font:900 clamp(18px,1.8vw,23px) "Noto Sans JP",sans-serif}
+.verbs{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:600px){.verbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.verbs div{border-radius:16px;padding:12px 14px;background:rgba(3,6,15,.55);border:1px solid rgba(255,255,255,.2)}
+.verbs b{display:block;font:900 clamp(24px,2.4vw,31px) "Noto Sans JP",sans-serif}
+.verbs span{font-size:17px;color:#e2e8fa;line-height:1.5}
+
+/* PC analogy */
+.ana{display:grid;gap:10px;margin-bottom:8px}
+.anr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.anr.hi{background:linear-gradient(100deg,rgba(47,224,160,.14),rgba(61,139,255,.16));border-color:rgba(255,255,255,.4)}
+.anl{flex:none;width:5.2em;font:900 clamp(17px,1.6vw,20px) "Noto Sans JP",sans-serif;color:var(--sub)}
+.anr.hi .anl{color:#fff}
+.anp{font:800 clamp(17px,1.6vw,21px) "Noto Sans JP","Inter",sans-serif;padding:6px 14px;border-radius:12px;background:rgba(255,255,255,.08)}
+.anp.os{background:#fff;color:#06102a}
+.anp.os small{font-size:.8em;margin-left:4px}
+.ana_{color:var(--sub);font-weight:900}
+
+/* flood scene */
+.scene{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8);margin-bottom:16px}
+.scene svg{display:block;width:100%;height:auto}
+.chipS{position:absolute;z-index:2;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;padding:5px 15px 5px 5px;border-radius:980px;background:rgba(3,8,24,.85);border:2px solid var(--c);font:900 clamp(13px,1.45vw,19px) "Noto Sans JP",sans-serif;white-space:nowrap;box-shadow:0 0 18px color-mix(in srgb,var(--c) 50%,transparent)}
+.chipS img{width:clamp(26px,3.3vw,44px)}
+.chipS em{font-style:normal;color:var(--c);font-family:Inter,sans-serif;margin-right:6px}
+@media(max-width:560px){.chipS{gap:4px;padding:3px 8px 3px 3px;border-width:1.5px}.chipS span{display:none}}
+.qmark{position:absolute;z-index:2;transform:translate(-50%,-50%);font:900 clamp(30px,5vw,64px) "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 0 22px rgba(255,255,255,.7);animation:qm 2.4s ease-in-out infinite}
+@keyframes qm{50%{transform:translate(-50%,-62%);opacity:.55}}
+.scene[data-scene=night] .k-drone,.scene[data-scene=night] .k-cloud,.scene[data-scene=night] .k-ai,.scene[data-scene=night] .k-crowd,.scene[data-scene=night] .k-ring{display:none}
+.scene[data-scene=sky] .k-ai,.scene[data-scene=sky] .k-crowd,.scene[data-scene=sky] .k-rain,.scene[data-scene=sky] .k-glow{display:none}
+.scene[data-scene=all] .k-rain,.scene[data-scene=all] .k-glow{display:none}
+.sv .ring{fill:none;stroke:#2fe0a0;stroke-width:3;animation:ping 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{from{opacity:1;transform:scale(.3)}to{opacity:0;transform:scale(1.9)}}
+.sv .dash{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:4 14;animation:dsh 1s linear infinite}
+@keyframes dsh{to{stroke-dashoffset:-36}}
+.sv .bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.sv .cone{animation:sway 4s ease-in-out infinite;transform-box:view-box}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.sv .heat rect{animation:ht 2.4s ease-in-out infinite}
+@keyframes ht{50%{opacity:.15}}
+.sv .heat2 rect{animation:ht2 2.4s ease-in-out infinite}
+@keyframes ht2{50%{opacity:.55}}
+.sv .wave{animation:wv 6s linear infinite}
+@keyframes wv{to{transform:translateX(-200px)}}
+.sv .walk{animation:walk 5s ease-in-out infinite}
+@keyframes walk{50%{transform:translateX(-14px)}}
+.sv .wing{animation:wing 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:20% 90%}
+@keyframes wing{50%{transform:rotate(-28deg)}}
+.sv .rot{animation:rot .25s linear infinite}
+@keyframes rot{50%{opacity:.35}}
+.sv .tgt{animation:tg 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tg{50%{transform:scale(1.15)}}
+.sv .rain line{animation:rain .8s linear infinite}
+@keyframes rain{to{transform:translate(-18px,60px)}}
+.sv .glow{animation:gl 1.6s ease-in-out infinite}
+@keyframes gl{50%{opacity:.25}}
+
+.result{margin-top:16px;border-radius:24px;padding:clamp(18px,2.6vw,30px);display:grid;grid-template-columns:minmax(0,1fr);gap:10px 30px;align-items:center;background:linear-gradient(100deg,rgba(47,224,160,.22),rgba(61,139,255,.2));border:1px solid rgba(47,224,160,.5)}
+@media(min-width:900px){.result{grid-template-columns:auto minmax(0,1fr)}}
+.result .big{font:900 clamp(44px,7.4vw,104px)/1 "Inter",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.result .big s{color:var(--sub);text-decoration-thickness:5px;font-size:.52em}
+.result .big .arr{font-size:.5em;margin:0 .15em;color:var(--sub)}
+.result .big b{background:linear-gradient(90deg,var(--c4),var(--c1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.result .big small{font:900 .4em "Noto Sans JP",sans-serif}
+.result p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.65}
+
+/* proofs (S1-03) */
+.proofs{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+@media(min-width:820px){.proofs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pf{border-radius:22px;overflow:hidden;background:var(--card);border:2px solid color-mix(in srgb,var(--c) 60%,transparent);display:grid;grid-template-columns:minmax(0,1fr)}
+.pf .ph{aspect-ratio:16/10}
+@media(min-width:1100px){.pf{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.pf .ph{aspect-ratio:auto;height:100%;min-height:240px}}
+.pt{padding:16px 18px}
+.pd{display:inline-block;font:900 15px "Noto Sans JP",sans-serif;color:#06102a;background:var(--c);border-radius:980px;padding:4px 12px}
+.pt b{display:block;font:900 clamp(44px,5vw,66px)/1.05 "Inter",sans-serif;color:var(--c);margin-top:8px}
+.pt p{margin:6px 0 0;font-size:17px;line-height:1.6}
+
+/* duo cards (S2) */
+.duo{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:860px){.duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;border-radius:22px;padding:clamp(16px,2vw,22px);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 24%,#0a1430),#0a1430 75%);border:2px solid color-mix(in srgb,var(--c) 65%,transparent)}
+.di{width:clamp(72px,7vw,96px)}
+.dc b{display:block;font:900 clamp(24px,2.4vw,30px)/1.25 "Noto Sans JP","Inter",sans-serif;color:var(--c)}
+.dc p{margin:8px 0 0;font-size:18px;line-height:1.65}
+.dc .ph.sm,.dc .ill{margin-top:12px;border-radius:12px;aspect-ratio:16/9;position:relative;overflow:hidden;background:#0b2350}
+.dc .ill svg{position:absolute;inset:0;width:100%;height:100%}
+.dc .ill .cap{position:absolute;left:10px;bottom:8px;font:700 15px "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 1px 6px #000}
+.tell{max-width:52em}
+.tell .big1{font:900 clamp(26px,3.4vw,44px)/1.4 "Noto Sans JP",sans-serif;margin:6px 0 8px}
+.tell p{font-size:clamp(18px,1.7vw,21px);margin:0}
+
+/* tower (S2-04) */
+.tower2{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start;margin-bottom:22px}
+@media(min-width:1000px){.tower2{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.tw{display:grid;gap:4px}
+.twr{display:grid;grid-template-columns:minmax(130px,230px) minmax(0,1fr);align-items:center;gap:14px}
+@media(max-width:560px){.twt img{display:none}.twr{grid-template-columns:140px minmax(0,1fr)}}
+.slab{filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+.slab svg{display:block;width:100%;height:auto}
+.slab .gl{animation:glow 5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes glow{0%,12%,100%{opacity:0}5%{opacity:.85}}
+.twt{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.twt img{width:clamp(52px,5vw,68px)}
+.twt b{font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.twt em{font-style:normal;font:900 18px Inter;color:var(--c)}
+.twq{margin:0 0 12px;font:900 clamp(22px,2.2vw,28px) "Noto Sans JP",sans-serif}
+
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:700px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.proj{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.proj.mini{grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.proj.mini{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.proj.mini{grid-template-columns:minmax(0,1fr)}.proj.mini .pj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.proj.mini .pj .ph,.proj.mini .pj .ill{aspect-ratio:auto;height:100%;min-height:200px}}
+.pj{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.pj:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.45)}
+.pj .ph,.pj .ill{aspect-ratio:16/10}
+.pj .ill{position:relative;background:#0b2350}
+.pj .ill svg{position:absolute;inset:0;width:100%;height:100%}
+.pj .ill .cap{position:absolute;left:12px;bottom:9px;font:700 15px "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 1px 6px #000}
+.pj .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pj h4{margin:0;font:900 clamp(24px,2.3vw,30px)/1.25 "Noto Sans JP",sans-serif}
+.pj .uses{display:flex;gap:6px}.pj .uses img{width:36px;height:36px}
+.pj .you{margin-top:auto}
+.pj .out{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.pj .out b{font:900 clamp(26px,2.6vw,34px) "Inter","Noto Sans JP",sans-serif;color:var(--hl)}
+.pj .out span{font-size:16px;color:var(--sub)}
+
+/* S3 */
+.os3{margin-bottom:18px}
+.learn{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);margin-top:18px}
+@media(min-width:820px){.learn{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.learn .ph{aspect-ratio:16/9;height:100%}
+.learn .lt{padding:clamp(18px,2.4vw,30px);display:flex;flex-direction:column;justify-content:center}
+.learn b{font:900 clamp(26px,2.8vw,36px) "Noto Sans JP",sans-serif}
+.learn p{margin:8px 0 0;font-size:18px;line-height:1.7}
+.rwide{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:960px){.rwide{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
+.rph{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:620px){.rph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rph .ph{border-radius:18px;aspect-ratio:4/3}
+.rtx{display:flex;flex-direction:column;gap:14px}
+.award{margin:0;padding:12px 14px;border-radius:14px;background:rgba(255,207,58,.1);border:1px solid rgba(255,207,58,.35);font-size:16.5px;line-height:1.6}
+.award b{display:inline-block;margin-right:8px;font:900 15px "Noto Sans JP",sans-serif;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 10px}
+.blk.full .cos{gap:18px}
+
+/* その先に */
+.pathH{margin:0 0 16px;font:900 clamp(28px,3vw,40px) "Noto Sans JP",sans-serif}
+.path{margin-top:26px}
+
+/* 研究発表：12/13の新着と，学会の写真 */
+.newc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 14px;align-items:center;padding:12px;border-radius:18px;background:linear-gradient(110deg,rgba(255,207,58,.22),rgba(255,122,47,.16));border:2px solid rgba(255,207,58,.6);box-shadow:0 0 26px rgba(255,207,58,.18)}
+.nd{display:grid;justify-items:center;align-content:center;min-width:86px;padding:8px 10px;border-radius:14px;background:#fff;color:#06102a;line-height:1.05}
+.nd b{font:900 30px "Inter",sans-serif;letter-spacing:-.02em}
+.nd small{font:800 13px "Inter","Noto Sans JP",sans-serif;color:#4a5578}
+.nt b{display:block;font:900 clamp(20px,1.9vw,24px)/1.35 "Noto Sans JP",sans-serif}
+.nt>span:last-child{display:block;font-size:15.5px;color:#e6ebfa;margin-top:2px}
+.nw{display:inline-block;font:900 13px "Inter",sans-serif;letter-spacing:.1em;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 10px;margin-bottom:4px;animation:nwp 1.8s ease-in-out infinite}
+@keyframes nwp{50%{box-shadow:0 0 0 6px rgba(255,207,58,.25)}}
+.cgh{margin:4px 0 0;font:900 18px "Noto Sans JP",sans-serif}
+.cgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cg{position:relative;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#0b2350}
+.cg img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cg:hover img{transform:scale(1.05)}
+.cg .dt{position:absolute;left:8px;top:8px;font:900 13px "Inter",sans-serif;color:#06102a;background:rgba(255,255,255,.92);border-radius:8px;padding:2px 8px}
+.cg figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 9px 7px;background:linear-gradient(transparent,rgba(3,6,15,.92));line-height:1.35}
+.cg figcaption b{display:block;font:900 14px "Noto Sans JP",sans-serif;color:#fff}
+.cg figcaption span{display:block;font:700 14px "Noto Sans JP",sans-serif;color:#ffd77a}
+.cgal.wide{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.cgal.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.cgal.wide{grid-template-columns:repeat(4,minmax(0,1fr))}.cgal.wide .cg:first-child{grid-column:span 2;grid-row:span 2}}
+.cgal.wide .cg figcaption b{font-size:15px}.cgal.wide .cg figcaption span{font-size:15px}
+@media(min-width:1100px){.cgal.wide .cg:first-child figcaption b,.cgal.wide .cg:first-child figcaption span{font-size:19px}.cgal.wide .cg:first-child .dt{font-size:16px}}
+.rtop{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:16px;align-items:stretch}
+@media(min-width:960px){.rtop{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}}
+.rtop .newc .nd b{font-size:36px}
+.rtop .award{display:flex;align-items:center}
+.cg figcaption .s{display:none}
+.cgal.n6 .cg figcaption .l{display:none}.cgal.n6 .cg figcaption .s{display:block}
+@media(max-width:759px){.cgal.wide .cg figcaption .l{display:none}.cgal.wide .cg figcaption .s{display:block}}
+
+/* これまでの発表（PCだけ：研究発表の列の下の空きに） */
+.hist{display:none;margin-top:2px}
+@media(min-width:1080px){.blk.res .hist{display:block;flex:1 1 0;min-height:0;overflow:hidden}}
+.yr{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.yh{display:flex;align-items:baseline;gap:4px;margin-bottom:8px}
+.yh b{font:900 30px/1 "Inter",sans-serif;background:linear-gradient(90deg,var(--c3),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.yh span{font:900 15px "Noto Sans JP",sans-serif;color:var(--sub)}
+.ytiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.ht{position:relative;margin:0;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#0b2350}
+.ht img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.ht figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 5px;background:linear-gradient(transparent,rgba(3,6,15,.92));line-height:1.25}
+.ht figcaption b{display:block;font:900 14px "Noto Sans JP",sans-serif;color:#fff}
+.ht figcaption span{display:block;font:800 13px "Noto Sans JP",sans-serif;color:#ffd77a}
+.ynote{margin:6px 0 0;font-size:14px;line-height:1.55;color:#dbe3f8}
+
+/* 主な受賞 */
+.awards{margin-top:16px}
+.awHd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.awHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.awLg{display:flex;flex-wrap:wrap;gap:6px 12px;margin-left:auto}
+.awLg span{display:inline-flex;align-items:center;gap:5px;font:900 14px "Inter",sans-serif;color:#dbe3f8}
+.awLg img{width:24px;height:24px}
+.icup{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:14px 16px;border-radius:16px;background:linear-gradient(100deg,rgba(61,139,255,.26),rgba(47,224,160,.18));border:1px solid rgba(120,180,255,.5)}
+.ict{font:900 14px "Inter",sans-serif;letter-spacing:.06em;color:#06102a;background:#fff;border-radius:980px;padding:3px 12px}
+.icup b{font:900 clamp(20px,2vw,26px)/1.3 "Noto Sans JP",sans-serif}
+.icy{font:800 16px "Noto Sans JP","Inter",sans-serif;color:#cfe0ff}
+.awg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:760px){.awg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1180px){.awg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.awc{position:relative;border-radius:16px;padding:12px 14px 14px;background:linear-gradient(160deg,rgba(255,207,58,.16),rgba(10,20,52,.9) 60%);border:1px solid rgba(255,207,58,.4);display:flex;flex-direction:column;gap:4px;transition:transform .3s}
+.awc:hover{transform:translateY(-3px)}
+.awt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-bottom:2px}
+.md{width:40px;height:40px;flex:none;filter:drop-shadow(0 4px 8px rgba(255,190,40,.35))}
+.awy{flex:none;font:900 15px "Inter",sans-serif;color:#dbe3f8}
+.aww{flex:none;white-space:nowrap;margin-left:auto;font:900 13px "Inter","Noto Sans JP",sans-serif;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 9px}
+.awc b{font:900 clamp(17px,1.5vw,20px)/1.35 "Noto Sans JP",sans-serif}
+.awc small{font:700 14px/1.45 "Noto Sans JP",sans-serif;color:#cfd8f2}
+.awc p{margin:2px 0 0;font-size:15px;line-height:1.5;color:#ffe39a}
+@media(max-width:420px){.awc{padding:10px}.md{width:34px;height:34px}.awc b{font-size:16px}}
+.awf{flex:none;margin-left:auto;display:inline-flex;gap:4px}
+.awf img{width:30px;height:30px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+@media(max-width:420px){.awf img{width:26px;height:26px}}
+.path{margin-top:22px;border-radius:28px;padding:clamp(16px,2.6vw,32px);background:linear-gradient(120deg,#14295d,#0b1736);border:1px solid var(--line)}
+.path>h3{margin:0 0 16px;font:900 clamp(28px,3vw,40px) "Noto Sans JP",sans-serif}
+.tagP{font-style:normal;display:inline-block;font:900 15px "Noto Sans JP",sans-serif;letter-spacing:.08em;color:#06102a;background:var(--c);border-radius:980px;padding:5px 14px}
+.row1{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:1080px){.row1{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+.blk{border-radius:22px;padding:clamp(14px,1.8vw,20px);background:rgba(255,255,255,.06);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.blk .ph{border-radius:14px;aspect-ratio:4/3}
+/* research */
+.rsum b{display:block;font:900 clamp(30px,3vw,40px)/1.15 "Inter","Noto Sans JP",sans-serif}
+.rsum span{color:var(--sub);font-size:15px}
+.rnum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rnum div{border-radius:16px;padding:10px 14px;background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 55%,transparent)}
+.rnum small{display:block;font:900 16px "Noto Sans JP",sans-serif}
+.rnum b{font:900 clamp(40px,4.4vw,58px)/1 "Inter",sans-serif;color:var(--c)}
+.rnum b i{font:900 20px "Noto Sans JP",sans-serif;font-style:normal;color:var(--ink);margin-left:3px}
+.venues{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:16px}
+.venues li{display:flex;gap:8px;align-items:baseline}.venues li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--c3);transform:translateY(-2px)}
+.venues em{font-style:normal;color:var(--sub)}
+/* startups */
+.suHd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.suHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.cos{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:720px){.cos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.co{border-radius:20px;overflow:hidden;background:#0a1534;border:2px solid var(--k);display:flex;flex-direction:column}
+.coTop{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(100deg,color-mix(in srgb,var(--k) 30%,#0a1534),#0a1534)}
+.logoChip{flex:none;height:54px;min-width:54px;padding:6px 10px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.logoChip img{max-height:42px;width:auto;max-width:118px}
+@media(max-width:560px){.coTop{flex-direction:column;align-items:flex-start;gap:8px}.link2 .ar{display:none}}
+.coTop b{display:block;font:900 clamp(20px,1.9vw,24px)/1.25 "Noto Sans JP",sans-serif}
+.coTop small{display:block;color:#dfe6fb;font-size:15px}
+.coPh{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px;background:#0a1534}
+.coPh .ph{aspect-ratio:auto;height:100%;min-height:150px;border-radius:0}
+.coPh .ph.tall{grid-row:span 2;min-height:230px}
+.coPh .ph img{object-position:center 30%}
+.coPh.two{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+.coPh.two .ph{min-height:0;aspect-ratio:16/8}
+.coPh .ph.scr img{object-fit:contain;object-position:center;padding:6px 6px 30px}
+.coBd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.coBd .what{margin:0;font:700 17px/1.6 "Noto Sans JP",sans-serif}
+.coBd .what em{font-style:normal;color:var(--k);font-weight:900}
+.facts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.facts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;font-size:16px;line-height:1.5;color:#dfe6fb}
+.facts li b{font:900 clamp(18px,1.7vw,22px) "Inter","Noto Sans JP",sans-serif;color:#fff;white-space:nowrap}
+.facts li b.num{color:var(--k)}
+.roles{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:4px}
+.roles i{font-style:normal;font:900 14px "Noto Sans JP",sans-serif;color:var(--c3);margin-right:4px}
+.roles span{font:800 15px "Noto Sans JP",sans-serif;padding:5px 11px;border-radius:980px;background:color-mix(in srgb,var(--k) 24%,transparent);border:1px solid color-mix(in srgb,var(--k) 60%,transparent)}
+.link2{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.35);font:900 clamp(16px,1.6vw,19px)/1.5 "Noto Sans JP",sans-serif;text-align:center}
+.link2 .m{color:#2fd3c0}.link2 .a{color:#5fd36a}
+.link2 .ar{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+/* jobs */
+.jobs{margin-top:16px}
+.jobsHd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.jobsHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.jobsHd span{color:var(--sub);font-size:15px}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:600px){.cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.cgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.cgrid span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font:900 clamp(16px,1.5vw,19px)/1.3 "Noto Sans JP","Inter",sans-serif;transition:opacity .5s,transform .5s;transition-delay:calc(var(--i)*40ms)}
+.jobs.pre:not(.vis) .cgrid span{opacity:0;transform:translateY(10px)}
+.cta{margin-top:22px;text-align:center;font:900 clamp(24px,3vw,40px)/1.4 "Noto Sans JP",sans-serif}
+
+.which{display:flex;justify-content:center;align-items:center;gap:10px;padding:14px 16px 0;margin:0;color:var(--sub);font:800 15px "Noto Sans JP",sans-serif}
+.which img{width:28px}
+.which b{color:#06102a;background:#fff;border-radius:980px;padding:3px 12px;font-weight:900}
+.foot{text-align:center;color:#8f9cc2;font-size:15px;margin:36px 16px 48px}
+</style>
+</head>
+<body>
+<p class="which"><img src="assets/emblem.png" alt=""><b>案1 納得型</b><a href="index.html" style="color:var(--sub);text-decoration:underline;text-underline-offset:3px">「NISLabの研究」3案の一覧</a></p>
+<section class="hero" id="s1-0"><div class="in">
+  <div class="hg">
+    <div><div class="kw">NISLabの研究 <i>分散システム</i></div>
+      <h2 class="h"><span class="nb">AI社会の</span><br><span class="gr"><span class="nb">OSを</span><span class="nb">つくる。</span></span></h2></div>
+    <div><p class="lead">計算機・人・AI・センサー．ばらばらの力を1つにまとめて動かす仕組みが「AI社会のOS」＝分散システム．それが社会の何を変えるのか，4つのステップで．</p><div class="eq">AI社会のOS <em>＝</em> 分散システム</div></div>
+  </div>
+  <ol class="steps4" data-story="s1"><li style="--k:#2fe0a0"><a href="#s1-1"><span class="sn">01</span><span class="st">ばらばら</span><span class="ss">1つの力では，課題は解けない</span></a></li><li style="--k:#3d8bff"><a href="#s1-2"><span class="sn">02</span><span class="st">つなぐ</span><span class="ss">4つの力を，1つのOSに</span></a></li><li style="--k:#ffcf3a"><a href="#s1-3"><span class="sn">03</span><span class="st">動いた</span><span class="ss">OSの上で，研究が結果を出した</span></a></li><li style="--k:#ff7a2f"><a href="#s1-4"><span class="sn">04</span><span class="st">みんながつくる</span><span class="ss">次の研究は，みんなの番</span></a></li></ol>
+</div></section><section class="stage rvs" id="s1-1" style="--k:#2fe0a0;background:radial-gradient(ellipse at 50% 0%,#1a1f3a,#03060f 65%)"><div class="in">
+  <div class="sthd"><span class="n">01</span><div><h3><span class="nb">ばらばらでは，</span><span class="nb">解けない。</span></h3><p>洪水で，屋根の上に人が取り残された．どこにいる？ 力はそろっているのに，ばらばらのままでは届かない．</p></div></div>
+  <div class="scene" data-scene="night" role="img" aria-label="洪水の町の絵（イメージ）"><div class="qmark" style="left:61%;top:30%">？</div><div class="qmark" style="left:37%;top:38%;animation-delay:-1s">？</div></div><div class="f4 off"><div class="ft" style="--c:#2fe0a0;--r:-2.5deg">
+      <img class="fi" src="assets/icon_iot.svg" alt=""><div class="fx"><b>IoT</b><strong>センサー</strong><p>電波は拾える．でも，データは手元に残るだけ</p></div></div><div class="ft" style="--c:#3d8bff;--r:1.8deg">
+      <img class="fi" src="assets/icon_cloud.svg" alt=""><div class="fx"><b>CLOUD</b><strong>計算機</strong><p>計算する力はある．でも，現場のデータが届かない</p></div></div><div class="ft" style="--c:#ffcf3a;--r:-1.4deg">
+      <img class="fi" src="assets/icon_ai.svg" alt=""><div class="fx"><b>AI</b><strong>AIモデル</strong><p>考える力はある．でも，学ぶデータも計算機も足りない</p></div></div><div class="ft" style="--c:#ff7a2f;--r:2.4deg">
+      <img class="fi" src="assets/icon_crowd.svg" alt=""><div class="fx"><b>CROWD</b><strong>人</strong><p>人の知恵はある．でも，システムに届かない</p></div></div></div><p class="punch"><span class="nb">足りないのは，力ではなく</span><span class="nb gr">「つなぐ仕組み」。</span></p>
+</div></section><section class="stage rvs" id="s1-2" style="--k:#3d8bff;background:radial-gradient(ellipse at 50% 30%,#16306b,#03060f 65%)"><div class="in">
+  <div class="sthd"><span class="n">02</span><div><h3><span class="nb">4つの力を，</span><span class="nb">1つのOSに。</span></h3><p>パソコンのOSが，CPU・メモリ・ディスクをまとめてソフトを動かすように．AI社会のOSは，4つの力をまとめて研究を動かす．</p></div></div>
+  <div class="ana">
+      <div class="anr"><span class="anl">パソコン</span><span class="anp">CPU・メモリ・ディスク</span><span class="ana_">→</span><span class="anp os">OS</span><span class="ana_">→</span><span class="anp">ソフトが動く</span></div>
+      <div class="anr hi"><span class="anl">AI社会</span><span class="anp">IoT・CLOUD・AI・CROWD</span><span class="ana_">→</span><span class="anp os">AI社会のOS<small>＝分散システム</small></span><span class="ana_">→</span><span class="anp">研究が動く</span></div>
+    </div><div class="f4 on"><div class="ft" style="--c:#2fe0a0;--r:-2.5deg">
+      <img class="fi" src="assets/icon_iot.svg" alt=""><div class="fx"><b>IoT</b><strong>とらえる</strong><p>ドローンやセンサーで，現実の世界をデータにする</p></div></div><div class="ft" style="--c:#3d8bff;--r:1.8deg">
+      <img class="fi" src="assets/icon_cloud.svg" alt=""><div class="fx"><b>CLOUD</b><strong>計算する</strong><p>集まったデータを，クラウドで安く速く計算する</p></div></div><div class="ft" style="--c:#ffcf3a;--r:-1.4deg">
+      <img class="fi" src="assets/icon_ai.svg" alt=""><div class="fx"><b>AI</b><strong>考える</strong><p>データから，人のいる場所や危険を推定する</p></div></div><div class="ft" style="--c:#ff7a2f;--r:2.4deg">
+      <img class="fi" src="assets/icon_crowd.svg" alt=""><div class="fx"><b>CROWD</b><strong>人の知恵を集める</strong><p>AIだけでは決められないことを，多くの人の力で解く</p></div></div></div><svg class="conn" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path class="base" d="M150 0 C150 40 600 30 600 70"/><path class="base" d="M450 0 C450 40 600 30 600 70"/><path class="base" d="M750 0 C750 40 600 30 600 70"/><path class="base" d="M1050 0 C1050 40 600 30 600 70"/><path class="flow" stroke="#2fe0a0" style="animation-delay:-0.00s" d="M150 0 C150 40 600 30 600 70"/><path class="flow" stroke="#3d8bff" style="animation-delay:-0.25s" d="M450 0 C450 40 600 30 600 70"/><path class="flow" stroke="#ffcf3a" style="animation-delay:-0.50s" d="M750 0 C750 40 600 30 600 70"/><path class="flow" stroke="#ff7a2f" style="animation-delay:-0.75s" d="M1050 0 C1050 40 600 30 600 70"/></svg><div class="mobArrow">↓ 1つのOSに集まる</div><div class="kern"><div class="kn"><img src="assets/emblem.png" alt=""><div><b>AI社会のOS</b><span>＝ 分散システム</span></div></div><div class="verbs">
+      <div><b>分ける</b><span>仕事を小さく分けて，配る</span></div>
+      <div><b>つなぐ</b><span>4つの力を1つにつなぐ</span></div>
+      <div><b>集める</b><span>結果を集めて，答えにする</span></div>
+    </div></div>
+</div></section><section class="stage rvs" id="s1-3" style="--k:#ffcf3a;background:radial-gradient(ellipse at 50% 0%,#1b3270,#03060f 60%)"><div class="in">
+  <div class="sthd"><span class="n">03</span><div><h3><span class="nb">OSの上で，</span><span class="nb">研究が動いた。</span></h3><p>同じOSの考え方で，防災・農業・クラウドの研究が，実際に結果を出している．</p></div></div>
+  <div class="scene" data-scene="all" role="img" aria-label="洪水の町の絵（イメージ）"><span class="chipS" style="--c:#2fe0a0;left:36%;top:17.5%"><img class="" src="assets/icon_iot.svg" alt=""><em>IoT</em><span>電波を拾う</span></span><span class="chipS" style="--c:#3d8bff;left:84%;top:41%"><img class="" src="assets/icon_cloud.svg" alt=""><em>CLOUD</em><span>集めて計算</span></span><span class="chipS" style="--c:#ffcf3a;left:81%;top:58.5%"><img class="" src="assets/icon_ai.svg" alt=""><em>AI</em><span>場所を推定</span></span><span class="chipS" style="--c:#ff7a2f;left:14%;top:35%"><img class="" src="assets/icon_crowd.svg" alt=""><em>CROWD</em><span>避難行動</span></span></div><div class="result"><div class="big"><s>約200分</s><span class="arr">→</span><b>約19<small>分</small></b></div>
+      <p><strong>人を見つけるまでの時間が，約10分の1に．</strong><br>ドローンでの捜索時間（50m×50mの実験，平均誤差 約2.1m）．国際会議 CSCE 2026 で発表．</p></div><div class="proofs">
+      <div class="pf" style="--c:var(--c2)"><figure class="ph "><img src="assets/r/hearing_table.jpg" alt="学生が農家の方に作業の困りごとを聞いている様子" loading="lazy"><figcaption>学生が農家の方に，作業の困りごとを聞く</figcaption></figure><div class="pt"><span class="pd">農業</span><b>2,998人</b><p>人と作業を割り振る「アグリコ」．大分県での労働供給数．研究がスタートアップになった</p></div></div>
+      <div class="pf" style="--c:var(--c3)"><figure class="ph "><img src="assets/r/icaise_talk.jpg" alt="ICAISE 2026での研究発表" loading="lazy"><figcaption>ICAISE 2026での発表</figcaption></figure><div class="pt"><span class="pd">生成AI × クラウド</span><b>89.7%</b><p>生成AIが書いたクラウド設定を自動で検証・修正．116テンプレートでの成功率（ICAISE 2026）</p></div></div>
+    </div><p class="note">絵はイメージです．防災の研究全体で，4つの力を組み合わせています．</p>
+</div></section><section class="stage rvs" id="s1-4" style="--k:#ff7a2f;background:radial-gradient(ellipse at 70% 0%,#1a2f6a,#03060f 60%)"><div class="in">
+  <div class="sthd"><span class="n">04</span><div><h3><span class="nb">みんなは，</span><span class="nb">どこから始める？</span></h3><p>4つの力のどこからでも始められる．入る場所を選べば，その先に学会・起業・就職がある．</p></div></div>
+  <div class="pick"><div class="f4 on you"><div class="ft" style="--c:#2fe0a0;--r:-2.5deg">
+      <img class="fi" src="assets/icon_iot.svg" alt=""><div class="fx"><b>IoT</b><strong>ドローンで人を探す</strong><p>ドローンを飛ばし，スマホのWi-Fi電波を測って，人のいる場所を推定する</p><span class="go">ここから始める →</span></div></div><div class="ft" style="--c:#3d8bff;--r:1.8deg">
+      <img class="fi" src="assets/icon_cloud.svg" alt=""><div class="fx"><b>CLOUD</b><strong>クラウドを安く確実に</strong><p>AWSで1週間計測し，割安なスポットインスタンスが止まりにくい時間帯を見つける</p><span class="go">ここから始める →</span></div></div><div class="ft" style="--c:#ffcf3a;--r:-1.4deg">
+      <img class="fi" src="assets/icon_ai.svg" alt=""><div class="fx"><b>AI</b><strong>生成AIにクラウドを組ませる</strong><p>生成AIが書いたクラウドの設定を，自動で検証・修正する</p><span class="go">ここから始める →</span></div></div><div class="ft" style="--c:#ff7a2f;--r:2.4deg">
+      <img class="fi" src="assets/icon_crowd.svg" alt=""><div class="fx"><b>CROWD</b><strong>人の知恵を集める</strong><p>VRで洪水避難を体験してもらい行動を集める．農家に話を聞き，システムにする</p><span class="go">ここから始める →</span></div></div></div></div><div class="path"><h4 class="pathH">その先に</h4>
+    <div class="row1"><div class="blk res" style="--c:var(--c3)"><div><i class="tagP">研究発表</i></div>
+        <div class="newc"><div class="nd"><small>2026</small><b>12.13</b><small>日</small></div>
+        <div class="nt"><span class="nw">NEW</span><b><span class="nb">B4 6人が，</span><span class="nb">ポスター発表</span></b><span>電気学会 関西支部 若手研究発表会</span></div></div><div class="rsum"><b>学会発表 50件</b><span>2026年度4月から（延べ・予定を含む）</span></div>
+        <div class="rnum"><div style="--c:var(--c1)"><small>国際会議</small><b>12<i>件</i></b></div><div style="--c:var(--c2)"><small>国内学会</small><b>38<i>件</i></b></div></div>
+        <p class="cgh">全国・海外の学会へ</p><div class="cgal n6"><figure class="cg"><img src="assets/r/conf_candar.jpg" alt="石垣島：M1・英語で発表" loading="lazy"><span class="dt">2026.11</span>
+          <figcaption><b class="l">石垣島</b><span class="l">M1・英語で発表</span><b class="s">石垣島</b><span class="s">M1・英語で発表</span></figcaption></figure><figure class="cg"><img src="assets/r/csce_talk.jpg" alt="ラスベガス：M2・英語で発表" loading="lazy"><span class="dt">2026.7</span>
+          <figcaption><b class="l">ラスベガス</b><span class="l">M2・英語で発表</span><b class="s">ラスベガス</b><span class="s">M2・英語で発表</span></figcaption></figure><figure class="cg"><img src="assets/r/conf_comsys.jpg" alt="金沢：M1・ポスター発表" loading="lazy"><span class="dt">2026.12</span>
+          <figcaption><b class="l">金沢</b><span class="l">M1・ポスター発表</span><b class="s">金沢</b><span class="s">M1・ポスター発表</span></figcaption></figure><figure class="cg"><img src="assets/r/conf_soc_all.jpg" alt="北海道大学：B4 13人が発表" loading="lazy"><span class="dt">2026.9</span>
+          <figcaption><b class="l">北海道大学</b><span class="l">B4 13人が発表</span><b class="s">北海道大学</b><span class="s">B4 13人が発表</span></figcaption></figure><figure class="cg"><img src="assets/r/conf_kansai.jpg" alt="立命館大学：M1・VRデモ付き" loading="lazy"><span class="dt">2026.9</span>
+          <figcaption><b class="l">立命館大学</b><span class="l">M1・VRデモ付き</span><b class="s">立命館大学</b><span class="s">M1・VRデモ付き</span></figcaption></figure><figure class="cg"><img src="assets/r/conf_ipsj.jpg" alt="松山大学：B3が発表" loading="lazy"><span class="dt">2026.3</span>
+          <figcaption><b class="l">松山大学</b><span class="l">B3が発表</span><b class="s">松山大学</b><span class="s">B3が発表</span></figcaption></figure></div><div class="hist"><p class="cgh">これまでの発表</p><div class="yr"><div class="yh"><b>2025</b><span>年</span></div><div class="ytiles"><figure class="ht"><img src="assets/r/h25_vegas.jpg" alt="2025年 ラスベガスでの発表（M2・英語）" loading="lazy"><figcaption><b>ラスベガス</b><span>M2・英語</span></figcaption></figure><figure class="ht"><img src="assets/r/h25_hanoi.jpg" alt="2025年 ハノイでの発表（M2・英語）" loading="lazy"><figcaption><b>ハノイ</b><span>M2・英語</span></figcaption></figure><figure class="ht"><img src="assets/r/h25_okayama.jpg" alt="2025年 岡山大学での発表（B4 11人）" loading="lazy"><figcaption><b>岡山大学</b><span>B4 11人</span></figcaption></figure></div><p class="ynote">ほかに 神戸（国際会議）・琉球大学・道後温泉・定山渓 など多数</p></div><div class="yr"><div class="yh"><b>2024</b><span>年</span></div><div class="ytiles"><figure class="ht"><img src="assets/r/h24_nit.jpg" alt="2024年 埼玉での発表（B4）" loading="lazy"><figcaption><b>埼玉</b><span>B4</span></figcaption></figure><figure class="ht"><img src="assets/r/h24_keio.jpg" alt="2024年 慶應での発表（B3が発表）" loading="lazy"><figcaption><b>慶應</b><span>B3が発表</span></figcaption></figure><figure class="ht"><img src="assets/r/h24_ishigaki.jpg" alt="2024年 石垣島での発表（M1）" loading="lazy"><figcaption><b>石垣島</b><span>M1</span></figcaption></figure></div><p class="ynote">ほかに 名古屋工業大学・関西大学・安芸・オンライン国際会議 など多数</p></div></div></div><div class="blk" style="--c:var(--c2)">
+        <div class="suHd"><i class="tagP">起業</i><h4><span class="nb">研究から生まれた</span><span class="nb">2つのスタートアップ</span></h4></div>
+        <div class="cos">
+          <article class="co" style="--k:#5fd36a">
+            <div class="coTop"><span class="logoChip"><img src="assets/r/logo_agripass.png" alt="AGRI-PASS ロゴ"></span><div><b>株式会社AGRI-PASS</b><small>2024年6月創業・同志社大学発</small></div></div>
+            <div class="coPh">
+              <figure class="ph tall"><img src="assets/r/agripass_team.jpg" alt="AGRI-PASS のメンバーの集合写真"><figcaption>AGRI-PASS のメンバー</figcaption></figure>
+              <figure class="ph"><img src="assets/r/field_mountain.jpg" alt="農業の現場で話を聞く学生たち"><figcaption>農業の現場へ</figcaption></figure>
+              <figure class="ph"><img src="assets/r/hearing_table.jpg" alt="農家の方に困りごとを聞く学生"><figcaption>農家に話を聞く</figcaption></figure>
+            </div>
+            <div class="coBd">
+              <p class="what">農業の担い手不足に挑む会社．農作業の請け負いと働き手をつなぐ「アグリコ」で，<em>日本の農業を次の世代へPASS</em>する．</p>
+              <ul class="facts">
+                <li><b>CEO・CTO</b><span>研究室OB（博士課程在学中）</span></li>
+                <li><b class="num">2,998人</b><span>大分県での労働供給数</span></li>
+                <li><b>きっかけ</b><span>大分の請負会社で，週約150人のシフトを1人が手作業で組んでいた．学生が約半年で試作</span></li>
+                <li><b>現場へ</b><span>大分・和歌山・京都・福岡の農家にヒアリング</span></li>
+                <li><b>受賞</b><span>ローム記念プロジェクト優秀賞</span></li>
+              </ul>
+              <div class="roles"><i>学生の関わり</i><span>開発</span><span>現場ヒアリング</span><span>技術調査・分析</span></div>
+            </div>
+          </article>
+          <article class="co" style="--k:#2fd3c0">
+            <div class="coTop"><span class="logoChip"><img src="assets/r/logo_manamu.png" alt="manamu ロゴ"></span><div><b>株式会社manamu</b><small>2024年12月設立・研究室発</small></div></div>
+            <div class="coPh two">
+              <figure class="ph scr" style="background:#2ea24e"><img src="assets/r/agrico_app.jpg" alt="manamuが開発した農業支援システム「アグリコ」の紹介画像"><figcaption>開発：アグリコ（AGRI-PASS）</figcaption></figure>
+              <figure class="ph scr" style="background:#fff"><img src="assets/r/manamu_ncnews.jpg" alt="manamuが開発した記事配信サービスの画面"><figcaption>開発：記事配信サービス</figcaption></figure>
+            </div>
+            <div class="coBd">
+              <p class="what">研究室で身につけた技術で，企業の<em>業務システム・Webアプリ・スマホアプリ</em>をつくる会社．要件整理から保守・運用まで．</p>
+              <ul class="facts">
+                <li><b>代表</b><span>大学院生．京都駅前にオフィス</span></li>
+                <li><b class="num">アグリコ</b><span>シフト管理のWebアプリと，働き手のLINEミニアプリ（AGRI-PASS）</span></li>
+                <li><b class="num">記事配信</b><span>サブスク型の記事配信サービス（日本消費経済新聞社）</span></li>
+                <li><b>研究開発</b><span>大学・企業との共同研究開発も</span></li>
+              </ul>
+              <div class="roles"><i>学生の関わり</i><span>要件定義</span><span>サービス開発</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="link2"><span>2社はつながっている：</span><span><span class="nb"><span class="m">manamu</span>が開発した</span><span class="nb">「アグリコ」を，</span><span class="nb"><span class="a">AGRI-PASS</span>が</span><span class="nb">農業の現場へ届ける</span></span></div>
+      
+      </div></div>
+    <div class="blk awards" style="--c:var(--c3)">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="mdg" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#fff2a8"/><stop offset=".55" stop-color="#ffcf3a"/><stop offset="1" stop-color="#c98a0c"/></radialGradient></defs></svg>
+      <div class="awHd"><i class="tagP">受賞</i><h4>主な受賞</h4><div class="awLg"><span><img class="" src="assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="" src="assets/icon_crowd.svg" alt="">CROWD</span><span><img class="" src="assets/icon_ai.svg" alt="">AI</span><span><img class="" src="assets/icon_iot.svg" alt="">IoT</span></div></div>
+      <div class="icup"><span class="ict">Microsoft Imagine Cup</span><b><span class="nb">日本大会で3回優勝し，</span><span class="nb">世界大会へ</span></b><span class="icy">2008 フランス・2009 エジプト・2011 アメリカ</span></div>
+      <div class="awg"><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026.3</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"><img class="" src="assets/icon_ai.svg" alt="AI"></span></div>
+          <b>優秀研究賞</b><small>電子情報通信学会 ICTSSL研究会</small><p>犯罪検知 × Human-in-the-Loop</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>CDSトランザクション論文賞</b><small>情報処理学会</small><p>VRによる水害避難行動データ</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026.1</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>グッドプレゼンテーション賞</b><small>電子情報通信学会 LOIS研究会</small><p>ピアレビューとスキル向上</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2025.12</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>企業賞</b><small>同志社ベンチャーコンテスト</small><p>大学寄付のクラウドファンディング</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2025.11</span><span class="awf"><img class="" src="assets/icon_iot.svg" alt="IoT"><img class="" src="assets/icon_ai.svg" alt="AI"></span></div>
+          <b>優秀ポスター賞</b><small>情報処理学会 DPSWS2025</small><p>ボクシングの打撃を深層学習で分類</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2024.3</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>学術奨励賞</b><small>電子情報通信学会</small><p>クラウドソーシングの回答方式</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2024.3</span><span class="awf"><img class="" src="assets/icon_crowd.svg" alt="CROWD"><img class="" src="assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>ローム記念プロジェクト優秀賞</b><small>同志社大学</small><p>農業労働力アプリ（AGRI-PASS）</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.10</span><span class="awf"><img class="" src="assets/icon_ai.svg" alt="AI"><img class="" src="assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>LOIS若手研究者賞</b><small>電子情報通信学会 LOIS研究会</small><p>深層学習 × クラウドワーカーで動画の異常を検知</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.10</span><span class="awf"><img class="" src="assets/icon_iot.svg" alt="IoT"></span></div>
+          <b>優秀ポスター賞</b><small>情報処理学会 DPSWS2023</small><p>UAVとWi-Fiで端末の位置を推定</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.3</span><span class="awf"><img class="" src="assets/icon_iot.svg" alt="IoT"></span></div>
+          <b>若手研究奨励賞</b><small>電子情報通信学会 IN研究会</small><p>UAVで景観の状況を集めて届ける</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2022.12</span><span class="awf"><img class="" src="assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>最優秀ポスター賞</b><small>情報処理学会 ComSys2022</small><p>スポットインスタンスの中断率</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2016.11</span><span class="awf"><img class="" src="assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>奨励賞</b><small>電気関係学会 関西連合大会</small><p>科学技術計算のためのAuto Scaling</p></div></div>
+      <p class="note">出典：researchmap（小板隆浩）の受賞歴と研究室ブログ．</p>
+    </div><div class="blk jobs" style="--c:var(--c1)">
+      <div class="jobsHd"><i class="tagP">就職</i><h4>主な内定先</h4></div>
+      <div class="cgrid"><span style="--i:0">富士通</span><span style="--i:1">ソニー</span><span style="--i:2">任天堂</span><span style="--i:3">日立製作所</span><span style="--i:4">IBM</span><span style="--i:5">NTTデータ</span><span style="--i:6">NTTドコモ</span><span style="--i:7">パナソニック</span><span style="--i:8">フューチャー</span><span style="--i:9">サイバーエージェント</span><span style="--i:10">シャープ</span><span style="--i:11">日本マイクロソフト</span><span style="--i:12">LINEヤフー</span><span style="--i:13">日本M&amp;Aセンター</span><span style="--i:14">NEC</span><span style="--i:15">AWS</span><span style="--i:16">デロイト</span><span style="--i:17">PKSHA Technology</span><span style="--i:18">ゲームフリーク</span><span style="--i:19">ソフトバンク</span><span style="--i:20">NTT</span><span style="--i:21">ダイキン</span><span style="--i:22">Honda</span><span style="--i:23">住友商事</span><span style="--i:24">GMOインターネットグループ</span></div>
+    </div></div><p class="cta"><span class="nb">次の研究は，</span><span class="nb gr">みんながつくる。</span></p>
+</div></section>
+<p class="foot">同志社大学 ネットワーク情報システム研究室（小板・小比賀研究室）</p>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const R=(a,b)=>a+Math.random()*(b-a);
+
+/* ---------- 洪水の町（場面ごとに見せる部品を切り替える） ---------- */
+const scene=(u)=>{
+  let st='';for(let i=0;i<46;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,200).toFixed(0)}" r="${R(.6,1.8).toFixed(1)}" opacity="${R(.3,.9).toFixed(2)}"/>`;
+  let tw='';[[350,52],[404,88],[470,64],[540,110],[606,70],[828,96],[890,58],[1060,104],[1120,72],[1170,90]].forEach(([x,h],i)=>{tw+=`<rect x="${x}" y="${376-h}" width="${44+(i%3)*10}" height="${h}" fill="${i%2?'#16285a':'#1b3068'}"/>`;
+    for(let yy=376-h+10;yy<366;yy+=14)for(let xx=x+7;xx<x+38;xx+=12)if(Math.random()>.45)tw+=`<rect x="${xx}" y="${yy}" width="6" height="7" fill="#ffd48a" opacity="${R(.5,1).toFixed(2)}"/>`;});
+  let w1='M0 392',w2='M0 430';for(let x=0;x<2400;x+=50){w1+=' q25 -8 50 0';w2+=' q25 7 50 0';}
+  let rf='';[[450,.5],[730,.7],[985,.4],[560,.3],[880,.35]].forEach(([x,o])=>{for(let k=0;k<5;k++)rf+=`<rect x="${x-12+R(-6,6)}" y="${392+k*20}" width="${R(14,30).toFixed(0)}" height="3" rx="1.5" fill="#ffd48a" opacity="${(o*(1-k/6)).toFixed(2)}"/>`;});
+  let ht='';for(let y=286;y<372;y+=17)for(let x=640;x<830;x+=19){const d=Math.hypot(x-730,(y-250)*1.6);const o=Math.max(0,.55-d/170);if(o>.04)ht+=`<rect x="${x}" y="${y}" width="16" height="14" rx="3" fill="#ffcf3a" opacity="${o.toFixed(2)}" style="animation-delay:${(-d/90).toFixed(2)}s"/>`;}
+  let rn='';for(let i=0;i<90;i++){const x=R(0,1240),y=R(-60,480);rn+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x-6).toFixed(0)}" y2="${(y+20).toFixed(0)}" style="animation-delay:-${R(0,.8).toFixed(2)}s"/>`;}
+  return `<svg class="sv" viewBox="0 0 1200 530" aria-hidden="true"><defs>
+  <linearGradient id="${u}Sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06163d"/><stop offset=".5" stop-color="#1d3d85"/><stop offset=".8" stop-color="#6b5aa0"/><stop offset="1" stop-color="#f2965f"/></linearGradient>
+  <radialGradient id="${u}Sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffc58a" stop-opacity=".95"/><stop offset=".35" stop-color="#ff9a62" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a62" stop-opacity="0"/></radialGradient>
+  <linearGradient id="${u}Water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6fbf"/><stop offset=".35" stop-color="#1a4f99"/><stop offset="1" stop-color="#081d48"/></linearGradient>
+  <linearGradient id="${u}Cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fe0a0" stop-opacity=".55"/><stop offset="1" stop-color="#2fe0a0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="${u}Cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7d8ff"/></linearGradient>
+  <linearGradient id="${u}Body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9fb1d9"/></linearGradient>
+  <linearGradient id="${u}Roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4a6e"/><stop offset="1" stop-color="#3b2a52"/></linearGradient>
+  <filter id="${u}Blur"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="${u}Glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="400" fill="url(#${u}Sky)"/><g fill="#fff">${st}</g>
+  <circle cx="960" cy="380" r="300" fill="url(#${u}Sun)"/>
+  <path d="M0 330 L110 278 L220 318 L350 262 L470 308 L610 250 L760 306 L900 266 L1040 318 L1200 276 L1200 400 L0 400Z" fill="#2a3a78" opacity=".85"/>
+  <path d="M0 360 L140 318 L300 350 L460 312 L640 352 L820 320 L1000 356 L1200 326 L1200 400 L0 400Z" fill="#1b2b5e"/>
+  <g>${tw}</g>
+  <path d="M0 380 L0 300 C60 262 170 254 262 290 C300 306 330 340 350 380 Z" fill="#203f74"/>
+  <path d="M0 300 C60 262 170 254 262 290" fill="none" stroke="#3f6aa8" stroke-width="3"/>
+  <g transform="translate(46 222)"><rect x="0" y="18" width="92" height="52" rx="4" fill="#c9d6f2"/><path d="M-8 20 L46 -6 L100 20Z" fill="#8a3f3f"/><rect x="38" y="40" width="16" height="30" fill="#4a5a85"/><g fill="#ffe08a"><rect x="10" y="30" width="14" height="10"/><rect x="68" y="30" width="14" height="10"/></g><path d="M86 -10 V20" stroke="#ddd" stroke-width="3"/><path d="M86 -10 L108 -3 L86 4Z" fill="#2fe0a0"/></g>
+  <g class="k-crowd"><path class="dash" stroke="#ff7a2f" d="M360 372 C300 330 250 300 170 288" style="animation-direction:reverse"/>
+  <g class="walk" fill="#ff7a2f"><g transform="translate(176 270)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g><g transform="translate(200 274)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g><g transform="translate(222 280)"><circle cx="0" cy="-14" r="6"/><path d="M-7 10 L-5 -5 Q0 -8 5 -5 L7 10Z"/></g><g transform="translate(246 290)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g></g></g>
+  <rect y="372" width="1200" height="248" fill="url(#${u}Water)"/><g>${rf}</g>
+  <g class="wave" stroke="#9fd0ff" stroke-width="2.5" fill="none" opacity=".55"><path d="${w1}"/></g>
+  <g class="wave" stroke="#cfe6ff" stroke-width="2" fill="none" opacity=".35" style="animation-duration:9s"><path d="${w2}"/></g>
+  <g><rect x="380" y="334" width="120" height="44" fill="#26406f"/><path d="M366 338 L440 296 L514 338Z" fill="url(#${u}Roof)"/><path d="M366 338 L440 296 L514 338" fill="none" stroke="#a07aa8" stroke-width="3"/><rect x="420" y="346" width="18" height="16" fill="#ffd48a"/></g>
+  <g><rect x="660" y="318" width="140" height="60" fill="#2a4577"/><path d="M640 322 L730 266 L820 322Z" fill="url(#${u}Roof)"/><path d="M640 322 L730 266 L820 322" fill="none" stroke="#a07aa8" stroke-width="3"/><rect x="700" y="332" width="22" height="20" fill="#ffd48a"/><rect x="752" y="332" width="22" height="20" fill="#ffd48a"/></g>
+  <g><rect x="930" y="344" width="110" height="34" fill="#26406f"/><path d="M916 348 L985 310 L1054 348Z" fill="url(#${u}Roof)"/></g>
+  <g class="k-ai heat">${ht}</g>
+  <g transform="translate(730 266)"><path d="M-9 0 L-7 -30 Q0 -36 7 -30 L9 0Z" fill="#ffb27a"/><circle cx="0" cy="-42" r="9" fill="#ffd9b8"/><path class="wing" d="M6 -28 L22 -50" stroke="#ffd9b8" stroke-width="6" stroke-linecap="round"/><rect x="-20" y="-30" width="9" height="15" rx="2" fill="#0b1630" stroke="#9fd0ff" stroke-width="1.5"/></g>
+  <g transform="translate(440 296)"><path d="M-7 0 L-5 -22 Q0 -27 5 -22 L7 0Z" fill="#ffb27a"/><circle cx="0" cy="-32" r="7" fill="#ffd9b8"/><rect x="6" y="-24" width="7" height="12" rx="2" fill="#0b1630" stroke="#9fd0ff" stroke-width="1.2"/></g>
+  <g class="k-glow glow" fill="#9fd0ff"><circle cx="714" cy="244" r="12" opacity=".5"/><circle cx="450" cy="278" r="10" opacity=".5"/></g>
+  <g class="k-ring"><g transform="translate(-15.5 -22.5)"><circle class="ring" cx="730" cy="266" r="16"/><circle class="ring" cx="730" cy="266" r="16" style="animation-delay:-.7s"/><circle class="ring" cx="730" cy="266" r="16" style="animation-delay:-1.4s"/></g>
+  <circle class="ring" cx="450" cy="278" r="12" style="animation-delay:-.4s"/><circle class="ring" cx="450" cy="278" r="12" style="animation-delay:-1.2s"/></g>
+  <g class="k-ai"><g class="tgt"><circle cx="730" cy="236" r="44" fill="none" stroke="#ffcf3a" stroke-width="4" stroke-dasharray="14 8" filter="url(#${u}Glow)"/><path d="M730 182 V200 M730 272 V290 M676 236 H694 M766 236 H784" stroke="#ffcf3a" stroke-width="4"/></g>
+    <path class="dash" stroke="#ffcf3a" d="M1000 178 Q920 250 776 238"/></g>
+  <g class="k-drone"><g class="cone" style="transform-origin:560px 176px"><path d="M560 176 L420 372 L760 372Z" fill="url(#${u}Cone)"/></g>
+    <path class="dash" stroke="#2fe0a0" d="M716 244 Q660 196 578 170"/><path class="dash" stroke="#2fe0a0" d="M450 270 Q500 210 545 172" style="animation-delay:-.4s"/></g>
+  <g class="k-cloud"><path class="dash" stroke="#3d8bff" d="M596 136 Q780 50 900 106"/></g>
+  <g class="k-crowd"><path class="dash" stroke="#ff7a2f" d="M230 252 Q560 -30 908 84" style="animation-delay:-.6s" opacity=".85"/></g>
+  <g class="k-drone bob"><g transform="translate(560 150)">
+    <path d="M-70 -6 L70 -6 M-48 -22 L48 10 M48 -22 L-48 10" stroke="#cfd9f2" stroke-width="5" stroke-linecap="round"/>
+    <g class="rot" fill="#ffffff" opacity=".55" filter="url(#${u}Blur)"><ellipse cx="-70" cy="-12" rx="34" ry="6"/><ellipse cx="70" cy="-12" rx="34" ry="6"/></g>
+    <g fill="#e9efff"><circle cx="-70" cy="-8" r="5"/><circle cx="70" cy="-8" r="5"/></g>
+    <rect x="-34" y="-16" width="68" height="28" rx="12" fill="url(#${u}Body)" stroke="#ffffff" stroke-width="2"/>
+    <rect x="-22" y="-11" width="44" height="8" rx="4" fill="#1b2b55" opacity=".8"/>
+    <circle cx="0" cy="20" r="9" fill="#24365f" stroke="#cfd9f2" stroke-width="2"/><circle cx="0" cy="20" r="4" fill="#2fe0a0"/>
+    <circle cx="-26" cy="4" r="3" fill="#ff5d5d"><animate attributeName="opacity" values="1;.2;1" dur="1s" repeatCount="indefinite"/></circle>
+    <circle cx="26" cy="4" r="3" fill="#2fe0a0"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></circle></g></g>
+  <g class="k-cloud" transform="translate(1010 112)" filter="url(#${u}Glow)">
+    <path d="M-120 40 C-150 40 -160 14 -142 0 C-150 -26 -116 -44 -92 -30 C-82 -62 -30 -70 -6 -42 C14 -66 66 -60 72 -22 C108 -28 132 4 116 28 C126 48 100 60 84 52 Z" fill="url(#${u}Cloud)"/>
+    <g fill="#3d8bff" opacity=".85"><rect x="-70" y="-6" width="30" height="34" rx="4"/><rect x="-30" y="-14" width="30" height="42" rx="4"/><rect x="10" y="-6" width="30" height="34" rx="4"/></g>
+    <g fill="#cfe4ff"><rect x="-64" y="2" width="18" height="3"/><rect x="-64" y="10" width="18" height="3"/><rect x="-24" y="-6" width="18" height="3"/><rect x="-24" y="2" width="18" height="3"/><rect x="16" y="2" width="18" height="3"/><rect x="16" y="10" width="18" height="3"/></g></g>
+  <g class="k-rain rain" stroke="#b9d4ff" stroke-width="1.6" opacity=".45">${rn}</g>
+  </svg>`;
+};
+document.querySelectorAll('[data-scene]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',scene('sc'+i)));
+
+/* ---------- 小さな絵：ドローン捜索，クラウドソーシング ---------- */
+const drone=(u)=>`<svg class="sv" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
+  <linearGradient id="${u}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1f52"/><stop offset=".7" stop-color="#4a4f96"/><stop offset="1" stop-color="#ef9563"/></linearGradient>
+  <linearGradient id="${u}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6fbf"/><stop offset="1" stop-color="#0a2350"/></linearGradient>
+  <linearGradient id="${u}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fe0a0" stop-opacity=".6"/><stop offset="1" stop-color="#2fe0a0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="${u}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9fb1d9"/></linearGradient></defs>
+  <rect width="400" height="170" fill="url(#${u}s)"/>
+  <path d="M0 150 L70 128 L140 146 L220 120 L300 142 L400 124 L400 170 L0 170Z" fill="#22336c"/>
+  <rect y="164" width="400" height="86" fill="url(#${u}w)"/>
+  <g class="wave" stroke="#9fd0ff" stroke-width="2" fill="none" opacity=".5"><path d="M0 182 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/></g>
+  <rect x="240" y="146" width="80" height="24" fill="#2a4577"/><path d="M228 150 L280 118 L332 150Z" fill="#5b3f66"/>
+  <g transform="translate(284 118)"><path d="M-6 0 L-5 -20 Q0 -24 5 -20 L6 0Z" fill="#ffb27a"/><circle cx="0" cy="-28" r="6" fill="#ffd9b8"/><path class="wing" d="M4 -18 L14 -32" stroke="#ffd9b8" stroke-width="4" stroke-linecap="round"/></g>
+  <circle class="ring" cx="276" cy="104" r="10"/><circle class="ring" cx="276" cy="104" r="10" style="animation-delay:-.7s"/><circle class="ring" cx="276" cy="104" r="10" style="animation-delay:-1.4s"/>
+  <g class="tgt"><circle cx="282" cy="96" r="24" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-dasharray="8 5"/></g>
+  <g class="cone" style="transform-origin:160px 74px"><path d="M160 74 L90 170 L250 170Z" fill="url(#${u}c)"/></g>
+  <path class="dash" stroke="#2fe0a0" d="M270 104 Q220 80 172 70"/>
+  <g class="bob"><g transform="translate(160 60)"><path d="M-44 -4 H44" stroke="#cfd9f2" stroke-width="4" stroke-linecap="round"/>
+    <g class="rot" fill="#fff" opacity=".55"><ellipse cx="-44" cy="-8" rx="22" ry="4"/><ellipse cx="44" cy="-8" rx="22" ry="4"/></g>
+    <rect x="-22" y="-10" width="44" height="18" rx="8" fill="url(#${u}b)"/><circle cx="0" cy="12" r="6" fill="#24365f" stroke="#cfd9f2" stroke-width="1.5"/><circle cx="0" cy="12" r="2.5" fill="#2fe0a0"/></g></g></svg>`;
+document.querySelectorAll('[data-drone]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',drone('dr'+i)));
+const crowdIll=(u)=>{let ppl='';const P=[[52,70],[52,130],[52,190],[348,70],[348,130],[348,190],[110,214],[290,214]];
+  P.forEach(([x,y],i)=>{ppl+=`<g transform="translate(${x} ${y})"><circle r="25" fill="#16295c" stroke="#ff7a2f" stroke-width="2"/><circle cy="-7" r="8" fill="#ffd9b8"/><path d="M-13 15 Q0 -4 13 15Z" fill="#ff9a62"/></g>
+    <path class="dash" stroke="#ff7a2f" d="M${x+(x<200?26:-26)} ${y} Q200 ${y} 200 125" style="animation-delay:-${(i*.15).toFixed(2)}s" opacity=".8"/>`;});
+  return `<svg class="sv" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="${u}g" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#3a2a5e"/><stop offset="1" stop-color="#0a1433"/></radialGradient></defs>
+  <rect width="400" height="250" fill="url(#${u}g)"/>${ppl}
+  <g transform="translate(200 118)"><rect x="-58" y="-82" width="116" height="150" rx="6" fill="#fdfcf7"/><path d="M-58 68 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10" fill="#fdfcf7"/>
+  <text x="0" y="-58" text-anchor="middle" font-size="14" font-weight="900" fill="#14213f">RECEIPT</text>
+  <g fill="#9aa6c2"><rect x="-44" y="-42" width="60" height="6" rx="3"/><rect x="-44" y="-26" width="76" height="6" rx="3"/><rect x="-44" y="-10" width="52" height="6" rx="3"/><rect x="-44" y="6" width="70" height="6" rx="3"/></g>
+  <rect x="-48" y="24" width="96" height="30" rx="8" fill="#ffcf3a"/><text x="0" y="45" text-anchor="middle" font-size="16" font-weight="900" fill="#14213f">食費？ 交通費？</text></g></svg>`;};
+document.querySelectorAll('[data-ill=crowd]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',crowdIll('cw'+i)));
+
+const ILL={ ai:u=>{let g='',bg='';for(let y=0;y<9;y++)for(let x=0;x<16;x++){const d=Math.hypot(x-10.5,(y-3.6)*1.3);const o=Math.max(0,1-d/4.6);if(o>.08)g+=`<rect x="${x*25+1}" y="${y*25+1}" width="23" height="23" rx="3" fill="${d<1.6?'#ff7a2f':'#ffcf3a'}" opacity="${o.toFixed(2)}" style="animation-delay:${(-d/3).toFixed(2)}s"/>`;else bg+=`<rect x="${x*25+1}" y="${y*25+1}" width="23" height="23" rx="3" fill="#3d8bff" opacity=".16"/>`;}
+  return `<svg class="sv" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
+  <linearGradient id="${u}w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a4f99"/><stop offset="1" stop-color="#0a2350"/></linearGradient></defs>
+  <rect width="400" height="225" fill="url(#${u}w)"/>
+  ${bg}<g class="heat2">${g}</g>
+  <g fill="#2a4577" stroke="#9cc4ff" stroke-width="1.2" opacity=".9"><rect x="36" y="40" width="44" height="34"/><rect x="104" y="128" width="54" height="38"/><rect x="228" y="70" width="58" height="40"/><rect x="314" y="150" width="46" height="34"/></g>
+  <g class="tgt"><circle cx="263" cy="92" r="30" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/><path d="M263 52 V66 M263 118 V132 M223 92 H237 M289 92 H303" stroke="#fff" stroke-width="3"/></g>
+  <g transform="translate(46 150)"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#ffcf3a"/><rect x="-18" y="-10" width="36" height="18" rx="6" fill="#14213f"/><circle cx="-8" cy="-1" r="4" fill="#ffcf3a"/><circle cx="8" cy="-1" r="4" fill="#ffcf3a"/><path d="M0 -22 V-32" stroke="#ffcf3a" stroke-width="3"/><circle cx="0" cy="-34" r="4" fill="#ffcf3a"/></g>
+  <path class="dash" stroke="#ffcf3a" d="M76 140 Q160 96 230 92"/>
+ </svg>`;}};
+document.querySelectorAll('[data-ill=ai]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',ILL.ai('ai'+i)));
+
+/* ---------- 4層の板（案2） ---------- */
+const SL={crowd:['#ffa36b','#d8581d','#a8420f'],ai:['#ffe07a','#d9a51a','#a87d0e'],cloud:['#7fb2ff','#2f6fd6','#1d4fa6'],iot:['#7ff0c8','#1fb985','#138a62']};
+document.querySelectorAll('[data-slab]').forEach((el,i)=>{const k=el.dataset.slab,[a,b,c]=SL[k],id='sl'+i,d=['iot','cloud','ai','crowd'].indexOf(k)*1+'s';
+  el.innerHTML=`<svg viewBox="0 0 300 200" aria-hidden="true"><defs><linearGradient id="${id}t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
+    <path d="M20 95 L150 160 L150 188 L20 123Z" fill="${c}"/><path d="M280 95 L150 160 L150 188 L280 123Z" fill="${b}" opacity=".85"/>
+    <path d="M150 30 L280 95 L150 160 L20 95Z" fill="url(#${id}t)"/><path d="M150 30 L280 95 L150 160 L20 95Z" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="2"/>
+    <path class="gl" d="M150 30 L280 95 L150 160 L20 95Z" fill="#fff" style="--d:${d}"/>
+    <image href="assets/icon_${k}.svg" x="112" y="57" width="76" height="76"/></svg>`;});
+
+/* ---------- 見えたら出す／いまの段階を光らせる ---------- */
+const stages=[...document.querySelectorAll('.rvs')];
+if(!('IntersectionObserver' in window)||reduce){stages.forEach(s=>s.classList.add('shown'));}
+else{const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.04});stages.forEach(s=>ro.observe(s));
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const [sid,n]=e.target.id.split('-');
+    document.querySelectorAll(`.steps4[data-story="${sid}"] li`).forEach((li,i)=>li.classList.toggle('cur',i+1==n));}),{rootMargin:'-45% 0px -45% 0px'});
+  stages.forEach(s=>so.observe(s));}
+document.querySelectorAll('.jobs').forEach(jb=>{
+  if(!reduce&&('IntersectionObserver' in window)){jb.classList.add('pre');const jo=new IntersectionObserver(e=>{if(e[0].isIntersecting){jb.classList.add('vis');jo.disconnect()}},{threshold:.15});jo.observe(jb);}
+});
+
+/* ---------- これまでの発表：列の空きに収まる年だけ見せる ---------- */
+const fitHist=()=>document.querySelectorAll('.blk.res .hist').forEach(h=>{
+  const yrs=[...h.querySelectorAll('.yr')],hd=h.querySelector('.cgh');
+  yrs.forEach(y=>y.hidden=false); if(hd)hd.hidden=false;
+  if(getComputedStyle(h).display==='none')return;
+  const top=h.getBoundingClientRect().top,avail=h.clientHeight;let cut=false,any=false;
+  yrs.forEach(y=>{if(cut){y.hidden=true;return}const b=y.getBoundingClientRect().bottom-top;if(b>avail+1){y.hidden=true;cut=true}else any=true});
+  if(hd)hd.hidden=!any;});
+let fhT;addEventListener('resize',()=>{clearTimeout(fhT);fhT=setTimeout(fitHist,120)});
+addEventListener('load',fitHist);document.fonts&&document.fonts.ready.then(fitHist);fitHist();
+}
+
+</script>
+</body>
+</html>
