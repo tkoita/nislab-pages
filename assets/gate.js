@@ -2,7 +2,7 @@
    ・学籍番号を入れるまで，ページの中身は見えない（入口の画面が上にかぶさる）．入れた番号はこのブラウザが覚える
    ・受講生名簿（情報システム応用_出席簿.xlsx）にある番号だけ開く．公開ページなので，名簿は番号そのものではなく
      「SALT＋学籍番号」の SHA-256 の先頭20桁だけを持つ．T001〜T003 はためし用にいつでも開く
-   ・どこにも送らない（閲覧ログの記録シートには，まだ「情報システム応用」がないため）
+   ・閲覧情報の記録は assets/track.js（専用の記録シート「研究室紹介ページの閲覧ログ」へ送る）
    ★ このファイルに閉じタグの文字列を書かないこと */
 (function(){
   var COURSE = 'ouyou', KEY = 'viewlog-sid-' + COURSE, SALT = 'nislab-pages|ouyou|';
@@ -24,7 +24,9 @@
     } catch(e) { return Promise.resolve(false); }
   }
   var sid = norm(store(KEY)), gate = null;
+  function tell(st){ try { window.dispatchEvent(new CustomEvent('nl-gate', {detail: {st: st, sid: sid}})); } catch(e) {} }
   function open_(){
+    tell('open');
     document.documentElement.classList.remove('vg-locked');
     if (gate){ gate.parentNode.removeChild(gate); gate = null; }
     badge();
@@ -32,6 +34,7 @@
   function lock(msg){
     document.documentElement.classList.add('vg-locked');
     if (gate) return;
+    tell('shown');
     gate = document.createElement('div');
     gate.className = 'vg-gate';
     gate.innerHTML =
@@ -42,7 +45,7 @@
       '<input class="vg-in" inputmode="numeric" placeholder="1116240000" aria-label="学籍番号">' +
       '<button type="button" class="vg-go">ページを開く</button>' +
       '<p class="vg-msg"></p>' +
-      '<p class="vg-note">入れた番号は，このブラウザが覚えます（次からは入れなくても開きます）．番号はどこにも送りません．</p>' +
+      '<p class="vg-note">入れた番号は，このブラウザが覚えます（次からは入れなくても開きます）．<span class="vg-rec">このページの閲覧情報を記録します．</span></p>' +
       '</form>';
     document.body.appendChild(gate);
     var f = gate.querySelector('form'), inp = gate.querySelector('.vg-in'), m = gate.querySelector('.vg-msg'), b = gate.querySelector('.vg-go');
@@ -59,7 +62,7 @@
       known(s).then(function(ok){
         b.disabled = false;
         if (ok){ sid = s; store(KEY, s); m.textContent = ''; open_(); }
-        else m.textContent = 'この学籍番号は 情報システム応用 の名簿にありません．打ち間違いがないか確かめてください';
+        else { m.textContent = 'この学籍番号は 情報システム応用 の名簿にありません．打ち間違いがないか確かめてください'; tell('ng'); }
       });
     }
   }

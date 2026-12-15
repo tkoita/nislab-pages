@@ -20,3 +20,4 @@ html.vg-locked, html.vg-locked body{overflow:hidden;}
 .vg-gate{z-index:2147483000;background:rgba(3,6,15,.55);}
 .vg-badge{z-index:2147482000;}
 .vg-card{color:#1f2933;}
+.vg-note .vg-rec{font-size:9px;color:#c3c9d1;letter-spacing:0;}
