@@ -98,7 +98,8 @@
   document.addEventListener('pointerdown', function(e){ var m = e.target.closest && e.target.closest('.oxQ'); dragX = m ? e.clientX : null; }, true);
   document.addEventListener('pointerup', function(e){ if (dragX !== null && Math.abs(e.clientX - dragX) > 24) ev('写真スライドを送った', 'ブログ写真', Math.round(e.clientX - dragX) + 'px'); dragX = null; }, true);
   // 入口
-  window.addEventListener('nl-gate', function(e){ var d = e.detail || {}; ev('入口', '', {shown: '出た', open: '開いた', ng: '名簿にない番号'}[d.st] || d.st, d.st === 'ng' ? '' : (d.sid || '').slice(-4)); });
+  // 入口：場所＝入力欄／ポップアップ／ページ（story の上にかぶさる）．値＝出た・入れた・覚えていた番号で開いた・名簿にない番号・とじた
+  window.addEventListener('nl-gate', function(e){ var d = e.detail || {}; ev('入口', d.where || '', {shown: '出た', open: '入れた', auto: '覚えていた番号で開いた', ng: '名簿にない番号', closed: 'とじた'}[d.st] || d.st, (d.st === 'open' || d.st === 'auto') ? (d.sid || '').slice(-4) : ''); });
 
   // 紹介動画
   function hookVideo(v){
