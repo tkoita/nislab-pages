@@ -12,7 +12,9 @@
   var URL = window.NLTRACK_URL || 'https://script.google.com/macros/s/AKfycby2CTo44f09yqucrQEU0YCzsu1WWBLCopecAYGpxI8fAtaUkBvERk-rjSLEf35vsia3/exec';
   if (!URL || URL.indexOf('@@') === 0) URL = '';
   var T0 = Date.now(), IDLE = 90000, EVERY = 20000;
-  var PAGE = (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index';
+  // ページ名．v2/ などのフォルダにあるページは「v2/index」のようにフォルダ名を付けて，元のページと分ける（2026-12-17）
+  var SEGS = location.pathname.split('/'), FILE = (SEGS.pop() || 'index.html').replace(/\.html$/, '') || 'index', DIR = SEGS.pop() || '';
+  var PAGE = (DIR && DIR !== 'nislab-pages' ? DIR + '/' : '') + FILE;
   function ls(k, v){ try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch(e) { return ''; } }
   function ss(k, v){ try { if (v === undefined) return sessionStorage.getItem(k) || ''; sessionStorage.setItem(k, v); } catch(e) { return ''; } }
   function rid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
@@ -30,6 +32,13 @@
   function head(el){ var h = el.querySelector('h1,h2,h3'); return h ? txt(h, 16) : ''; }
   function findParts(){
     parts = [];
+    // data-part の付いた区切り（v2 のページ）．入口のカードも1つずつ数える
+    var marked = document.querySelectorAll('[data-part]');
+    if (marked.length){
+      marked.forEach(function(el){ add(el, el.getAttribute('data-part')); });
+      document.querySelectorAll('a.portal').forEach(function(a){ add(a, '入口:' + (a.dataset.kind || a.getAttribute('href'))); });
+      return;
+    }
     if (PAGE === 'index'){
       add(document.querySelector('header.hero'), 'トップ');
       add(document.querySelector('main'), '3つの入口');

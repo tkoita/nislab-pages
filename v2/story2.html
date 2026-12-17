@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>研究の例で知る — NISLab 研究室紹介</title>
+<meta name="description" content="洪水のとき，取り残された人をドローンで探す研究を例に，研究室の4つの技術の使い方を紹介します．">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="研究の例で知る — NISLab 研究室紹介">
+<meta property="og:description" content="洪水のとき，取り残された人をドローンで探す研究を例に，研究室の4つの技術の使い方を紹介します．">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/gate.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../assets/emblem.png" alt=""><img class="word" src="../assets/logo_word.png" alt="NISLab"></a>
+  <span class="org">同志社大学 理工学部 情報システムデザイン学科<br>ネットワーク情報システム研究室（小板・小比賀研究室）</span>
+  <nav aria-label="研究室紹介のページ"><a class="home" href="index.html">← 入口</a><a href="story1.html">しくみで知る</a><a href="story2.html" aria-current="page">研究の例で知る</a><a href="story3.html">4年間で知る</a></nav>
+</div></header>
+<main class="wrap">
+<div class="head" data-part="はじめに">
+  <p class="kicker">研究室紹介　研究の例で知る</p>
+  <h1>洪水のとき，取り残された人をドローンで探す</h1>
+  <p class="lead">防災の研究を例に，4つの技術がどう使われているかを見ていきます．ここでは，研究室で進めているいくつかの研究を，1つの流れにまとめて紹介します．</p>
+  <ol class="toc"><li><a href="#s2-1"><span class="num">1</span>困っていること</a></li><li><a href="#s2-2"><span class="num">2</span>電波を集める</a></li><li><a href="#s2-3"><span class="num">3</span>場所を推定する</a></li><li><a href="#s2-4"><span class="num">4</span>結果と，ほかの研究</a></li></ol>
+</div>
+<section class="movie" data-part="紹介動画">
+  <h2 class="h2">紹介動画（約2分40秒）</h2>
+  <video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video>
+</section>
+
+<section id="s2-1" data-part="1 困っていること">
+  <div class="step"><span class="num">1</span><h2 class="h2">困っていること</h2></div>
+  <div class="split mt24">
+    <div class="body-text">
+      <p>洪水などの災害では，家の屋根の上などに人が取り残されることがあります．広い範囲を人が歩いて探すと時間がかかり，夜や水の中では探すこと自体が難しくなります．</p>
+      <p>一方で，取り残された人の多くはスマホを持っています．スマホは，Wi-Fiの電波を出しています．この電波を手がかりに，人のいる場所を探せないかと考えました．</p>
+    </div>
+    <figure class="fig"><svg viewBox="0 0 400 250" role="img" aria-label="ドローンが，屋根の上の人のスマホの電波を測り，データをクラウドへ送る図"><rect width="400" height="250" fill="#f4f6fa"/><path d="M292 74H350A15 15 0 0 0 350 44A21 21 0 0 0 310 38A15 15 0 0 0 292 74Z" fill="#e3edfc" stroke="#3981E7" stroke-width="1.6"/><text x="321" y="94" font-size="12" fill="#495367" text-anchor="middle">クラウド</text><rect x="212" y="168" width="60" height="44" fill="#fff" stroke="#8a97ab" stroke-width="1.4"/><polygon points="202,170 242,138 282,170" fill="#fff" stroke="#8a97ab" stroke-width="1.4" stroke-linejoin="round"/><circle cx="240" cy="118" r="6" fill="#495367"/><rect x="235" y="125" width="10" height="16" rx="4" fill="#495367"/><line x1="244" y1="129" x2="252" y2="120" stroke="#495367" stroke-width="3" stroke-linecap="round"/><rect x="250" y="110" width="7" height="10" rx="1.5" fill="#EBC145" stroke="#a77b00" stroke-width=".8"/><path d="M263 106a11 11 0 0 1 0 18M269 101a18 18 0 0 1 0 28" fill="none" stroke="#c99700" stroke-width="1.6" stroke-linecap="round"/><text x="300" y="132" font-size="12" fill="#495367">スマホの電波</text><path d="M0 198Q25 192 50 198T100 198T150 198T200 198T250 198T300 198T350 198T400 198V250H0Z" fill="#dce9f8"/><line x1="124" y1="78" x2="248" y2="114" stroke="#169a6f" stroke-width="1.6" stroke-dasharray="5 5"/><line x1="136" y1="64" x2="292" y2="60" stroke="#2a6fd6" stroke-width="1.6" stroke-dasharray="5 5"/><line x1="98" y1="70" x2="142" y2="70" stroke="#495367" stroke-width="2.4"/><ellipse cx="98" cy="64" rx="13" ry="2.6" fill="#8a97ab"/><ellipse cx="142" cy="64" rx="13" ry="2.6" fill="#8a97ab"/><line x1="98" y1="64" x2="98" y2="70" stroke="#495367" stroke-width="2"/><line x1="142" y1="64" x2="142" y2="70" stroke="#495367" stroke-width="2"/><rect x="110" y="65" width="20" height="11" rx="3" fill="#495367"/><text x="120" y="100" font-size="12" fill="#495367" text-anchor="middle">ドローン</text></svg><figcaption class="cap">図はイメージです．</figcaption></figure>
+  </div>
+</section>
+
+<section id="s2-2" data-part="2 電波を集める">
+  <div class="step"><span class="num">2</span><h2 class="h2">電波を集める</h2></div><div class="techs"><span class="tech t-iot"><img src="../assets/icon_iot.svg" alt="">IoT</span><span class="tech t-cloud"><img src="../assets/icon_cloud.svg" alt="">CLOUD</span></div>
+  <div class="body-text mt16">
+    <p>ドローンを飛ばしながら，スマホが出すWi-Fiの電波の強さを測ります（IoT）．測ったデータはクラウドに集めて計算します（クラウド）．</p>
+    <p>研究室では，料金が割安な代わりに途中で止まることがあるクラウドを，止まりにくい時間帯を選んで使う研究もしています．</p>
+  </div>
+  <ol class="flow4 mt24">
+    <li><span class="tech t-iot"><img src="../assets/icon_iot.svg" alt="">IoT</span><b>測る</b><span>ドローンで，スマホの電波の強さを測る</span></li>
+    <li><span class="tech t-cloud"><img src="../assets/icon_cloud.svg" alt="">CLOUD</span><b>集めて計算する</b><span>測ったデータをクラウドに集める</span></li>
+    <li><span class="tech t-ai"><img src="../assets/icon_ai.svg" alt="">AI</span><b>推定する</b><span>電波の強さから，人のいる場所を推定する</span></li>
+    <li><span class="tech t-crowd"><img src="../assets/icon_crowd.svg" alt="">CROWD</span><b>人の知恵を足す</b><span>VRで集めた避難のしかたのデータを使う</span></li>
+  </ol>
+</section>
+
+<section id="s2-3" data-part="3 場所を推定する">
+  <div class="step"><span class="num">3</span><h2 class="h2">場所を推定する</h2></div><div class="techs"><span class="tech t-ai"><img src="../assets/icon_ai.svg" alt="">AI</span><span class="tech t-crowd"><img src="../assets/icon_crowd.svg" alt="">CROWD</span></div>
+  <div class="split mt24">
+    <div class="body-text">
+      <p>AIが電波の強さから，人のいる場所を推定します（AI）．</p>
+      <p>また，人がどう逃げるかを知るために，VRで洪水からの避難を体験してもらい，その行動を記録しています（クラウドソーシング）．このVRで集めた避難行動の研究は，情報処理学会の論文賞を受けました．</p>
+    </div>
+    <figure class="fig"><div class="photo r43"><img src="../assets/r/bousai_vr.jpg" alt="VRで洪水からの避難を体験する人" loading="lazy"></div><figcaption class="cap">VRで洪水からの避難を体験してもらう（ぼうさいこくたい2026）</figcaption></figure>
+  </div>
+</section>
+
+<section id="s2-4" data-part="4 結果と，ほかの研究">
+  <div class="step"><span class="num">4</span><h2 class="h2">結果と，ほかの研究</h2></div>
+  <div class="result mt24"><span class="v">約200分 → <em>約19分</em></span><p>ドローンを使った実験で，人を見つけるまでの時間が短くなりました．この結果は，国際会議 CSCE 2026 で発表しました．</p></div>
+  <p class="mt24">同じように4つの技術を組み合わせて，防災のほかにも次のような研究を進めています．</p>
+  <div class="themes mt16">
+    <div class="box"><h3>農業の人手不足を助ける</h3><p>農家の方に話を聞き，人と作業を割り振るシステムをつくっています．研究室から生まれた会社が，現場で使っています．</p><div class="techs"><span class="tech t-crowd"><img src="../assets/icon_crowd.svg" alt="">CROWD</span><span class="tech t-cloud"><img src="../assets/icon_cloud.svg" alt="">CLOUD</span></div></div>
+    <div class="box"><h3>生成AIにクラウドを設定させる</h3><p>生成AIが書いたクラウドの設定が正しいかを自動で確かめ，まちがいを直します．</p><div class="techs"><span class="tech t-ai"><img src="../assets/icon_ai.svg" alt="">AI</span><span class="tech t-cloud"><img src="../assets/icon_cloud.svg" alt="">CLOUD</span></div></div>
+    <div class="box"><h3>人の力でAIの苦手を補う</h3><p>AIだけでは判断が難しい問題を，インターネットで多くの人に少しずつ解いてもらうしくみをつくります．</p><div class="techs"><span class="tech t-crowd"><img src="../assets/icon_crowd.svg" alt="">CROWD</span><span class="tech t-ai"><img src="../assets/icon_ai.svg" alt="">AI</span></div></div>
+  </div>
+  <div class="box soft mt32"><p>このように，4つの技術を組み合わせて動かすしくみ（分散システム）が，研究室の研究に共通する考え方です．くわしくは「<a href="story1.html">しくみで知る</a>」で説明しています．</p></div>
+</section>
+
+<section data-part="学会発表・起業・就職">
+  <h2 class="h2">学会発表・起業・就職</h2>
+  <p>研究は，学会での発表や，会社づくり，就職につながっています．</p>
+  <div class="mt32"><h3 class="mt8">学会発表</h3>
+<p class="mt8">研究の成果は学会で発表します．B4から発表する人が多く，M1・M2では海外の国際会議で英語で発表する人もいます．2026年度の学会発表は50件で，そのうち12件が国際会議です（4月から，予定を含む）．</p>
+<div class="confs mt24"><figure><div class="photo r43"><img src="../assets/r/conf_soc_all.jpg" alt="" loading="lazy"></div><figcaption>ソサイエティ大会2026（北海道大学）<span>B4が発表</span></figcaption></figure><figure><div class="photo r43"><img src="../assets/r/conf_candar.jpg" alt="" loading="lazy"></div><figcaption>CANDAR 2026（石垣島）<span>M1が英語で発表</span></figcaption></figure><figure><div class="photo r43"><img src="../assets/r/csce_talk.jpg" alt="" loading="lazy"></div><figcaption>CSCE 2026（ラスベガス）<span>M2が英語で発表</span></figcaption></figure><figure><div class="photo r43"><img src="../assets/r/conf_comsys.jpg" alt="" loading="lazy"></div><figcaption>ComSys 2026（金沢）<span>M1がポスター発表</span></figcaption></figure><figure><div class="photo r43"><img src="../assets/r/conf_ipsj.jpg" alt="" loading="lazy"></div><figcaption>情報処理学会 全国大会（松山大学）<span>B3が特別演習の成果を発表</span></figcaption></figure><figure><div class="photo r43"><img src="../assets/r/conf_kansai.jpg" alt="" loading="lazy"></div><figcaption>情報処理学会 関西支部大会（立命館大学）<span>M1がVRのデモ付きでポスター発表</span></figcaption></figure></div>
+<h3 class="mt40">研究から生まれた会社</h3>
+<div class="grid2 mt24">
+  <div class="box co">
+    <div class="top"><img src="../assets/r/logo_agripass.png" alt=""><h4>株式会社AGRI-PASS<small>2024年6月創業．同志社大学発のスタートアップ</small></h4></div>
+    <div class="photo"><img src="../assets/r/hearing_farmer2.jpg" alt="農家の方に話を聞く学生" loading="lazy"></div>
+    <p>農作業を請け負う会社と，そこで働く人をつなぐアプリ「アグリコ」を提供しています．きっかけは，大分県の請負会社で働く人のシフトを手作業で組んでいたことでした．研究室のOBがCEO・CTOを務め，学生も開発や農家の方への聞き取りに加わっています．</p>
+  </div>
+  <div class="box co">
+    <div class="top"><img src="../assets/r/logo_manamu.png" alt="" style="height:22px"><h4>株式会社manamu<small>2024年12月設立．研究室発の会社</small></h4></div>
+    <div class="photo"><img src="../assets/r/agrico_app.jpg" alt="アグリコの画面" loading="lazy"></div>
+    <p>研究室で身につけた技術を使って，企業の業務システムやWebアプリ，スマホアプリを開発しています．代表は大学院生です．学生は，要件を決めるところから開発まで関わっています．</p>
+  </div>
+</div>
+<p class="link-note">2社はつながっています．manamu が開発した「アグリコ」を，AGRI-PASS が農業の現場に届けています．</p>
+<h3 class="mt40">主な受賞</h3>
+<div class="mt16"><p class="cup"><b>Microsoft Imagine Cup</b>研究室のチームが日本代表に3回選ばれ，世界大会に出場しました（2008年 フランス，2009年 エジプト，2011年 アメリカ）．</p><ul class="awards"><li><span>2026年</span><div><b>優秀研究賞</b><small>電子情報通信学会 ICTSSL研究会　人とAIで犯罪を見つける研究</small></div></li><li><span>2026年</span><div><b>CDSトランザクション論文賞</b><small>情報処理学会　VRで集めた水害時の避難行動データ</small></div></li><li><span>2026年</span><div><b>グッドプレゼンテーション賞</b><small>電子情報通信学会 LOIS研究会　ピアレビューとスキルの向上</small></div></li><li><span>2025年</span><div><b>企業賞</b><small>同志社ベンチャーコンテスト　大学への寄付のクラウドファンディング</small></div></li><li><span>2025年</span><div><b>優秀ポスター賞</b><small>情報処理学会 DPSWS2025　ボクシングの打撃を深層学習で分類</small></div></li><li><span>2024年</span><div><b>学術奨励賞</b><small>電子情報通信学会　クラウドソーシングの回答方式</small></div></li><li><span>2024年</span><div><b>ローム記念プロジェクト優秀賞</b><small>同志社大学　農業の働き手のアプリ（AGRI-PASS）</small></div></li><li><span>2023年</span><div><b>LOIS若手研究者賞</b><small>電子情報通信学会 LOIS研究会　深層学習とクラウドワーカーで動画の異常を見つける</small></div></li></ul><p class="note">出典：researchmap（小板隆浩）の受賞歴と研究室ブログ．</p></div>
+<h3 class="mt40">主な内定先</h3>
+<div class="companies mt16"><span>富士通</span><span>ソニー</span><span>任天堂</span><span>日立製作所</span><span>IBM</span><span>NTTデータ</span><span>NTTドコモ</span><span>パナソニック</span><span>フューチャー</span><span>サイバーエージェント</span><span>シャープ</span><span>日本マイクロソフト</span><span>LINEヤフー</span><span>日本M&amp;Aセンター</span><span>NEC</span><span>AWS</span><span>デロイト</span><span>PKSHA Technology</span><span>ゲームフリーク</span><span>ソフトバンク</span><span>NTT</span><span>ダイキン</span><span>Honda</span><span>住友商事</span><span>GMOインターネットグループ</span></div></div>
+</section>
+<section data-part="ブログとリンク">
+  <h2 class="h2">研究室の様子</h2>
+  <p>研究室のブログから，最近の記事です．写真を押すと記事が開きます．</p>
+  <div class="blog mt24"><a href="https://nisk.doshisha.ac.jp/comsys-2026/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog01.jpg" alt="" loading="lazy"></div><div class="m">学会　2026.12</div><div class="t">ComSys 2026（金沢）でM1が発表</div></a><a href="https://nisk.doshisha.ac.jp/sig-css-2026/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog02.jpg" alt="" loading="lazy"></div><div class="m">学会　2026.12</div><div class="t">SIG-CSS（慶應義塾大学）でM2が発表</div></a><a href="https://nisk.doshisha.ac.jp/clover-festival-2026/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog05.jpg" alt="" loading="lazy"></div><div class="m">イベント　2026.11</div><div class="t">クローバー祭に「サウンドゾーン」を出展</div></a><a href="https://nisk.doshisha.ac.jp/%e3%80%90candar2026%e7%9f%b3%e5%9e%a3%e5%b3%b6%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e7%99%ba%e8%a1%a8/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog03.jpg" alt="" loading="lazy"></div><div class="m">国際会議　2026.11</div><div class="t">CANDAR 2026（石垣島）で英語発表</div></a><a href="https://nisk.doshisha.ac.jp/%e3%80%90%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2026%ef%bc%a0%e5%8c%97%e6%b5%b7%e9%81%93/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog07.jpg" alt="" loading="lazy"></div><div class="m">学会　2026.9</div><div class="t">ソサイエティ大会（北海道大学）でB4が発表</div></a><a href="https://nisk.doshisha.ac.jp/%e3%80%90%e5%90%88%e5%90%8c%e3%82%bc%e3%83%9f-2026%e7%a0%94%e7%a9%b6%e5%ae%a4%e3%80%91%e6%b4%bb%e5%8b%95%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog11.jpg" alt="" loading="lazy"></div><div class="m">研究室　2026.8</div><div class="t">ほかの学部のゼミを招いた合同ゼミ</div></a><a href="https://nisk.doshisha.ac.jp/aws-summit-japan-2026/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog12.jpg" alt="" loading="lazy"></div><div class="m">イベント　2026.7</div><div class="t">AWS Summit Japan に参加</div></a><a href="https://nisk.doshisha.ac.jp/sportsday-nov2026/" target="_blank" rel="noopener"><div class="photo"><img src="../assets/blog/blog04.jpg" alt="" loading="lazy"></div><div class="m">研究室　2026.11</div><div class="t">研究室の運動会</div></a></div>
+  <div class="links mt32">
+    <a href="https://nisk.doshisha.ac.jp/" target="_blank" rel="noopener"><b>研究室のホームページ</b><span>nisk.doshisha.ac.jp</span><small>研究，メンバー，ブログ</small></a>
+    <a href="https://zenn.dev/p/nislab" target="_blank" rel="noopener"><b>Zenn の技術記事</b><span>zenn.dev/p/nislab</span><small>研究室のメンバーが書いた記事</small></a>
+    <a href="https://nisk-doshisha.github.io/nislab-advent-calendar/2026/" target="_blank" rel="noopener"><b>NISLab Advent Calendar 2026</b><span>nisk-doshisha.github.io</span><small>12月1日から25日まで，ゼミ生が技術記事を1本ずつ公開</small></a>
+  </div>
+</section>
+<section data-part="オープンラボ">
+  <div class="openlab">
+    <div>
+      <h2 class="h2">オープンラボ</h2>
+      <p>研究室を見学して，先生や学生に話を聞くことができます．先行配属を希望する人は，早めに小板または小比賀に連絡してください．</p>
+    </div>
+    <div class="when"><b>2027年2月15日（月）</b><span>10:00〜11:00（予定）</span></div>
+  </div>
+</section>
+<section data-part="先輩たち">
+  <h2 class="h2">研究を紹介する先輩たち</h2>
+  <p>授業の後半で，研究室のB4・M1の4人が，自分の研究と研究室の様子を紹介します．</p>
+  <div class="people"><div class="person"><div class="face"><div class="ring" style="--rg:linear-gradient(135deg,#EF7F3B,#31CB97)"><img src="../assets/members/sato.jpg" alt="Sato Haruki"></div><div class="ic"><img src="../assets/icon_crowd.svg" alt=""><img src="../assets/icon_iot.svg" alt=""></div></div><div class="nm">Sato Haruki</div><div class="gr"><b>B4</b><span><span class="t-crowd">CROWD</span> × <span class="t-iot">IoT</span></span></div></div><div class="person"><div class="face"><div class="ring" style="--rg:linear-gradient(135deg,#EBC145,#31CB97)"><img src="../assets/members/hirano.jpg" alt="Hirano Shotaro"></div><div class="ic"><img src="../assets/icon_ai.svg" alt=""><img src="../assets/icon_iot.svg" alt=""></div></div><div class="nm">Hirano Shotaro</div><div class="gr"><b>B4</b><span><span class="t-ai">AI</span> × <span class="t-iot">IoT</span></span></div></div><div class="person"><div class="face"><div class="ring" style="--rg:#3981E7"><img src="../assets/members/kanno.jpg" alt="Kanno Atsuya"></div><div class="ic"><img src="../assets/icon_cloud.svg" alt=""></div></div><div class="nm">Kanno Atsuya</div><div class="gr"><b>M1</b><span><span class="t-cloud">CLOUD</span></span></div></div><div class="person"><div class="face"><div class="ring" style="--rg:linear-gradient(135deg,#EF7F3B,#EBC145)"><img src="../assets/members/noseyama.jpg" alt="Noseyama Ryota"></div><div class="ic"><img src="../assets/icon_crowd.svg" alt=""><img src="../assets/icon_ai.svg" alt=""></div></div><div class="nm">Noseyama Ryota</div><div class="gr"><b>M1</b><span><span class="t-crowd">CROWD</span> × <span class="t-ai">AI</span></span></div></div></div>
+</section>
+<section data-part="ほかの入口">
+  <h2 class="h2">ほかの入口</h2>
+  <div class="others mt24"><a class="home" href="index.html"><b>← 入口にもどる</b><span>3つの入口の一覧</span></a><a href="story1.html"><b>しくみで知る</b><span>4つの技術がそれぞれ何をして，どう組み合わさるのかを順に説明します．</span></a><a href="story3.html"><b>4年間で知る</b><span>配属されてから修士課程を終えるまでに，何をするのかを順に紹介します．</span></a></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <span>同志社大学 理工学部 情報システムデザイン学科<br>ネットワーク情報システム研究室（小板・小比賀研究室）</span>
+  <a href="https://nisk.doshisha.ac.jp/">nisk.doshisha.ac.jp</a>
+</div></footer>
+<script src="../assets/gate.js"></script><script src="../assets/track.js"></script>
+</body>
+</html>
