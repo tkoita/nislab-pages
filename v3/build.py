@@ -202,6 +202,10 @@ def build(name):
     for target, block in INSERT_BEFORE[name]:
         s = once(s, target, block + target, name)
     if name.startswith('story'):
+        # 紹介ムービーの説明文：社会に活かすことまで言う（2026-12-18）
+        s = once(s, '<p>クラウド，クラウドソーシング，AI，IoT．いろんな力を集めて，今までにない大きな力を生み出す研究室です．</p>',
+                 '<p>クラウド，クラウドソーシング，AI，IoT．いろんな力を集めて，今までにない新しい大きな力を生み出す研究室です．'
+                 'また，その力を実際に社会に活かしていくことを目指しています．</p>', name)
         # 受賞：色の意味を言い直し，賞の重みが分かる説明を足す
         s = re.sub(r'<div class="awLg">.*?</div>', AW_LEGEND, s, count=1, flags=re.S)
         s = once(s, '<div class="icup">', AW_NOTE + '<div class="icup">', name)
