@@ -92,6 +92,16 @@ article.co .coPh,article.co .facts,article.co .roles{display:none!important}
 .vwTx .key{font:900 clamp(19px,1.9vw,24px)/1.6 "Noto Sans JP",sans-serif;color:#fff}
 .vwTx .ask{color:#ffcf3a;font-weight:700}
 .vwTx .sig{color:#8f9cc2;font-size:14px;margin:4px 0 0}
+/* 研究対象の帯：見出しの下に全幅で，大きく力強く */
+.hg>.eqx{grid-column:1/-1}
+.eqx{display:block;margin-top:clamp(20px,2.6vw,36px);padding:clamp(18px,2.4vw,30px) clamp(20px,3.2vw,44px);border-radius:24px;border:3px solid transparent;background:linear-gradient(160deg,#16254f,#0a1330) padding-box,linear-gradient(90deg,var(--c4),var(--c1) 34%,var(--c3) 67%,var(--c2)) border-box;box-shadow:0 14px 56px rgba(61,139,255,.28),0 0 80px rgba(47,224,160,.14);text-align:left;word-break:keep-all}
+.eqTag{display:inline-block;margin-bottom:clamp(10px,1.3vw,18px);font:900 clamp(16px,1.6vw,22px)/1 "Noto Sans JP",sans-serif;letter-spacing:.14em;color:#03060f;background:#fff;border-radius:980px;padding:11px 16px 11px 20px}
+.eqL{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px;font:900 clamp(32px,4.6vw,64px)/1.2 "Noto Sans JP",sans-serif;color:#fff}
+.eqA{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 6px}
+.eqA small{font:800 clamp(17px,1.8vw,26px)/1.3 "Noto Sans JP",sans-serif;color:#c3cdea}
+.eqR{display:inline-flex;align-items:baseline;gap:0 .35em;white-space:nowrap}
+.eqEq{color:#c3cdea}
+.eqB{background:linear-gradient(90deg,var(--c4),var(--c1) 34%,var(--c3) 67%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
 </style>
 '''
 
@@ -115,14 +125,24 @@ CONCEPT = [
      '<div><b>集約</b><span>結果を集めて，1つの答えにする</span></div>'),
 ]
 
+# 研究対象の帯：右の列の小さな「AI社会のOS ＝ 分散システム」を，見出しの下に全幅で大きく力強く（2026-12-18 夜）
+EQ = [('<div class="eq">AI社会のOS <em>＝</em> 分散システム</div></div>',
+       '</div><div class="eqx"><span class="eqTag">研究対象</span><div class="eqL">'
+       '<span class="eqA"><span class="nb">AI社会のOS</span><small class="nb">（仕組み・システム）</small></span>'
+       '<span class="eqR"><span class="eqEq">＝</span><span class="eqB">分散システム</span></span></div></div>')]
+
 PER_PAGE = {
-    'story1': CONCEPT + [
+    'story1': CONCEPT + EQ + [
+        ('ばらばらの力を1つにまとめて動かす仕組みが「AI社会のOS」＝分散システム．それが社会の何を変えるのか，4つのステップで．',
+         'ばらばらの力を1つにまとめて動かす仕組み・システムが「AI社会のOS」＝分散システム．'
+         'AIやIoTなど分散する要素が多くなるほど，分散システムを研究することは不可欠となっている．'
+         'それが社会の何を変えるのか，4つのステップで．'),
         ('<p>考える力はある．でも，学ぶデータも計算機も足りない</p>',
          '<p>推定する力はある．でも，学習データも計算機も足りない</p>'),
         ('<p>人の知恵はある．でも，システムに届かない</p>',
          '<p>人の判断力はある．でも，システムに届かない</p>'),
     ],
-    'story2': [
+    'story2': EQ + [
         ('<b>IoT とらえる</b>', '<b>IoT センシング</b>'),
         ('<b>CLOUD 集めて計算</b>', '<b>CLOUD 分散処理</b>'),
         ('<b>AI 考える</b>', '<b>AI 位置推定</b>'),
@@ -134,7 +154,7 @@ PER_PAGE = {
         ('<b>計算する</b><em>CLOUD</em>', '<b>計算</b><em>CLOUD</em>'),
         ('<b>とらえる</b><em>IoT</em>', '<b>計測</b><em>IoT</em>'),
     ],
-    'story3': CONCEPT + [
+    'story3': CONCEPT + EQ + [
         # 「知る・つくる・発表する・羽ばたく」はどの研究室でも言えるので，この研究室の言葉に
         ('<span class="st">知る</span><span class="ss">AI社会のOSを知る</span>',
          '<span class="st">OSを知る</span><span class="ss">分散システムと4つの力</span>'),
