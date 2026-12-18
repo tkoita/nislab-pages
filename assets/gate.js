@@ -4,6 +4,7 @@
        入れないまま入口（story1〜3）へ進もうとするとポップアップ．「入れて進む」か「あとで（入れずに進む）」
      - ほかのページ（story1〜3）：開いたときにポップアップ（とじれば，そのまま見られる）．左下に「学籍番号がまだです」の札
      - とじても NAG 秒たつと，またポップアップが出る（ページを移っても数え続ける．とじた時刻はタブを閉じるまで覚える）
+   ・学籍番号は出席確認に使う．入口の入力欄とポップアップに「出席確認として使います．必ず入力を．」と目立たせて出す（2026-12-19）
    ・入れた番号はこのブラウザが覚える．受講生名簿（情報システム応用）の番号（H），TA の番号（HT），ためし用の T001〜T003 だけ通る．
      公開ページなので，番号そのものではなく「SALT＋学籍番号」の SHA-256 の先頭20桁だけを持つ
    ・閲覧情報の記録は assets/track.js（専用の記録シート「研究室紹介ページの閲覧ログ」へ送る）
@@ -94,6 +95,7 @@
       '<p class="vg-d">' + (to
         ? '先に進む前に，学籍番号を入れてください．入れると，そのまま' + (name ? '「' + esc(name) + '」' : '選んだページ') + 'が開きます．'
         : '情報システム応用の受講生のためのページです．学籍番号を入れてください．') + '</p>' +
+      '<p class="vg-att">学籍番号は，出席確認として使います．必ず入力を．</p>' +
       '<label class="vg-l">学籍番号</label>' +
       '<input class="vg-in" inputmode="numeric" placeholder="1116240000" aria-label="学籍番号">' +
       '<button type="button" class="vg-go">' + (to ? '入れて進む' : '入れる') + '</button>' +
@@ -142,8 +144,9 @@
       });
       return;
     }
-    slot.className = 'vg-inline';
+    slot.className = 'vg-inline vg-need';
     slot.innerHTML =
+      '<div class="vi-att"><span class="vi-tag">必須</span><b><span>出席確認として使います．</span><span>必ず入力を．</span></b></div>' +
       '<label class="vi-l" for="vi-in">学籍番号</label>' +
       '<input class="vi-in" id="vi-in" inputmode="numeric" autocomplete="off" placeholder="1116240000">' +
       '<button type="button" class="vi-go">入れる</button>' +
