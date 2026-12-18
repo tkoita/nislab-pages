@@ -165,11 +165,11 @@ PER_PAGE = {
 
 # 差し込み（target の直前に入れる）
 INSERT_BEFORE = {
-    # 小板の研究観：コンセプト（AI社会のOS＝分散システム）を説明したすぐ後に
-    'story1': [('</div></section><section class="stage rvs" id="s1-3"', VIEW),
+    # 小板の研究観：ページ最初の「AI社会のOSをつくる。」のすぐ下（4つのステップの前）に置き，位置づけを最初に見せる
+    'story1': [('<ol class="steps4" data-story="s1">', VIEW),
                ('<div class="pick"><div class="f4 on you">', LEGEND)],
-    'story2': [('<div class="path"><h4 class="pathH">その先に</h4>', VIEW)],
-    'story3': [('</div></section><section class="stage rvs" id="s3-2"', VIEW),
+    'story2': [('<ol class="steps4" data-story="s2">', VIEW)],
+    'story3': [('<ol class="steps4" data-story="s3">', VIEW),
                ('<div class="proj ">', LEGEND)],
     'index': [],
 }
