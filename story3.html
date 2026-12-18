@@ -1522,21 +1522,31 @@ addEventListener('load',fitHist);document.fonts&&document.fonts.ready.then(fitHi
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   for(const mq of document.querySelectorAll('.nl-story .oxQ')){
     const T=mq.querySelector('.oxQT'),dir=+(mq.dataset.dir||1),v=-dir*(+mq.dataset.v||36);
-    let x=0,half=0,hover=false,drag=null,moved=0,vis=false,last=0,hold=0;
+    // ドラッグ（マウス・指）で左右に送れる．はなすと少しすべって止まり，1.2秒後にまた流れ出す
+    let x=0,half=0,hover=false,drag=null,moved=0,vis=false,last=0,hold=0,fling=0;
     const wrap=()=>{if(half>0){while(x<=-half)x+=half;while(x>0)x-=half}};
     const measure=()=>{const h=T.scrollWidth/2;if(h>0){if(!half&&dir<0)x=-h/2;half=h;wrap()}};
     const frame=t=>{const dt=last?Math.min(.05,(t-last)/1000):0;last=t;
-      if(vis&&!reduce&&!hover&&!drag&&t>hold)x+=v*dt;wrap();
+      if(!drag&&fling){x+=fling*dt;fling*=Math.pow(.03,dt);if(Math.abs(fling)<8)fling=0;hold=t+1200}
+      else if(vis&&!reduce&&!hover&&!drag&&t>hold)x+=v*dt;wrap();
       T.style.transform='translate3d('+x.toFixed(2)+'px,0,0)';requestAnimationFrame(frame)};
     mq.addEventListener('dragstart',e=>e.preventDefault());
     mq.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true});
-    mq.addEventListener('pointerleave',()=>{hover=false});
-    mq.addEventListener('pointerdown',e=>{if(e.button>0)return;drag={id:e.pointerId,lx:e.clientX};moved=0});
-    mq.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.lx;drag.lx=e.clientX;moved+=Math.abs(dx);
-      if(moved>6&&!mq.classList.contains('drag')){mq.classList.add('drag');try{mq.setPointerCapture(e.pointerId)}catch(_){}}
-      if(moved>6){x+=dx;wrap()}});
-    const end=()=>{if(drag){drag=null;mq.classList.remove('drag');hold=performance.now()+1200}};
-    mq.addEventListener('pointerup',end);mq.addEventListener('pointercancel',end);mq.addEventListener('lostpointercapture',end);
+    mq.addEventListener('pointerleave',()=>{hover=false;if(drag&&!drag.on)drag=null});
+    mq.addEventListener('pointerdown',e=>{if(e.button>0)return;drag={id:e.pointerId,sx:e.clientX,lx:e.clientX,lt:e.timeStamp,on:false};moved=0;fling=0});
+    mq.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;
+      const dx=e.clientX-drag.lx,ms=e.timeStamp-drag.lt;drag.lx=e.clientX;drag.lt=e.timeStamp;
+      if(!drag.on){if(Math.abs(e.clientX-drag.sx)<=6)return;drag.on=true;mq.classList.add('drag');
+        try{mq.setPointerCapture(e.pointerId)}catch(_){}x+=e.clientX-drag.sx;moved=Math.abs(e.clientX-drag.sx);wrap();return}
+      x+=dx;moved+=Math.abs(dx);wrap();
+      if(ms>0)drag.vx=(drag.vx||0)*.5+dx/ms*.5});
+    // 指のときは，ブラウザが最初にさわったカードへ自動でつかまえている．それを外枠へ移したときに
+    // カードの側で lostpointercapture が出るので，外枠そのものが手放したときだけ終わりにする
+    const end=e=>{if(!drag||e.pointerId!==drag.id)return;
+      const d=drag;drag=null;mq.classList.remove('drag');hold=performance.now()+1200;
+      fling=(d.on&&!reduce&&e.type==='pointerup'&&e.timeStamp-d.lt<90)?Math.max(-2400,Math.min(2400,(d.vx||0)*1000)):0};
+    mq.addEventListener('pointerup',end);mq.addEventListener('pointercancel',end);
+    mq.addEventListener('lostpointercapture',e=>{if(e.target===mq)end(e)});
     mq.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation();moved=0}},true);
     new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)measure()}).observe(mq);
     addEventListener('resize',measure);addEventListener('load',measure);
