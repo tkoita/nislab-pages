@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""v3/ の4つのHTMLを，上の版（index.html・story1〜3.html）から書き出す．
+
+2026-12-18 の学生との打合せ（3つのHTMLのレビュー）を受けた確認用の版．
+上の版と v2/ はそのまま残す．
+
+    python3 v3/build.py
+
+で v3/index.html と v3/story1〜3.html を作り直す（HTMLを直接直さない）．
+上の版を原本から書き出し直したら，これをもう一度走らせる．
+置き換えの対象が見つからないときは止まるので，そのときは対象の文字列を直す．
+"""
+import re
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+URL = 'https://tkoita.github.io/nislab-pages/v3/'
+
+# ---------------------------------------------------------------- 共通の部品
+
+# 4つの力の色（どの場面でも，色の意味を言い直す）
+C4 = [('IoT', '#2fe0a0', 'icon_iot', 'センシング'),
+      ('CLOUD', '#3d8bff', 'icon_cloud', 'クラウドコンピューティング'),
+      ('AI', '#ffcf3a', 'icon_ai', '機械学習'),
+      ('CROWD', '#ff7a2f', 'icon_crowd', 'クラウドソーシング')]
+
+LEGEND = ('<div class="c4lg" aria-label="4つの力と色">'
+          + ''.join(f'<span style="--c:{c}"><img src="../assets/{i}.svg" alt=""><b>{n}</b>{j}</span>'
+                    for n, c, i, j in C4)
+          + '<i>CLOUD（青）と CROWD（橙）は，どちらも「クラウド」と読みます．</i></div>')
+
+AW_LEGEND = ('<div class="awLg">'
+             + ''.join(f'<span><img class="" src="../assets/{i}.svg" alt="">{n}<small>{j}</small></span>'
+                       for n, c, i, j in [C4[1], C4[3], C4[2], C4[0]])
+             + '</div>')
+
+AW_NOTE = ('<p class="awNote">4つの力のどの研究も，受賞しています．'
+           '学会の賞は，その回の発表の中から，研究者の審査で選ばれます．'
+           '「最優秀」はその回でいちばん評価の高い発表に，「優秀」は上位の発表に贈られる賞です．</p>')
+
+# 小板の研究観（打合せで「入れてほしい」と言われた話．本人の言葉から）
+VIEW = '''<div class="vw" aria-label="小板の考え">
+  <div class="vwHd"><span class="vwTag">小板の考え</span><h4><span class="nb">見えないところを，</span><span class="nb">考え続ける。</span></h4></div>
+  <div class="vwBd">
+    <div class="vwSt" aria-hidden="true">
+      <div class="see">画面・アプリ<small>見える．すぐ変わる</small></div>
+      <div class="inv">ミドルウェア<small>見えない</small></div>
+      <div class="inv">OS<small>見えない</small></div>
+      <div class="inv">ネットワーク<small>見えない</small></div>
+      <div class="cap">色のついた層を，この研究室は考え続けている</div>
+    </div>
+    <div class="vwTx">
+      <p>この研究室の研究は，ほとんど目に見えません．OS，ミドルウェア，ネットワークの制御．画面に出てくるものは，ほとんどありません．</p>
+      <p>僕も，最初はゲームをつくりたくて，CGもやりました．でも，目に見えるものは，あっという間に変わったり，なくなったりします．</p>
+      <p>だから，ずっと続けられる層を選びました．その上で何が動いても，下で支え続けるOSやミドルウェアの層です．</p>
+      <p class="key">誰にも見えないところを考え続け，いろいろな力を束ねる．それが分散システムで，この研究室の研究の芯です．</p>
+      <p class="ask">全部わからなくても大丈夫です．気になったら，研究室に聞きに来てください．</p>
+      <p class="sig">小板 隆浩（教授）</p>
+    </div>
+  </div>
+</div>
+'''
+
+CSS = '''<style id="v3css">
+/* v3：2026-12-18 の打合せを受けた版 */
+.pillar{max-width:40em;color:#fff}
+.pillar b{display:block;font-weight:900;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-bottom:2px}
+.c4lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 18px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(170,195,255,.22);font:700 14px/1.4 "Noto Sans JP",sans-serif;color:#dbe3f8}
+.c4lg span{display:inline-flex;align-items:center;gap:6px}
+.c4lg img{width:22px;height:22px}
+.c4lg b{font:900 14px "Inter",sans-serif;color:var(--c)}
+.c4lg i{font-style:normal;color:#8f9cc2;font-size:12.5px;flex-basis:100%}
+.awLg small{font:700 12px "Noto Sans JP",sans-serif;color:#9fb0d8;margin-left:2px}
+.ft strong{word-break:keep-all;overflow-wrap:anywhere}
+.awNote{margin:0;color:#dbe3f8;font-size:15.5px;line-height:1.75}
+.ict small{display:block;font:600 12.5px/1.4 "Noto Sans JP",sans-serif;color:#46557d;letter-spacing:0;text-transform:none}
+article.co .coPh,article.co .facts,article.co .roles{display:none!important}
+.vw{margin:clamp(28px,4vw,56px) 0 0;padding:clamp(20px,3vw,36px);border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(170,195,255,.22);text-align:left}
+.vwHd{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:20px}
+.vwTag{font:800 13px/1 "Noto Sans JP",sans-serif;letter-spacing:.12em;color:#03060f;background:#fff;border-radius:980px;padding:8px 14px}
+.vwHd h4{margin:0;font:900 clamp(26px,3.4vw,44px)/1.25 "Noto Sans JP",sans-serif;color:#fff}
+.vwBd{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+@media (max-width:760px){.vwBd{grid-template-columns:1fr}}
+.vwSt{display:flex;flex-direction:column;gap:6px}
+.vwSt div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 14px;border-radius:10px;font:800 15px/1.3 "Noto Sans JP",sans-serif}
+.vwSt .see{border:1px dashed rgba(255,255,255,.4);color:#c3cdea}
+.vwSt .inv{background:linear-gradient(90deg,rgba(47,224,160,.38),rgba(61,139,255,.38),rgba(255,207,58,.32),rgba(255,122,47,.38));color:#fff}
+.vwSt small{font:600 12px "Noto Sans JP",sans-serif;opacity:.85}
+.vwSt .cap{display:block;padding:4px 2px 0;font:700 12.5px/1.5 "Noto Sans JP",sans-serif;color:#8f9cc2}
+.vwTx p{margin:0 0 12px;font-size:clamp(16.5px,1.5vw,19px);line-height:1.85;color:#dbe3f8}
+.vwTx .key{font:900 clamp(19px,1.9vw,24px)/1.6 "Noto Sans JP",sans-serif;color:#fff}
+.vwTx .ask{color:#ffcf3a;font-weight:700}
+.vwTx .sig{color:#8f9cc2;font-size:14px;margin:4px 0 0}
+</style>
+'''
+
+# ---------------------------------------------------------------- 置き換え
+
+# 4つの力の言葉：砕きすぎた動詞（とらえる・計算する・考える）をやめ，専門用語に
+CONCEPT = [
+    ('<b>IoT</b><strong>とらえる</strong><p>ドローンやセンサーで，現実の世界をデータにする</p>',
+     '<b>IoT</b><strong>センシング</strong><p>ドローンやセンサーで実世界を計測し，データにする</p>'),
+    ('<b>CLOUD</b><strong>計算する</strong><p>集まったデータを，クラウドで安く速く計算する</p>',
+     '<b>CLOUD</b><strong style="font-size:clamp(19px,1.75vw,23px)">クラウド<wbr>コンピューティング</strong><p>集まったデータを，多数の計算機で分散して処理する</p>'),
+    ('<b>AI</b><strong>考える</strong><p>データから，人のいる場所や危険を推定する</p>',
+     '<b>AI</b><strong>機械学習</strong><p>データから，人のいる場所や危険を推定する</p>'),
+    ('<b>CROWD</b><strong>人の知恵を集める</strong><p>AIだけでは決められないことを，多くの人の力で解く</p>',
+     '<b>CROWD</b><strong>クラウド<wbr>ソーシング</strong><p>AIだけでは判断できない問題を，多数の人に分担して解いてもらう</p>'),
+    ('<div><b>分ける</b><span>仕事を小さく分けて，配る</span></div>',
+     '<div><b>分散</b><span>処理を分割して，多数の計算機や人に配る</span></div>'),
+    ('<div><b>つなぐ</b><span>4つの力を1つにつなぐ</span></div>',
+     '<div><b>連携</b><span>4つの力をネットワークでつなぐ</span></div>'),
+    ('<div><b>集める</b><span>結果を集めて，答えにする</span></div>',
+     '<div><b>集約</b><span>結果を集めて，1つの答えにする</span></div>'),
+]
+
+PER_PAGE = {
+    'story1': CONCEPT + [
+        ('<p>考える力はある．でも，学ぶデータも計算機も足りない</p>',
+         '<p>推定する力はある．でも，学習データも計算機も足りない</p>'),
+        ('<p>人の知恵はある．でも，システムに届かない</p>',
+         '<p>人の判断力はある．でも，システムに届かない</p>'),
+    ],
+    'story2': [
+        ('<b>IoT とらえる</b>', '<b>IoT センシング</b>'),
+        ('<b>CLOUD 集めて計算</b>', '<b>CLOUD 分散処理</b>'),
+        ('<b>AI 考える</b>', '<b>AI 位置推定</b>'),
+        ('<b>CROWD 人の知恵</b>', '<b>CROWD 行動を集める（クラウドソーシング）</b>'),
+        ('<p>とらえる・計算する・考える・人が決める．4つの層を1つに重ねて動かす分散システム．',
+         '<p>センシング（IoT）・計算（CLOUD）・推定（AI）・人の判断（CROWD）．4つの層を1つに重ねて動かすのが分散システム．'),
+        ('<b>人が決める</b><em>CROWD</em>', '<b>人の判断</b><em>CROWD</em>'),
+        ('<b>考える</b><em>AI</em>', '<b>推定</b><em>AI</em>'),
+        ('<b>計算する</b><em>CLOUD</em>', '<b>計算</b><em>CLOUD</em>'),
+        ('<b>とらえる</b><em>IoT</em>', '<b>計測</b><em>IoT</em>'),
+    ],
+    'story3': CONCEPT + [
+        # 「知る・つくる・発表する・羽ばたく」はどの研究室でも言えるので，この研究室の言葉に
+        ('<span class="st">知る</span><span class="ss">AI社会のOSを知る</span>',
+         '<span class="st">OSを知る</span><span class="ss">分散システムと4つの力</span>'),
+        ('<span class="st">つくる</span><span class="ss">テーマを選んで，研究をつくる</span>',
+         '<span class="st">研究をつくる</span><span class="ss">自分のテーマを持ち込んでもいい</span>'),
+        ('<span class="st">発表する</span><span class="ss">B3から学会へ</span>',
+         '<span class="st">学会へ</span><span class="ss">B3から，国内・海外の学会へ</span>'),
+        ('<span class="st">羽ばたく</span><span class="ss">起業・就職，その先へ</span>',
+         '<span class="st">社会へ</span><span class="ss">研究から2社．そして就職</span>'),
+        ('配属されたら，みんなは何をする？ AI社会のOSを知り，研究をつくり，学会で発表し，その先へ．',
+         '配属されたら，みんなは何をする？ AI社会のOSを知り，自分のテーマで研究をつくり，学会で発表し，社会へ．'),
+        ('<span class="nb">テーマを選んで，</span><span class="nb">研究をつくる。</span>',
+         '<span class="nb">4つの力で，</span><span class="nb">研究をつくる。</span>'),
+        ('<p>OSの上で動く研究を，自分の手でつくる．たとえば，こんなテーマ．</p>',
+         '<p>OSの上で動く研究を，自分の手でつくる．4つの力のどこから始めてもいいし，自分のやりたいテーマを持ち込んでもいい．たとえば，こんなテーマ．</p>'),
+        ('<span class="nb">そして，</span><span class="nb">その先へ。</span>',
+         '<span class="nb">研究を，</span><span class="nb">社会へ。</span>'),
+        ('<p>研究からスタートアップが生まれ，先輩たちは多くの企業へ羽ばたいている．</p>',
+         '<p>研究から，2つのスタートアップが生まれた．先輩たちの主な内定先も，ここに．</p>'),
+        ('（知る → つくる → 発表する → 羽ばたく）', '（OSを知る → 研究をつくる → 学会へ → 社会へ）'),
+    ],
+    'index': [
+        ('<ol class="steps"><li>知る</li><li>つくる</li><li>発表する</li><li>羽ばたく</li></ol>',
+         '<ol class="steps"><li>OSを知る</li><li>研究をつくる</li><li>学会へ</li><li>社会へ</li></ol>'),
+        ('<small>tkoita.github.io/nislab-pages</small>', '<small>tkoita.github.io/nislab-pages/v3</small>'),
+    ],
+}
+
+# 差し込み（target の直前に入れる）
+INSERT_BEFORE = {
+    # 小板の研究観：コンセプト（AI社会のOS＝分散システム）を説明したすぐ後に
+    'story1': [('</div></section><section class="stage rvs" id="s1-3"', VIEW),
+               ('<div class="pick"><div class="f4 on you">', LEGEND)],
+    'story2': [('<div class="path"><h4 class="pathH">その先に</h4>', VIEW)],
+    'story3': [('</div></section><section class="stage rvs" id="s3-2"', VIEW),
+               ('<div class="proj ">', LEGEND)],
+    'index': [],
+}
+
+
+def qr_svg(url):
+    import qrcode
+    q = qrcode.QRCode(border=0, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    q.add_data(url)
+    q.make(fit=True)
+    m = q.get_matrix()
+    n = len(m)
+    d = ''.join(f'M{x} {y}h1v1h-1z' for y, row in enumerate(m) for x, v in enumerate(row) if v)
+    return f'<svg viewBox="0 0 {n} {n}" shape-rendering="crispEdges"><path d="{d}"/></svg>'
+
+
+def once(s, old, new, name):
+    n = s.count(old)
+    if n != 1:
+        raise SystemExit(f'{name}: 「{old[:60]}」が {n} か所（1か所のはず）')
+    return s.replace(old, new)
+
+
+def build(name):
+    s = (ROOT / f'{name}.html').read_text(encoding='utf-8')
+    # 1つ上の assets/ を使う
+    s = re.sub(r'(["\'(])assets/', r'\1../assets/', s)
+    for old, new in PER_PAGE[name]:
+        s = once(s, old, new, name)
+    for target, block in INSERT_BEFORE[name]:
+        s = once(s, target, block + target, name)
+    if name.startswith('story'):
+        # 受賞：色の意味を言い直し，賞の重みが分かる説明を足す
+        s = re.sub(r'<div class="awLg">.*?</div>', AW_LEGEND, s, count=1, flags=re.S)
+        s = once(s, '<div class="icup">', AW_NOTE + '<div class="icup">', name)
+        s = once(s, '<span class="ict">Microsoft Imagine Cup</span>',
+                 '<span class="ict">Microsoft Imagine Cup<small>世界中の学生が参加するITコンテスト</small></span>', name)
+        # 先輩たち（PRESENTERS）：見出しの直後に4つの力の凡例
+        i = s.index('<div class="oxMemHd">')
+        j = s.index('</div>', i) + len('</div>')
+        s = s[:j] + LEGEND + s[j:]
+    if name == 'index':
+        # 入口：研究室の柱をはっきり置く
+        s = once(s, '</h1>', '</h1>\n    <p class="lead pillar"><b>研究室の柱は「分散システム」</b>'
+                 'センサー（IoT）・計算機（CLOUD）・AI・人（CROWD）．ばらばらの力を束ねて動かす，目に見えない仕組みをつくっています．</p>', name)
+        # QRコードを v3 のURLに
+        s = re.sub(r'(<div class="code">)<svg.*?</svg>', lambda m: m.group(1) + qr_svg(URL), s, count=1, flags=re.S)
+    s = once(s, '</head>', '<meta name="robots" content="noindex">\n' + CSS + '</head>', name)
+    (HERE / f'{name}.html').write_text(s, encoding='utf-8')
+    print('wrote', f'v3/{name}.html')
+
+
+if __name__ == '__main__':
+    for n in ['index', 'story1', 'story2', 'story3']:
+        build(n)
