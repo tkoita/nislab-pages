@@ -40,8 +40,8 @@ AW_NOTE = ('<p class="awNote">4つの力のどの研究も，受賞していま�
            '「最優秀」はその回でいちばん評価の高い発表に，「優秀」は上位の発表に贈られる賞です．</p>')
 
 # 小板の研究観（打合せで「入れてほしい」と言われた話．本人の言葉から）
-VIEW = '''<div class="vw" aria-label="小板の考え">
-  <div class="vwHd"><span class="vwTag">小板の考え</span><h4><span class="nb">見えないところを，</span><span class="nb">考え続ける。</span></h4></div>
+VIEW = '''<div class="vw" aria-label="研究スタンス">
+  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">見えないところを，</span><span class="nb">考え続ける。</span></h4></div>
   <div class="vwBd">
     <div class="vwSt" aria-hidden="true">
       <div class="see">画面・アプリ<small>見える．すぐ変わる</small></div>
