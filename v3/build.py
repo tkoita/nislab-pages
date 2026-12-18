@@ -235,7 +235,7 @@ def build(name):
     if name == 'index':
         # 入口：研究室の柱をはっきり置く
         s = once(s, '</h1>', '</h1>\n    <p class="lead pillar"><b>研究室の柱は「分散システム」</b>'
-                 'センサー（IoT）・計算機（CLOUD）・AI・人（CROWD）．ばらばらの力を束ねて動かす，目に見えない仕組みをつくっています．</p>', name)
+                 'KEYWORD：センサー（IoT）・計算機（CLOUD）・AI・人（CROWD）</p>', name)
         # QRコードを v3 のURLに
         s = re.sub(r'(<div class="code">)<svg.*?</svg>', lambda m: m.group(1) + qr_svg(URL), s, count=1, flags=re.S)
     s = once(s, '</head>', '<meta name="robots" content="noindex">\n' + CSS + '</head>', name)
