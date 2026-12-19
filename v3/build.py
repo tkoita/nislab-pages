@@ -139,6 +139,12 @@ PER_PAGE = {
          '<p>推定する力はある．でも，学習データも計算機も足りない</p>'),
         ('<p>人の知恵はある．でも，システムに届かない</p>',
          '<p>人の判断力はある．でも，システムに届かない</p>'),
+        # 「パソコン → OS → ソフト」「AI社会 → AI社会のOS → 研究」の2行の図を削除（2026-12-19）
+        ('  <div class="ana">' '\n'
+         '      <div class="anr"><span class="anl">パソコン</span><span class="anp">CPU・メモリ・ディスク</span><span class="ana_">→</span><span class="anp os">OS</span><span class="ana_">→</span><span class="anp">ソフトが動く</span></div>' '\n'
+         '      <div class="anr hi"><span class="anl">AI社会</span><span class="anp">IoT・CLOUD・AI・CROWD</span><span class="ana_">→</span><span class="anp os">AI社会のOS<small>＝分散システム</small></span><span class="ana_">→</span><span class="anp">研究が動く</span></div>' '\n'
+         '    </div>',
+         ''),
     ],
     'story2': EQ + [
         ('<b>IoT とらえる</b>', '<b>IoT センシング</b>'),
