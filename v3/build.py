@@ -41,7 +41,7 @@ AW_NOTE = ('<p class="awNote">4つの力のどの研究も，受賞していま�
 
 # 小板の研究観（打合せで「入れてほしい」と言われた話．本人の言葉から）
 VIEW = '''<div class="vw" aria-label="研究スタンス">
-  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">見えないところを，</span><span class="nb">考え続ける。</span></h4></div>
+  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">見えないところが，</span><span class="nb">一番楽しく，</span><span class="nb">美味しい．</span></h4></div>
   <div class="vwBd">
     <div class="vwSt" aria-hidden="true">
       <div class="see">画面・アプリ<small>見える．すぐ変わる</small></div>
@@ -131,7 +131,7 @@ EQ = [('<div class="eq">AI社会のOS <em>＝</em> 分散システム</div></div
 PER_PAGE = {
     'story1': CONCEPT + EQ + [
         ('ばらばらの力を1つにまとめて動かす仕組みが「AI社会のOS」＝分散システム．それが社会の何を変えるのか，4つのステップで．',
-         '分散している力や情報を1つにまとめて動かす仕組み・システムが「AI社会のOS」＝分散システム．'
+         '分散している力や情報を1つにまとめて動かす仕組み・システムが「AI社会のOS」＝分散システムである．'
          'AIやIoTなど分散する要素が多くなるほど，見えないコアである分散システムに関する研究は非常に重要となる．'
          'NISLab では，実社会の問題に対する分散システムの研究による解決を目指す．'
          '絵に描いた餅ではなく，本当に使える強い研究に取り組んでいる．'),
