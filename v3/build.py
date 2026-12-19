@@ -142,6 +142,9 @@ PER_PAGE = {
         # 01 の見出し（2026-12-19）
         ('<h3><span class="nb">ばらばらでは，</span><span class="nb">解けない。</span></h3>',
          '<h3><span class="nb">例：</span><span class="nb">見える世界から</span></h3>'),
+        # 02 の見出し（2026-12-19）
+        ('<h3><span class="nb">4つの力を，</span><span class="nb">1つのOSに。</span></h3>',
+         '<h3><span class="nb">対象とする</span><span class="nb">研究技術</span></h3>'),
         # 「パソコン → OS → ソフト」「AI社会 → AI社会のOS → 研究」の2行の図を削除（2026-12-19）
         ('  <div class="ana">' '\n'
          '      <div class="anr"><span class="anl">パソコン</span><span class="anp">CPU・メモリ・ディスク</span><span class="ana_">→</span><span class="anp os">OS</span><span class="ana_">→</span><span class="anp">ソフトが動く</span></div>' '\n'
