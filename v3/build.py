@@ -148,6 +148,9 @@ PER_PAGE = {
         # 03 の見出し（2026-12-19）
         ('<h3><span class="nb">OSの上で，</span><span class="nb">研究が動いた。</span></h3>',
          '<h3><span class="nb">例：</span><span class="nb">実現したい世界観</span></h3>'),
+        # 04 の見出し（2026-12-19）
+        ('<h3><span class="nb">みんなは，</span><span class="nb">どこから始める？</span></h3>',
+         '<h3><span class="nb">NISLab</span></h3>'),
         # 「パソコン → OS → ソフト」「AI社会 → AI社会のOS → 研究」の2行の図を削除（2026-12-19）
         ('  <div class="ana">' '\n'
          '      <div class="anr"><span class="anl">パソコン</span><span class="anp">CPU・メモリ・ディスク</span><span class="ana_">→</span><span class="anp os">OS</span><span class="ana_">→</span><span class="anp">ソフトが動く</span></div>' '\n'
