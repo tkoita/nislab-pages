@@ -5,13 +5,19 @@
 
 入口：https://tkoita.github.io/nislab-pages/
 
-- しくみで知る（ばらばら → つなぐ → 動いた → どこから始める？）：https://tkoita.github.io/nislab-pages/story1.html
+- しくみで知る（例：見える世界から → 対象とする研究技術 → 例：実現したい世界観 → 研究室の取組み）：https://tkoita.github.io/nislab-pages/story1.html
 - 物語で知る（洪水の夜，1人を見つけるまで）：https://tkoita.github.io/nislab-pages/story2.html
-- 4年間で知る（知る → つくる → 発表する → 羽ばたく）：https://tkoita.github.io/nislab-pages/story3.html
+- 4年間で知る（OSを知る → 研究をつくる → 学会へ → 社会へ）：https://tkoita.github.io/nislab-pages/story3.html
 
 どのページも，最初の画面は研究室紹介（ロゴと紹介動画）で，開くたびに10種類のデザインから1つがランダムに選ばれます（URLの末尾に `?d=3` のように1〜10を付けると，そのデザインに固定）．
 
-story1〜3.html は，原本（tkoita/movie の labpage，private）から書き出したものです．
+2026-12-19 から，トップの4つのHTMLは v3/ と同じ中身です（下の「打合せを受けた版（v3/）」）．`python3 v3/build.py` で v3/ と一緒に書き出します（HTMLを直接直さない）．v3 との違いは，入口のQRコードと表示URLがトップのものになっていることと，検索エンジンに載せない設定（noindex）がないことだけです．
+
+## 置き換える前のトップの版（v1/）
+
+2026-12-19 までトップにあった版です（原本 tkoita/movie の labpage，private から書き出したもの）．v3/build.py はこれを原本として読みます．検索エンジンには載せない設定（noindex）にしています．
+
+入口：https://tkoita.github.io/nislab-pages/v1/
 
 ## 飾りを減らした版（v2/）
 
@@ -29,9 +35,9 @@ story1〜3.html は，原本（tkoita/movie の labpage，private）から書き
 - 文言は `v2/build.py` にまとめてあり，`python3 v2/build.py` で4つのHTMLを書き出す（HTMLを直接直さない）．見た目は `v2/site.css`
 - 学籍番号の入口（assets/gate.js）と閲覧ログ（assets/track.js）は上の版と共通．ログのページ名は `v2/index`・`v2/story1` のようにフォルダ名付きで記録され，区切りは各セクションの `data-part` の名前になる
 
-## 打合せを受けた確認用の版（v3/）
+## 打合せを受けた版（v3/）
 
-2026-12-18 の学生との打合せ（3つのHTMLのレビュー）を受けて，上の版をもとに直した確認用の版です．上の版と v2/ はそのまま残しています．検索エンジンには載せない設定（noindex）にしています．
+2026-12-18 の学生との打合せ（3つのHTMLのレビュー）を受けて，置き換える前のトップの版（v1/）をもとに直した版です．2026-12-19 にトップをこの中身に置き換えました．v3/ 自体は検索エンジンに載せない設定（noindex）で，QRコードは v3 のURLのままです．
 
 入口：https://tkoita.github.io/nislab-pages/v3/
 
@@ -49,7 +55,7 @@ story1〜3.html は，原本（tkoita/movie の labpage，private）から書き
 - 見出しの下に「研究対象：AI社会のOS（仕組み・システム）＝分散システム」を全幅の帯で大きく置いた（右の列の小さな「AI社会のOS ＝ 分散システム」から．3つのページとも）．しくみで知るの説明文は「仕組み・システム」とし，「AIやIoTなど分散する要素が多くなるほど，分散システムを研究することは不可欠となっている．」を足した（2026-12-18 夜）
 - 4年間で知るのステップを，どの研究室でも言える「知る・つくる・発表する・羽ばたく」から「OSを知る・研究をつくる・学会へ・社会へ」に．02 に「自分のやりたいテーマを持ち込んでもいい」を足した
 
-- 中身は `v3/build.py` にまとめてあり，`python3 v3/build.py` で上の版から4つのHTMLを書き出す（HTMLを直接直さない）．上の版を原本から書き出し直したときも，これを走らせる
+- 中身は `v3/build.py` にまとめてあり，`python3 v3/build.py` で v1/ から v3/ とトップの4つのHTMLを書き出す（HTMLを直接直さない）
 - 閲覧ログのページ名は `v3/index`・`v3/story1` のように記録される
 
 ## マウスカーソルのキラキラ（assets/cursor.js）

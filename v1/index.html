@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NISLab 研究室紹介 — 3つの入口</title>
+<meta name="description" content="同志社大学 ネットワーク情報システム研究室（小板・小比賀研究室）の研究室紹介．「しくみ」「物語」「4年間」の3つの入口があり，どこから見てもよい．">
+<meta name="theme-color" content="#060B1F">
+<meta property="og:title" content="NISLab 研究室紹介 — 3つの入口">
+<meta property="og:description" content="AI社会のOSをつくる．同じ研究室を，しくみ・物語・4年間の3つの入口から．">
+<link rel="icon" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=M+PLUS+1:wght@400;500;700;800;900&display=swap">
+<script>
+(function(){var r=matchMedia('(prefers-reduced-motion: reduce)').matches;document.documentElement.className+=r?' js still':' js boot';})();
+</script>
+<style>
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+:root{
+  --ground:#060B1F;--panel:#0A1330;--ink:#EEF3FF;--sub:#A9B6D9;--dim:#6F7DA6;
+  --sky:#8FD3EA;--iot:#31CB97;--cloud:#3981E7;--ai:#EBC145;--crowd:#EF7F3B;--moon:#F5EFC4;
+  --jp:"M PLUS 1","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+  --la:"Chakra Petch","M PLUS 1",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ground)}
+body{margin:0;min-height:100vh;color:var(--ink);font:500 17px/1.85 var(--jp);font-feature-settings:"palt";-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background:
+    radial-gradient(60vw 40vw at 88% -6%,rgba(57,129,231,.30),transparent 70%),
+    radial-gradient(50vw 36vw at -6% 30%,rgba(49,203,151,.12),transparent 70%),
+    radial-gradient(70vw 40vw at 50% 105%,rgba(239,127,59,.12),transparent 70%),
+    var(--ground)}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+.veil{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0,transparent 55%,rgba(6,11,31,.55) 100%),
+  repeating-linear-gradient(180deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px)}
+.wrap{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left)) 0 max(18px,env(safe-area-inset-right))}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+
+/* ---------- hero ---------- */
+.hero{display:grid;gap:26px;padding:clamp(26px,6vw,76px) 0 clamp(30px,5vw,56px)}
+@media(min-width:960px){.hero{grid-template-columns:minmax(0,1fr) 232px;align-items:end;column-gap:56px}}
+.brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand img{height:clamp(40px,5vw,54px);width:auto;display:block;filter:drop-shadow(0 0 18px rgba(143,211,234,.35))}
+.brand span{font:500 clamp(12.5px,1.3vw,14px)/1.5 var(--jp);color:var(--sub);border-left:1px solid rgba(169,182,217,.35);padding-left:14px}
+h1{margin:clamp(18px,3vw,30px) 0 0;font:900 clamp(46px,7.6vw,100px)/1.08 var(--jp);letter-spacing:.01em}
+h1 .ln{display:block;width:max-content;max-width:100%;
+  background:linear-gradient(100deg,#fff 0%,#fff 38%,#bfe9f7 58%,var(--sky) 72%,#fff 100%);background-size:220% 100%;background-position:0 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.ready h1 .ln{animation:sheen 2.4s 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes sheen{from{background-position:120% 0}to{background-position:0 0}}
+h1 .c{position:relative}
+h1 .c .r{position:absolute;left:0;top:0;color:var(--sky);opacity:.85;-webkit-text-fill-color:var(--sky);font-weight:700}
+h1 .c.wait .f{visibility:hidden}
+.lead{max-width:34em;margin:clamp(18px,2.4vw,26px) 0 0;font-size:clamp(16.5px,1.5vw,19px);color:#d7e0f7}
+.lead b{color:var(--ink);font-weight:800}
+.notes{list-style:none;margin:clamp(20px,2.6vw,30px) 0 0;padding:0;display:grid;gap:12px 28px}
+@media(min-width:700px){.notes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.notes li{display:grid;grid-template-columns:30px 1fr;gap:2px 12px;align-items:start;font-size:14.5px;line-height:1.7;color:var(--sub)}
+.notes svg{grid-row:span 2;width:30px;height:30px;margin-top:2px}
+.notes b{color:var(--ink);font-weight:800;font-size:15.5px}
+
+/* QR（PC・プロジェクタ用） */
+.qr{display:none}
+@media(min-width:960px){
+  .qr{display:block;position:relative;padding:16px 16px 14px;background:rgba(10,19,48,.78);border:1px solid rgba(143,211,234,.35);
+    clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);text-align:center}
+  .qr .code{position:relative;background:#EEF3FF;padding:12px;overflow:hidden}
+  .qr .code svg{display:block;width:100%;height:auto;fill:#0A1330}
+  .qr .code::after{content:"";position:absolute;left:0;right:0;height:26%;top:-26%;
+    background:linear-gradient(180deg,transparent,rgba(57,129,231,.28),transparent);animation:qrscan 3.6s ease-in-out infinite}
+  .qr p{margin:10px 0 0;font:700 14px/1.5 var(--jp)}
+  .qr small{display:block;font:600 12.5px/1.4 var(--la);color:var(--sub);letter-spacing:.02em}
+}
+@keyframes qrscan{0%,15%{top:-26%}85%,100%{top:100%}}
+
+/* ---------- portals ---------- */
+.pick-h{margin:0 0 18px;font:800 clamp(20px,2.2vw,26px)/1.4 var(--jp);display:flex;align-items:center;gap:14px}
+.pick-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(143,211,234,.5),transparent)}
+.portals{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.portals{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+
+.pw{--rx:0deg;--ry:0deg;--mx:50%;--my:30%;position:relative;
+  transform:perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .4s cubic-bezier(.2,.7,.2,1),filter .4s,opacity .6s var(--dl,0s);
+  filter:drop-shadow(0 18px 36px rgba(0,0,0,.45))}
+.pw:hover,.pw:focus-within{filter:drop-shadow(0 0 26px color-mix(in srgb,var(--k) 42%,transparent)) drop-shadow(0 18px 36px rgba(0,0,0,.45))}
+.portal{--cut:22px;display:flex;height:100%;padding:1.5px;text-decoration:none;color:var(--ink);
+  clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut));
+  background:linear-gradient(150deg,var(--e1),rgba(143,211,234,.14) 40%,rgba(143,211,234,.10) 60%,var(--e2));transition:transform .6s cubic-bezier(.2,.7,.2,1) var(--dl,0s)}
+.portal:focus-visible{outline:none}
+.pw:has(.portal:focus-visible){outline:3px solid var(--k);outline-offset:6px}
+.pw:hover .portal,.pw:focus-within .portal{background:conic-gradient(from var(--a),var(--e1),var(--e2),var(--e3),var(--e1));animation:edge 3.2s linear infinite}
+@keyframes edge{to{--a:360deg}}
+.in{--c2:calc(var(--cut) - .88px);flex:1;display:flex;flex-direction:column;min-width:0;background:var(--panel);
+  clip-path:polygon(var(--c2) 0,100% 0,100% calc(100% - var(--c2)),calc(100% - var(--c2)) 100%,0 100%,0 var(--c2))}
+.vis{position:relative;aspect-ratio:16/10;overflow:hidden;background:#050A1C;isolation:isolate}
+.vis svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vis::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 72%,rgba(10,19,48,.85))}
+.pw:hover .vis::after{background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.10),transparent 42%),linear-gradient(180deg,transparent 72%,rgba(10,19,48,.85))}
+.vis::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;z-index:3;pointer-events:none;opacity:0;
+  background:linear-gradient(90deg,transparent,var(--k),transparent);box-shadow:0 0 16px 2px var(--k)}
+.txt{flex:1;display:flex;flex-direction:column;padding:16px clamp(18px,2vw,24px) 22px}
+.txt h3{margin:0;font:900 clamp(24px,2.4vw,29px)/1.3 var(--jp);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.txt h3 small{font:600 13px/1 var(--la);color:var(--k);letter-spacing:.04em}
+.txt p{margin:8px 0 0;font-size:15px;line-height:1.75;color:var(--sub)}
+.txt p b{color:var(--ink);font-weight:700}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.steps li{position:relative;padding-top:10px;font:700 13px/1.45 var(--jp);color:var(--dim);transition:color .4s;word-break:keep-all;overflow-wrap:anywhere}
+.steps li::before,.steps li::after{content:"";position:absolute;left:0;top:0;height:3px;border-radius:2px}
+.steps li::before{right:0;background:rgba(169,182,217,.18)}
+.steps li::after{width:0;background:var(--k);box-shadow:0 0 10px var(--k)}
+.steps li.done{color:var(--sub)}
+.steps li.done::after{width:100%;opacity:.55}
+.steps li.on{color:var(--ink)}
+.steps li.on::after{animation:fill var(--d,2800ms) linear forwards}
+.still .steps li{color:var(--sub)}
+.still .steps li::after{width:100%;opacity:.6}
+@keyframes fill{from{width:0}to{width:100%}}
+.go{margin-top:auto;padding-top:20px}
+.go span{display:inline-flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;font:800 15.5px/1.2 var(--jp);
+  background:color-mix(in srgb,var(--k) 14%,transparent);border:1px solid color-mix(in srgb,var(--k) 60%,transparent);
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);transition:background .25s,color .25s}
+.go svg{width:22px;height:22px;flex:none;transition:transform .25s}
+.pw:hover .go span,.portal:focus-visible .go span{background:var(--k);color:#06102a}
+.pw:hover .go svg{transform:translateX(3px)}
+
+@media(min-width:620px) and (max-width:899px){
+  .in{flex-direction:row}
+  .vis{width:48%;flex:none;aspect-ratio:auto;min-height:270px}
+  .vis::after{background:linear-gradient(90deg,transparent 75%,rgba(10,19,48,.8))}
+}
+
+.p-logic{--k:#8FD3EA;--e1:#31CB97;--e2:#3981E7;--e3:#EBC145}
+.p-story{--k:#5CC8FF;--e1:#3981E7;--e2:#EBC145;--e3:#5CC8FF}
+.p-journey{--k:#FF9A4A;--e1:#EF7F3B;--e2:#F5EFC4;--e3:#EBC145}
+
+/* ---- SVG 共通 ---- */
+.word{font:700 96px var(--la);fill:none;stroke:rgba(238,243,255,.075);stroke-width:1.2px;letter-spacing:-.01em}
+.tw{animation:tw 3.4s ease-in-out infinite alternate}
+.tw:nth-child(3n){animation-delay:-1.3s}.tw:nth-child(4n){animation-delay:-2.2s}
+@keyframes tw{from{opacity:.25}to{opacity:1}}
+
+/* ---- しくみ（Logic） ---- */
+.L .beam{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;opacity:.9;transition:stroke-dashoffset 1.1s cubic-bezier(.6,0,.2,1)}
+.L .pk{opacity:0;transition:opacity .4s}
+.L .core{opacity:.3;transition:opacity .8s}
+.L .hex{fill:#0A1330;stroke:var(--sky);stroke-width:1.6;transition:fill .6s}
+.L .os{font:700 20px var(--la);fill:var(--ink);text-anchor:middle;letter-spacing:.06em}
+.L .ring{fill:none;stroke:var(--sky);stroke-width:1.2;stroke-dasharray:2 7;animation:spin 14s linear infinite}
+.L .ring2{fill:none;stroke:rgba(143,211,234,.35);stroke-width:1;stroke-dasharray:30 14;animation:spin 22s linear infinite reverse}
+.L .halo{opacity:0;transform-origin:0 0;transition:opacity .6s}
+.L .nd{transition:transform 1.1s cubic-bezier(.6,0,.2,1)}
+.L .nr{fill:rgba(10,19,48,.85);stroke:rgba(169,182,217,.35);stroke-width:1}
+.L .nl{font:600 10.5px var(--la);fill:var(--sub);text-anchor:middle;letter-spacing:.08em}
+.L .q{font:800 22px var(--jp);fill:var(--sub);opacity:0;transition:opacity .5s}
+.L .pick{opacity:0;transition:opacity .4s}
+.L .pick path{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round}
+[data-phase="0"] .L .n1{transform:translate(-18px,-14px)}
+[data-phase="0"] .L .n2{transform:translate(20px,-12px)}
+[data-phase="0"] .L .n3{transform:translate(16px,14px)}
+[data-phase="0"] .L .n4{transform:translate(-20px,12px)}
+[data-phase="0"] .L .nw{animation:wob 2.6s ease-in-out infinite alternate}
+[data-phase="0"] .L .n2 .nw{animation-delay:-.9s}[data-phase="0"] .L .n3 .nw{animation-delay:-1.7s}
+[data-phase="0"] .L .q{opacity:.7}
+[data-phase="0"] .L .beam{transition-duration:.35s}
+[data-phase="1"] .L .beam,[data-phase="2"] .L .beam,[data-phase="3"] .L .beam{stroke-dashoffset:0}
+[data-phase="1"] .L .core{opacity:.7}
+[data-phase="2"] .L .core,[data-phase="3"] .L .core{opacity:1}
+[data-phase="2"] .L .pk,[data-phase="3"] .L .pk{opacity:1}
+[data-phase="2"] .L .hex,[data-phase="3"] .L .hex{fill:rgba(143,211,234,.16)}
+[data-phase="2"] .L .halo,[data-phase="3"] .L .halo{opacity:1;animation:pulse 1.4s ease-in-out infinite alternate}
+[data-phase="3"] .L .pick{opacity:1}
+[data-phase="3"] .L .pick{animation:hop 2.8s cubic-bezier(.7,0,.3,1) infinite}
+@keyframes wob{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{from{transform:scale(.88)}to{transform:scale(1.1)}}
+@keyframes hop{0%,18%{transform:translate(78px,70px)}25%,43%{transform:translate(322px,70px)}50%,68%{transform:translate(322px,206px)}75%,93%{transform:translate(78px,206px)}100%{transform:translate(78px,70px)}}
+
+/* ---- 物語（Story） ---- */
+.S .scene{transition:opacity .8s}
+.S .wv1{animation:wv 6s linear infinite}
+.S .wv2{animation:wv2 4.2s linear infinite}
+@keyframes wv{to{transform:translateX(-100px)}}
+@keyframes wv2{to{transform:translateX(-70px)}}
+.S .rain{animation:rain .7s linear infinite;transition:opacity .8s}
+@keyframes rain{from{transform:translate(0,-40px)}to{transform:translate(-12px,0)}}
+.S .phone{animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.S .rip{fill:none;stroke:var(--ai);stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center}
+.S .q{font:800 22px var(--jp);fill:var(--sub);transition:opacity .5s}
+.S .drone-pos{transform:translate(-70px,58px);transition:transform 2.3s cubic-bezier(.45,0,.2,1)}
+.S .cone{opacity:0;transition:opacity .5s;transform-origin:0 0}
+.S .rotor{animation:rot .12s linear infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes rot{to{transform:scaleX(.35)}}
+.S .lock{opacity:0;transform:scale(1.9);transition:opacity .35s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.S .lock path{fill:none;stroke:var(--ai);stroke-width:2.4;stroke-linecap:round}
+.S .lock text{font:800 12px var(--jp);fill:var(--ai);text-anchor:middle}
+.S .hud{opacity:0;transition:opacity .5s .2s}
+.S .hud .t1{font:700 11px var(--jp);fill:var(--sub)}
+.S .hud .t2{font:700 15px var(--jp);fill:var(--dim)}
+.S .hud .t3{font:900 34px var(--jp);fill:var(--ai)}
+.S .stack{opacity:0;transition:opacity .4s}
+.S .pl{opacity:0;transform:translateY(26px);transition:opacity .5s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.S .pl text{font:600 10.5px var(--la);letter-spacing:.08em}
+.S .stack .ttl{font:900 15px var(--jp);fill:var(--ink);text-anchor:middle}
+[data-phase="0"] .S .drone-pos{transition:none}
+[data-phase="1"] .S .drone-pos{transform:translate(176px,52px)}
+[data-phase="2"] .S .drone-pos{transform:translate(264px,56px)}
+[data-phase="3"] .S .drone-pos{transform:translate(460px,10px)}
+[data-phase="1"] .S .cone,[data-phase="2"] .S .cone{opacity:1}
+[data-phase="1"] .S .cone{animation:sweep 1.3s ease-in-out infinite alternate}
+[data-phase="1"] .S .q,[data-phase="2"] .S .q,[data-phase="3"] .S .q{opacity:0}
+[data-phase="1"] .S .rip,[data-phase="2"] .S .rip{animation:rip 1.8s ease-out infinite}
+.S .rip2{animation-delay:.6s!important}.S .rip3{animation-delay:1.2s!important}
+@keyframes rip{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(3.4)}}
+@keyframes sweep{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+[data-phase="2"] .S .lock{opacity:1;transform:scale(1)}
+[data-phase="2"] .S .hud{opacity:1}
+[data-phase="2"] .S .rain,[data-phase="3"] .S .rain{opacity:.25}
+[data-phase="3"] .S .scene{opacity:.22}
+[data-phase="3"] .S .stack{opacity:1}
+[data-phase="3"] .S .pl{opacity:1;transform:none;transition-delay:calc(var(--j)*.16s)}
+
+/* ---- 4年間（Journey） ---- */
+.J .sun{opacity:.55;transition:opacity 1.2s}
+.J .track{fill:none;stroke:rgba(245,239,196,.22);stroke-width:1.6;stroke-dasharray:2 6}
+.J .trail{fill:none;stroke:url(#Jtrail);stroke-width:3.6;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px rgba(239,127,59,.8))}
+.J .wp circle{fill:#0A1330;stroke:rgba(245,239,196,.35);stroke-width:1.4;transition:fill .4s,stroke .4s}
+.J .wp .g{fill:none;stroke:rgba(245,239,196,.45);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+.J .wp.on circle{fill:#3a1d12;stroke:#FFB36B}
+.J .wp.on .g{stroke:#FFE7A8}
+.J .wp .ring{fill:none;stroke:#FFB36B;opacity:0;transform-box:fill-box;transform-origin:center}
+.J .wp.hit .ring{animation:ring 1s ease-out}
+@keyframes ring{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+.J .places,.J .rays,.J .fut{opacity:0;transition:opacity .6s}
+.J .places text{font:600 9.5px var(--jp);fill:var(--sub)}
+.J .places circle{fill:#FFB36B}
+.J .rays line{stroke:#FFE7A8;stroke-width:1.6;stroke-linecap:round}
+.J .fut rect{fill:rgba(239,127,59,.16);stroke:#FF9A4A;stroke-width:1}
+.J .fut text{font:800 12px var(--jp);fill:#FFE7A8;text-anchor:middle}
+[data-phase="2"] .J .places{opacity:1}
+[data-phase="3"] .J .rays,[data-phase="3"] .J .fut{opacity:1}
+[data-phase="3"] .J .rays{animation:spin 9s linear infinite}
+[data-phase="3"] .J .sun{opacity:1}
+.J .comet{transition:opacity .45s}
+
+/* ---- boot：開いたときの1回だけの演出 ---- */
+.boot h1{opacity:0}
+.boot .brand,.boot .lead,.boot .notes,.boot .qr,.boot .pick-h{opacity:0;transform:translateY(10px)}
+.brand,.lead,.notes,.qr,.pick-h{transition:opacity .7s var(--t,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--t,0s)}
+.lead{--t:.5s}.notes{--t:.7s}.qr{--t:.85s}.pick-h{--t:.8s}
+.boot .pw{opacity:0}
+.boot .portal{transform:translateY(18px)}
+.boot .vis svg{clip-path:inset(0 0 100% 0)}
+.vis svg{clip-path:inset(0);transition:clip-path 1s cubic-bezier(.6,0,.2,1) var(--dl,0s)}
+.ready .vis::before{animation:scan 1s var(--dl,0s) cubic-bezier(.6,0,.2,1) both}
+@keyframes scan{0%{top:0;opacity:1}88%{opacity:1}100%{top:100%;opacity:0}}
+
+footer{position:relative;z-index:1;margin-top:clamp(40px,6vw,72px);padding:22px 0 calc(30px + env(safe-area-inset-bottom));border-top:1px solid rgba(169,182,217,.16);
+  color:var(--dim);font-size:13.5px;line-height:1.8;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between}
+footer a{color:var(--sub);text-underline-offset:3px}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+<!-- gate:start --><link rel="stylesheet" href="../assets/gate.css"><!-- gate:end -->
+<meta name="robots" content="noindex">
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="brand">
+      <img src="../assets/logo_bright.png" alt="NISLab">
+      <span>同志社大学 ネットワーク情報システム研究室<br>小板・小比賀研究室</span>
+    </div>
+    <h1 aria-label="AI社会のOSをつくる。"><span class="ln" aria-hidden="true" data-t="AI社会の">AI社会の</span><span class="ln" aria-hidden="true" data-t="OSをつくる。">OSをつくる。</span></h1>
+    <p class="lead">研究室紹介を<b>3種類</b>用意しました．3つとも同じ研究室の紹介で，ちがうのは入口と語り方だけです．順番はありません．<b>気になった入口から，どこからでも</b>見てください．</p>
+    <ul class="notes">
+      <li>
+        <svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#8FD3EA" stroke-width="1.4" stroke-dasharray="3 3"/><circle cx="15" cy="15" r="5" fill="#8FD3EA"/></svg>
+        <b>どれも研究室紹介</b><span>紹介ムービーから始まり，研究・学会発表・起業・就職までわかります．</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="6" cy="22" r="3.4" fill="#31CB97"/><circle cx="15" cy="8" r="3.4" fill="#3981E7"/><circle cx="24" cy="22" r="3.4" fill="#EF7F3B"/><path d="M6 22 15 8 24 22Z" fill="none" stroke="#A9B6D9" stroke-width="1.2" stroke-dasharray="2 2.5"/></svg>
+        <b>どこから見てもOK</b><span>1つだけでも，3つ全部でも．途中でほかの入口に移っても大丈夫です．</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="6" width="22" height="16" rx="2" fill="none" stroke="#EBC145" stroke-width="1.4"/><path d="M11 26h8" stroke="#EBC145" stroke-width="1.4" stroke-linecap="round"/><path d="M10 14a5 5 0 0 1 9-3M20 14a5 5 0 0 1-9 3" fill="none" stroke="#EBC145" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <b>開くたびに変わる</b><span>最初の画面は，10種類のデザインから1つが選ばれます．</span>
+      </li>
+    </ul>
+  </div>
+  <aside class="qr" aria-label="スマホで開くためのQRコード">
+    <div class="code"><svg viewBox="0 0 29 29" shape-rendering="crispEdges"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM11 0h1v1h-1zM15 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM14 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM16 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM24 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM16 12h1v1h-1zM17 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM2 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM16 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM27 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM3 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM3 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM27 19h1v1h-1zM28 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM8 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM14 25h1v1h-1zM19 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM20 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM12 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM23 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM17 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM27 28h1v1h-1z"/></svg></div>
+    <p>スマホでも開けます</p>
+    <small>tkoita.github.io/nislab-pages</small>
+  </aside>
+</header>
+
+<main>
+  <div class="vg-inline" data-vg-inline></div>
+  <h2 class="pick-h">どの入口から入る？</h2>
+  <div class="portals">
+
+    <!-- しくみ -->
+    <div class="pw p-logic" style="--dl:.95s" data-cursor="logic">
+      <a class="portal" href="story1.html" data-kind="logic" data-phase="2">
+        <div class="in">
+          <div class="vis">
+            <svg class="L" viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <pattern id="Ldots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8FD3EA" opacity=".16"/></pattern>
+                <radialGradient id="Lhalo"><stop offset="0" stop-color="#8FD3EA" stop-opacity=".55"/><stop offset=".55" stop-color="#3981E7" stop-opacity=".16"/><stop offset="1" stop-color="#3981E7" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect width="400" height="280" fill="url(#Ldots)"/>
+              <text class="word" x="-6" y="276">Logic</text>
+              <path id="Lb1" class="beam" pathLength="100" d="M78 70 L200 138" stroke="#31CB97"/>
+              <path id="Lb2" class="beam" pathLength="100" d="M322 70 L200 138" stroke="#3981E7"/>
+              <path id="Lb3" class="beam" pathLength="100" d="M322 206 L200 138" stroke="#EBC145"/>
+              <path id="Lb4" class="beam" pathLength="100" d="M78 206 L200 138" stroke="#EF7F3B"/>
+              <g class="pk">
+                <circle r="3.4" fill="#7ff0c8"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#Lb1"/></animateMotion></circle>
+                <circle r="3.4" fill="#8fbcff"><animateMotion dur="1.4s" begin="-.35s" repeatCount="indefinite"><mpath href="#Lb2"/></animateMotion></circle>
+                <circle r="3.4" fill="#ffe07a"><animateMotion dur="1.4s" begin="-.7s" repeatCount="indefinite"><mpath href="#Lb3"/></animateMotion></circle>
+                <circle r="3.4" fill="#ffa36b"><animateMotion dur="1.4s" begin="-1.05s" repeatCount="indefinite"><mpath href="#Lb4"/></animateMotion></circle>
+                <circle r="2.2" fill="#fff"><animateMotion dur="1.4s" begin="-.7s" repeatCount="indefinite"><mpath href="#Lb1"/></animateMotion></circle>
+                <circle r="2.2" fill="#fff"><animateMotion dur="1.4s" begin="-1.05s" repeatCount="indefinite"><mpath href="#Lb2"/></animateMotion></circle>
+                <circle r="2.2" fill="#fff"><animateMotion dur="1.4s" begin="0s" repeatCount="indefinite"><mpath href="#Lb3"/></animateMotion></circle>
+                <circle r="2.2" fill="#fff"><animateMotion dur="1.4s" begin="-.35s" repeatCount="indefinite"><mpath href="#Lb4"/></animateMotion></circle>
+              </g>
+              <g transform="translate(200 138)">
+                <g class="core">
+                  <circle class="halo" r="74" fill="url(#Lhalo)"/>
+                  <circle class="ring2" r="58"/>
+                  <circle class="ring" r="47"/>
+                  <polygon class="hex" points="0,-33 28.6,-16.5 28.6,16.5 0,33 -28.6,16.5 -28.6,-16.5"/>
+                  <text class="os" y="7">OS</text>
+                </g>
+              </g>
+              <text class="q" x="128" y="112">？</text>
+              <text class="q" x="252" y="190">？</text>
+              <g transform="translate(78 70)"><g class="nd n1"><g class="nw"><circle class="nr" r="29"/><image href="../assets/icon_iot.svg" x="-21" y="-21" width="42" height="42"/><text class="nl" y="45">IoT</text></g></g></g>
+              <g transform="translate(322 70)"><g class="nd n2"><g class="nw"><circle class="nr" r="29"/><image href="../assets/icon_cloud.svg" x="-21" y="-21" width="42" height="42"/><text class="nl" y="45">CLOUD</text></g></g></g>
+              <g transform="translate(322 206)"><g class="nd n3"><g class="nw"><circle class="nr" r="29"/><image href="../assets/icon_ai.svg" x="-21" y="-21" width="42" height="42"/><text class="nl" y="45">AI</text></g></g></g>
+              <g transform="translate(78 206)"><g class="nd n4"><g class="nw"><circle class="nr" r="29"/><image href="../assets/icon_crowd.svg" x="-21" y="-21" width="42" height="42"/><text class="nl" y="45">CROWD</text></g></g></g>
+              <g class="pick" style="transform:translate(78px,70px)"><path d="M-36 -24v-12h12M24 -36h12v12M36 24v12h-12M-24 36h-12v-12"/></g>
+            </svg>
+          </div>
+          <div class="txt">
+            <h3>しくみで知る<small>Logic</small></h3>
+            <p>ばらばらの力を，1つの「OS」にまとめると何が起きる？ <b>研究室の考え方を，順を追って納得したい人</b>に．</p>
+            <ol class="steps"><li>ばらばら</li><li>つなぐ</li><li>動いた</li><li>どこから<wbr>始める？</li></ol>
+            <div class="go"><span>しくみから見る<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 6.5 13.5 11 9 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- 物語 -->
+    <div class="pw p-story" style="--dl:1.1s" data-cursor="story">
+      <a class="portal" href="story2.html" data-kind="story" data-phase="2">
+        <div class="in">
+          <div class="vis">
+            <svg class="S" viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="Ssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030819"/><stop offset=".7" stop-color="#0A1D49"/><stop offset="1" stop-color="#0A1D49"/></linearGradient>
+                <linearGradient id="Ssea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14408a" stop-opacity=".9"/><stop offset="1" stop-color="#030A1E"/></linearGradient>
+                <linearGradient id="Ssea2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a63b8" stop-opacity=".55"/><stop offset="1" stop-color="#030A1E" stop-opacity=".9"/></linearGradient>
+                <linearGradient id="Scone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CC8FF" stop-opacity=".6"/><stop offset="1" stop-color="#5CC8FF" stop-opacity="0"/></linearGradient>
+                <radialGradient id="Sph"><stop offset="0" stop-color="#EBC145" stop-opacity=".9"/><stop offset="1" stop-color="#EBC145" stop-opacity="0"/></radialGradient>
+                <pattern id="Srain" width="24" height="40" patternUnits="userSpaceOnUse"><path d="M20 0 14 14M8 20 2 34" stroke="#9fc4ff" stroke-opacity=".32" stroke-width="1"/></pattern>
+              </defs>
+              <rect width="400" height="280" fill="url(#Ssky)"/>
+              <g class="scene">
+                <g fill="#cfe0ff" opacity=".6"><circle cx="97" cy="67" r="0.8"/><circle cx="363" cy="59" r="1"/><circle cx="30" cy="6" r="0.8"/><circle cx="106" cy="31" r="1"/><circle cx="188" cy="101" r="0.8"/><circle cx="160" cy="104" r="0.6"/><circle cx="253" cy="105" r="1"/><circle cx="157" cy="6" r="0.6"/><circle cx="66" cy="115" r="0.6"/><circle cx="122" cy="8" r="0.8"/><circle cx="189" cy="87" r="0.8"/><circle cx="284" cy="111" r="0.8"/><circle cx="289" cy="71" r="0.6"/><circle cx="349" cy="15" r="0.6"/></g>
+                <circle cx="340" cy="44" r="13" fill="#F5EFC4" opacity=".18"/>
+                <g>
+                  <rect x="232" y="176" width="58" height="56" fill="#0C2150" stroke="#2c4f8f"/>
+                  <rect x="247" y="188" width="12" height="11" fill="#1b3a7a"/>
+                  <polygon points="220,180 261,146 302,180" fill="#10275C" stroke="#3f6cb8" stroke-width="1.5"/>
+                </g>
+                <g>
+                  <circle cx="256" cy="134" r="5" fill="#d3def7"/>
+                  <path d="M250 151 252 141Q256 138 260 141L262 151Z" fill="#d3def7"/>
+                  <path d="M259 142 265 134" stroke="#d3def7" stroke-width="2.4" stroke-linecap="round"/>
+                  <circle cx="267" cy="131" r="12" fill="url(#Sph)" class="phone"/>
+                  <rect x="265" y="128" width="4.4" height="6.4" rx="1" fill="#EBC145" class="phone"/>
+                  <circle class="rip" cx="267" cy="131" r="8"/><circle class="rip rip2" cx="267" cy="131" r="8"/><circle class="rip rip3" cx="267" cy="131" r="8"/>
+                </g>
+                <text class="q" x="282" y="118">？</text>
+                <text class="q" x="198" y="150">？</text>
+                <path class="wv2" d="M0 204 Q 17.5 199 35.0 204 T 70 204 T 105 204 T 140 204 T 175 204 T 210 204 T 245 204 T 280 204 T 315 204 T 350 204 T 385 204 T 420 204 T 455 204 T 490 204 T 525 204 T 560 204 T 595 204 T 630 204 T 665 204 T 700 204 T 735 204 T 770 204 T 805 204 L800 280 L0 280 Z" fill="url(#Ssea2)"/>
+                <path class="wv1" d="M0 194 Q 25.0 187 50.0 194 T 100 194 T 150 194 T 200 194 T 250 194 T 300 194 T 350 194 T 400 194 T 450 194 T 500 194 T 550 194 T 600 194 T 650 194 T 700 194 T 750 194 T 800 194 L800 280 L0 280 Z" fill="url(#Ssea)"/>
+                <rect class="rain" x="0" y="-40" width="420" height="330" fill="url(#Srain)"/>
+                <text class="word" x="-6" y="276">Story</text>
+              </g>
+              <g class="drone-pos"><g>
+                <polygon class="cone" points="0,6 -36,92 36,92" fill="url(#Scone)"/>
+                <path d="M-15 -2 15 -2M-15 2 15 2" stroke="#7fa8e8" stroke-width="1"/>
+                <rect x="-9" y="-4" width="18" height="8" rx="3" fill="#dce8ff"/>
+                <line x1="-17" y1="0" x2="17" y2="0" stroke="#dce8ff" stroke-width="2"/>
+                <ellipse class="rotor" cx="-17" cy="-4" rx="8" ry="1.6" fill="#bcd3ff"/>
+                <ellipse class="rotor" cx="17" cy="-4" rx="8" ry="1.6" fill="#bcd3ff"/>
+                <circle cx="0" cy="5" r="1.8" fill="#5CC8FF"/>
+              </g></g>
+              <g transform="translate(262 140)"><g class="lock">
+                <path d="M-24 -10v-12h12M12 -22h12v12M24 10v12h-12M-12 22h-12v-12"/>
+                <text y="-30">発見</text>
+              </g></g>
+              <g class="hud">
+                <text class="t1" x="22" y="34">捜索時間</text>
+                <text class="t2" x="22" y="58">約200分</text>
+                <line x1="20" y1="53" x2="84" y2="53" stroke="#6F7DA6" stroke-width="1.6"/>
+                <text class="t3" x="20" y="98">約19分</text>
+              </g>
+              <g class="stack" transform="translate(178 222)">
+                <g class="pl" style="--j:0"><polygon points="-72,0 0,-22 72,0 0,22" fill="#31CB97" fill-opacity=".26" stroke="#31CB97"/><text x="82" y="4" fill="#7ff0c8">IoT</text></g>
+                <g class="pl" style="--j:1"><g transform="translate(0 -30)"><polygon points="-72,0 0,-22 72,0 0,22" fill="#3981E7" fill-opacity=".26" stroke="#5c9cf5"/><text x="82" y="4" fill="#8fbcff">CLOUD</text></g></g>
+                <g class="pl" style="--j:2"><g transform="translate(0 -60)"><polygon points="-72,0 0,-22 72,0 0,22" fill="#EBC145" fill-opacity=".24" stroke="#EBC145"/><text x="82" y="4" fill="#ffe07a">AI</text></g></g>
+                <g class="pl" style="--j:3"><g transform="translate(0 -90)"><polygon points="-72,0 0,-22 72,0 0,22" fill="#EF7F3B" fill-opacity=".26" stroke="#EF7F3B"/><text x="82" y="4" fill="#ffa36b">CROWD</text></g></g>
+                <g class="pl" style="--j:4"><text class="ttl" y="-124">AI社会のOS</text></g>
+              </g>
+            </svg>
+          </div>
+          <div class="txt">
+            <h3>物語で知る<small>Story</small></h3>
+            <p>洪水の夜，屋根の上に取り残された1人を見つけるまで．<b>研究が動く場面を，物語で一気に見たい人</b>に．</p>
+            <ol class="steps"><li>その夜</li><li>空から</li><li>見つけた</li><li>その正体</li></ol>
+            <div class="go"><span>物語から見る<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 6.5 13.5 11 9 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- 4年間 -->
+    <div class="pw p-journey" style="--dl:1.25s" data-cursor="journey">
+      <a class="portal" href="story3.html" data-kind="journey" data-phase="3">
+        <div class="in">
+          <div class="vis">
+            <svg class="J" viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="Jtrail" gradientUnits="userSpaceOnUse" x1="34" y1="250" x2="372" y2="34"><stop offset="0" stop-color="#EF7F3B"/><stop offset=".6" stop-color="#EBC145"/><stop offset="1" stop-color="#F5EFC4"/></linearGradient>
+                <radialGradient id="Jglow"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".95"/><stop offset=".35" stop-color="#EF7F3B" stop-opacity=".5"/><stop offset="1" stop-color="#EF7F3B" stop-opacity="0"/></radialGradient>
+                <radialGradient id="Jsun" cx=".78" cy=".02" r=".85"><stop offset="0" stop-color="#EF7F3B" stop-opacity=".45"/><stop offset=".45" stop-color="#8a3b6a" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+              </defs>
+              <rect width="400" height="280" fill="#070A21"/>
+              <rect class="sun" width="400" height="280" fill="url(#Jsun)"/>
+              <g fill="#F5EFC4" opacity=".7"><circle cx="131" cy="34" r="1.5" class="tw"/><circle cx="326" cy="22" r="1.2" class="tw"/><circle cx="203" cy="11" r="1"/><circle cx="98" cy="112" r="0.6"/><circle cx="53" cy="48" r="1.5"/><circle cx="28" cy="119" r="0.6"/><circle cx="22" cy="172" r="0.8"/><circle cx="216" cy="116" r="1.2"/><circle cx="75" cy="118" r="1.5" class="tw"/><circle cx="42" cy="144" r="1.2" class="tw"/><circle cx="85" cy="137" r="1"/><circle cx="187" cy="185" r="0.8"/><circle cx="315" cy="141" r="0.8" class="tw"/><circle cx="122" cy="101" r="0.8"/><circle cx="117" cy="196" r="0.6"/><circle cx="69" cy="71" r="1"/><circle cx="381" cy="19" r="1.2"/><circle cx="347" cy="65" r="1.5"/><circle cx="199" cy="160" r="0.6"/><circle cx="374" cy="97" r="1.5" class="tw"/><circle cx="291" cy="65" r="1.2"/><circle cx="326" cy="60" r="1"/><circle cx="140" cy="188" r="0.8" class="tw"/><circle cx="50" cy="16" r="0.8" class="tw"/><circle cx="101" cy="81" r="1" class="tw"/><circle cx="180" cy="112" r="0.8"/><circle cx="343" cy="59" r="1"/><circle cx="272" cy="79" r="0.8" class="tw"/><circle cx="73" cy="49" r="0.8" class="tw"/><circle cx="330" cy="40" r="0.8" class="tw"/><circle cx="168" cy="76" r="1.2"/><circle cx="53" cy="172" r="1.2"/><circle cx="294" cy="94" r="1.5"/><circle cx="158" cy="82" r="0.6"/><circle cx="161" cy="41" r="0.8"/><circle cx="47" cy="122" r="0.6" class="tw"/><circle cx="63" cy="24" r="0.8"/><circle cx="32" cy="45" r="1" class="tw"/><circle cx="103" cy="72" r="0.8"/><circle cx="49" cy="100" r="1"/><circle cx="126" cy="32" r="1.5"/><circle cx="108" cy="166" r="0.8"/><circle cx="84" cy="191" r="0.8" class="tw"/><circle cx="217" cy="9" r="1.2"/><circle cx="256" cy="22" r="0.8"/><circle cx="360" cy="74" r="0.8"/></g>
+              <text class="word" x="-6" y="276">Journey</text>
+              <path class="track" d="M34 250C190 252 236 150 372 34"/>
+              <path id="Jp" class="trail" pathLength="100" d="M34 250C190 252 236 150 372 34"/>
+              <g class="places">
+                <circle cx="214" cy="104" r="2.4"/><text x="220" y="107">ラスベガス</text>
+                <circle cx="300" cy="168" r="2.4"/><text x="306" y="171">石垣島</text>
+                <circle cx="190" cy="150" r="2.4"/><text x="146" y="153">北海道</text>
+              </g>
+              <g class="wp" transform="translate(75 248)"><circle class="ring" r="14"/><circle r="14"/><path class="g" d="M-7 -4 0 -2 7 -4 7 5 0 7 -7 5Z M0 -2V7"/></g>
+              <g class="wp" transform="translate(183 207)"><circle class="ring" r="14"/><circle r="14"/><path class="g" d="M-3.5 -5 -8 0 -3.5 5M3.5 -5 8 0 3.5 5M1.5 -6 -1.5 6"/></g>
+              <g class="wp" transform="translate(270 131)"><circle class="ring" r="14"/><circle r="14"/><path class="g" d="M-2.6 -7h5.2v8a2.6 2.6 0 0 1-5.2 0Z M-6 0a6 6 0 0 0 12 0 M0 6v3"/></g>
+              <g class="wp" transform="translate(350 53)"><circle class="ring" r="14"/><circle r="14"/><path class="g" d="M-7 2 7 -6 2 7 0 2Z M0 2 7 -6"/></g>
+              <g class="rays" style="transform-origin:350px 53px">
+                <line x1="350" y1="31" x2="350" y2="22"/><line x1="350" y1="75" x2="350" y2="84"/><line x1="328" y1="53" x2="319" y2="53"/><line x1="372" y1="53" x2="381" y2="53"/>
+                <line x1="334" y1="37" x2="328" y2="31"/><line x1="366" y1="69" x2="372" y2="75"/><line x1="366" y1="37" x2="372" y2="31"/><line x1="334" y1="69" x2="328" y2="75"/>
+              </g>
+              <g class="fut">
+                <rect x="200" y="22" width="52" height="24"/><text x="226" y="39">起業</text>
+                <rect x="236" y="56" width="52" height="24"/><text x="262" y="73">就職</text>
+              </g>
+              <g class="comet" transform="translate(350 53)"><circle r="18" fill="url(#Jglow)"/><circle r="3.8" fill="#fff"/></g>
+            </svg>
+          </div>
+          <div class="txt">
+            <h3>4年間で知る<small>Journey</small></h3>
+            <p>研究室に入ったら，何をする？ <b>B3からM2までの道のりで，自分の未来を想像したい人</b>に．</p>
+            <ol class="steps"><li>知る</li><li>つくる</li><li>発表する</li><li>羽ばたく</li></ol>
+            <div class="go"><span>4年間から見る<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 6.5 13.5 11 9 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <span>同志社大学 理工学部 情報システムデザイン学科<br>ネットワーク情報システム研究室（小板・小比賀研究室）</span>
+  <a href="https://nisk.doshisha.ac.jp/">nisk.doshisha.ac.jp</a>
+</footer>
+</div>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const still = root.classList.contains('still');
+
+  /* ---------- 背景：分散システムのネットワーク ---------- */
+  const cv = document.getElementById('net'), g = cv.getContext('2d');
+  const COLS = ['49,203,151', '57,129,231', '235,193,69', '239,127,59', '143,211,234', '143,211,234'];
+  let W = 0, H = 0, nodes = [], packets = [], mouse = null, R = 140;
+  function size() {
+    const d = Math.min(2, window.devicePixelRatio || 1);
+    W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
+    R = Math.max(110, Math.min(160, W * .2));
+    const n = Math.round(Math.max(26, Math.min(78, W * H / 17000)));
+    nodes = Array.from({length: n}, () => ({x: Math.random() * W, y: Math.random() * H,
+      vx: (Math.random() - .5) * .28, vy: (Math.random() - .5) * .28, c: COLS[Math.random() * COLS.length | 0], r: Math.random() * 1.4 + .9}));
+    packets = [];
+  }
+  function draw(move) {
+    g.clearRect(0, 0, W, H);
+    for (const p of nodes) {
+      if (move) { p.x += p.vx; p.y += p.vy;
+        if (p.x < -20) p.x = W + 20; if (p.x > W + 20) p.x = -20; if (p.y < -20) p.y = H + 20; if (p.y > H + 20) p.y = -20; }
+    }
+    g.lineWidth = 1;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i];
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j], dx = a.x - b.x, dy = a.y - b.y, d2 = dx * dx + dy * dy;
+        if (d2 < R * R) {
+          const k = 1 - Math.sqrt(d2) / R;
+          g.strokeStyle = `rgba(${a.c},${k * .22})`; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(b.x, b.y); g.stroke();
+          if (move && packets.length < 14 && Math.random() < .0009) packets.push({a, b, t: 0, s: .008 + Math.random() * .01});
+        }
+      }
+      if (mouse) {
+        const dx = a.x - mouse.x, dy = a.y - mouse.y, d = Math.hypot(dx, dy);
+        if (d < R * 1.2) { g.strokeStyle = `rgba(143,211,234,${(1 - d / (R * 1.2)) * .45})`; g.beginPath(); g.moveTo(a.x, a.y); g.lineTo(mouse.x, mouse.y); g.stroke(); }
+      }
+    }
+    for (let i = packets.length - 1; i >= 0; i--) {
+      const q = packets[i]; q.t += q.s;
+      if (q.t >= 1) { packets.splice(i, 1); continue; }
+      const x = q.a.x + (q.b.x - q.a.x) * q.t, y = q.a.y + (q.b.y - q.a.y) * q.t;
+      g.fillStyle = `rgba(${q.a.c},.95)`; g.beginPath(); g.arc(x, y, 1.8, 0, 7); g.fill();
+      g.fillStyle = `rgba(${q.a.c},.18)`; g.beginPath(); g.arc(x, y, 5, 0, 7); g.fill();
+    }
+    for (const p of nodes) { g.fillStyle = `rgba(${p.c},.85)`; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.fill(); }
+  }
+  size(); addEventListener('resize', () => { size(); if (still) draw(false); });
+  if (still) draw(false);
+  else {
+    addEventListener('pointermove', e => { if (e.pointerType === 'mouse') mouse = {x: e.clientX, y: e.clientY}; }, {passive: true});
+    document.addEventListener('pointerleave', () => mouse = null);
+    let last = 0;
+    const loop = t => { if (!document.hidden && t - last > 30) { draw(true); last = t; } requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+
+  /* ---------- 見出し：文字が解読されて現れる ---------- */
+  const KANA = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモラリルレロワ', LAT = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+  const lines = [...document.querySelectorAll('h1 .ln')];
+  function decode() {
+    let idx = 0; const cs = [];
+    lines.forEach(ln => {
+      const t = ln.dataset.t; ln.textContent = '';
+      for (const ch of t) {
+        const c = document.createElement('span'); c.className = 'c wait';
+        const f = document.createElement('span'); f.className = 'f'; f.textContent = ch;
+        const r = document.createElement('span'); r.className = 'r';
+        c.append(f, r); ln.append(c);
+        cs.push({c, r, ch, at: 180 + idx * 70 + Math.random() * 120, set: /[A-Za-z0-9]/.test(ch) ? LAT : KANA}); idx++;
+      }
+    });
+    const t0 = performance.now();
+    const step = now => {
+      const el = now - t0; let busy = false;
+      for (const o of cs) {
+        if (!o.c.classList.contains('wait')) continue;
+        if (el >= o.at) { o.c.classList.remove('wait'); o.r.textContent = ''; }
+        else { busy = true; if (el > o.at - 520) o.r.textContent = o.set[Math.random() * o.set.length | 0]; }
+      }
+      if (busy) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  /* ---------- 3つの入口：4つの段階を順にくり返す ---------- */
+  const PH = 2800;
+  const portals = [...document.querySelectorAll('.portal')];
+  const STILL = {logic: 2, story: 2, journey: 3};
+
+  // 4年間：彗星を道すじに沿って動かす
+  const J = document.querySelector('.J'), jp = J.querySelector('#Jp'), comet = J.querySelector('.comet'), wps = [...J.querySelectorAll('.wp')];
+  const JF = [.10, .38, .66, .93], JL = jp.getTotalLength();
+  let jf = 0, janim = 0;
+  function jset(f) {
+    jf = f; const pt = jp.getPointAtLength(Math.max(0, Math.min(1, f)) * JL);
+    comet.setAttribute('transform', `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+    jp.style.strokeDashoffset = (100 - Math.min(1, f) * 100).toFixed(2);
+    wps.forEach((w, i) => { const on = f >= JF[i] - .005; if (on && !w.classList.contains('on')) { w.classList.add('on', 'hit'); setTimeout(() => w.classList.remove('hit'), 1000); } if (!on) w.classList.remove('on'); });
+  }
+  function jto(to, ms, done) {
+    cancelAnimationFrame(janim); const from = jf, t0 = performance.now();
+    const st = now => { let k = Math.min(1, (now - t0) / ms); k = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; jset(from + (to - from) * k); if (k < 1) janim = requestAnimationFrame(st); else if (done) done(); };
+    janim = requestAnimationFrame(st);
+  }
+  function journey(n, prev) {
+    if (n === 0 && prev === 3) {
+      comet.style.opacity = 0;
+      const t0 = performance.now();
+      const out = now => { const k = Math.min(1, (now - t0) / 500); jp.style.strokeDashoffset = (-100 * k).toFixed(2); if (k < 1) requestAnimationFrame(out); else { wps.forEach(w => w.classList.remove('on')); jf = 0; jset(0); comet.style.opacity = 1; jto(JF[0], 900); } };
+      requestAnimationFrame(out);
+    } else jto(n === 3 ? 1 : JF[n], 1300);
+  }
+
+  portals.forEach((p, i) => {
+    const lis = [...p.querySelectorAll('.steps li')]; let k = -1;
+    const set = (n, dur) => {
+      const prev = k; k = n; p.dataset.phase = n; p.style.setProperty('--d', dur + 'ms');
+      lis.forEach((li, j) => { li.classList.toggle('done', j < n); li.classList.remove('on'); });
+      void p.offsetWidth; lis[n].classList.add('on');
+      if (p.dataset.kind === 'journey') journey(n, prev);
+    };
+    if (still) { p.dataset.phase = STILL[p.dataset.kind]; if (p.dataset.kind === 'journey') jset(1); return; }
+    const first = PH + 900 + i * 650;
+    jset(0);
+    set(0, first);
+    const tick = () => { set((k + 1) % 4, PH); setTimeout(tick, PH); };
+    setTimeout(tick, first);
+  });
+  if (still) { jset(1); document.querySelectorAll('svg').forEach(v => v.pauseAnimations && v.pauseAnimations()); }
+
+  /* ---------- PC：入口が指先に合わせて傾く ---------- */
+  if (!still && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.pw').forEach(w => {
+      w.addEventListener('pointermove', e => {
+        const r = w.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        w.style.setProperty('--ry', ((x - .5) * 9).toFixed(2) + 'deg'); w.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg');
+        w.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); w.style.setProperty('--my', (y * 160).toFixed(1) + '%');
+      });
+      w.addEventListener('pointerleave', () => { w.style.setProperty('--rx', '0deg'); w.style.setProperty('--ry', '0deg'); });
+    });
+  }
+
+  /* ---------- 開いたときの演出 ---------- */
+  if (!still) {
+    const go = () => { if (!root.classList.contains('boot')) return; requestAnimationFrame(() => { root.classList.remove('boot'); root.classList.add('ready'); decode(); }); };
+    (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 700))]) : Promise.resolve()).then(go);
+  }
+})();
+</script>
+<!-- cursor:start --><script src="../assets/cursor.js" data-theme="soft"></script><!-- cursor:end -->
+<!-- gate:start --><script src="../assets/gate.js"></script><script src="../assets/track.js"></script><!-- gate:end -->
+</body>
+</html>

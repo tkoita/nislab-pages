@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""v3/ の4つのHTMLを，上の版（index.html・story1〜3.html）から書き出す．
+"""v3/ の4つのHTMLと，トップ（index.html・story1〜3.html）を，v1/ の版から書き出す．
 
-2026-12-18 の学生との打合せ（3つのHTMLのレビュー）を受けた確認用の版．
-上の版と v2/ はそのまま残す．
+2026-12-18 の学生との打合せ（3つのHTMLのレビュー）を受けた版．
+2026-12-19 から，トップも v3 と同じ中身にした（QRコードと表示URLだけトップのもの）．
+置き換える前のトップの版は v1/ に移し，これを原本として読む．v2/ はそのまま．
 
     python3 v3/build.py
 
-で v3/index.html と v3/story1〜3.html を作り直す（HTMLを直接直さない）．
-上の版を原本から書き出し直したら，これをもう一度走らせる．
+で v3/index.html・v3/story1〜3.html と，トップの4つを作り直す（HTMLを直接直さない）．
 置き換えの対象が見つからないときは止まるので，そのときは対象の文字列を直す．
 """
 import re
@@ -16,6 +16,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 URL = 'https://tkoita.github.io/nislab-pages/v3/'
+TOP_URL = 'https://tkoita.github.io/nislab-pages/'
+# 原本：置き換える前のトップの版（2026-12-19 に v1/ へ移した）
+SRC = ROOT / 'v1'
 
 # ---------------------------------------------------------------- 共通の部品
 
@@ -232,7 +235,8 @@ def once(s, old, new, name):
 
 
 def build(name):
-    s = (ROOT / f'{name}.html').read_text(encoding='utf-8')
+    s = (SRC / f'{name}.html').read_text(encoding='utf-8')
+    s = s.replace('<meta name="robots" content="noindex">\n', '')
     # 1つ上の assets/ を使う
     s = re.sub(r'(["\'(])assets/', r'\1../assets/', s)
     for old, new in PER_PAGE[name]:
@@ -261,6 +265,13 @@ def build(name):
         s = re.sub(r'(<div class="code">)<svg.*?</svg>', lambda m: m.group(1) + qr_svg(URL), s, count=1, flags=re.S)
     s = once(s, '</head>', '<meta name="robots" content="noindex">\n' + CSS + '</head>', name)
     (HERE / f'{name}.html').write_text(s, encoding='utf-8')
+    # トップ（https://tkoita.github.io/nislab-pages/）にも同じ中身を書き出す（2026-12-19〜）
+    t = s.replace('../assets/', 'assets/')
+    t = t.replace('<meta name="robots" content="noindex">\n', '')
+    if name == 'index':
+        t = once(t, '<small>tkoita.github.io/nislab-pages/v3</small>', '<small>tkoita.github.io/nislab-pages</small>', name)
+        t = re.sub(r'(<div class="code">)<svg.*?</svg>', lambda m: m.group(1) + qr_svg(TOP_URL), t, count=1, flags=re.S)
+    (ROOT / f'{name}.html').write_text(t, encoding='utf-8')
     print('wrote', f'v3/{name}.html')
 
 

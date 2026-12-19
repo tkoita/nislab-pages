@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NISLab ネットワーク情報システム研究室 — 4年間で知る</title>
+<meta name="claude:search" content="開くたびに研究室紹介（ロゴと紹介動画）のデザインが10種類の中から1つ選ばれ，続けて同志社大学 ネットワーク情報システム研究室（NISLab）の紹介ページに置く「NISLabの研究」を「4年間で知る」の入口から紹介するページ（知る → つくる → 発表する → 羽ばたく）．見出し「AI社会のOSをつくる。」と4段階のストーリー，研究発表・主な受賞・スタートアップ・主な内定先．">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+.nl-top{display:block;clip-path:inset(0)}
+/* 案1 案1 Keynote */
+.nl-top.t1{--bg:#000;--ink:#f5f5f7;--sub:#86868b;--sky:#8fd3ea;--blue:#4a74b4}
+.nl-top.t1 *{box-sizing:border-box;min-width:0}
+.nl-top.t1{scroll-behavior:smooth}
+.nl-top.t1{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){.nl-top.t1 *,.nl-top.t1 *::before,.nl-top.t1 *::after{animation:none!important;transition:none!important}}
+.nl-top.t1 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:72px 20px 56px;position:relative;overflow:hidden}
+.nl-top.t1 .halo{position:absolute;left:50%;top:40%;width:min(900px,140vw);aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,rgba(110,170,230,.32),rgba(70,110,200,.12) 35%,transparent 65%);filter:blur(10px);animation:t1_breathe 6s ease-in-out infinite}
+@keyframes t1_breathe{50%{opacity:.55;scale:1.08}}
+.nl-top.t1 .in{position:relative;z-index:3}
+.nl-top.t1 .emb{width:clamp(120px,22vw,220px);filter:drop-shadow(0 0 40px rgba(143,211,234,.45));animation:t1_rise 1.4s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t1 .name{font-family:"Inter",-apple-system,sans-serif;font-weight:800;font-size:clamp(76px,17vw,200px);line-height:.95;letter-spacing:-.045em;margin:18px 0 0;background:linear-gradient(180deg,#fff 20%,#a8dcef 70%,#5c86c4);-webkit-background-clip:text;background-clip:text;color:transparent;animation:t1_rise 1.4s .15s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t1 .ja{font-size:clamp(20px,3.6vw,34px);font-weight:700;letter-spacing:.14em;margin:18px 0 0;animation:t1_rise 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t1 .org{color:var(--sub);font-size:clamp(13px,1.7vw,16px);margin:14px 0 0;letter-spacing:.04em;animation:t1_rise 1.4s .45s both}
+.nl-top.t1 .cue{display:inline-flex;align-items:center;gap:8px;margin-top:44px;color:var(--ink);text-decoration:none;font-size:15px;border:1px solid rgba(255,255,255,.25);border-radius:980px;padding:12px 22px;animation:t1_rise 1.4s .6s both}
+.nl-top.t1 .cue:hover{background:rgba(255,255,255,.08)}
+.nl-top.t1 .cue svg{width:14px;height:14px}
+@keyframes t1_rise{from{opacity:0;transform:translateY(28px)}}
+.nl-top.t1 .movie{padding:clamp(56px,9vw,120px) max(5vw,16px) clamp(64px,10vw,140px);text-align:center}
+.nl-top.t1 .movie h2{font-family:"Inter","Noto Sans JP",sans-serif;font-size:clamp(32px,5.6vw,60px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:700}
+.nl-top.t1 .movie h2 span{background:linear-gradient(90deg,#4f8cff,#ff9a3d 35%,#ffd23f 65%,#3ed37f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-top.t1 .movie p{color:var(--sub);margin:14px auto 0;max-width:36em}
+.nl-top.t1 .frame{position:relative;z-index:3;max-width:1180px;margin:clamp(32px,5vw,56px) auto 0;border-radius:clamp(14px,2.4vw,28px);overflow:hidden;background:#111;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 120px -20px rgba(80,150,230,.35)}
+.nl-top.t1 .frame video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nl-top.t1 footer{border-top:1px solid #1d1d1f;padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;color:var(--sub);font-size:13px}
+.nl-top.t1 footer a{color:var(--ink);text-decoration:none}
+.nl-top.t1 footer a:hover{text-decoration:underline}
+/* 案2 案2 Hero Film */
+.nl-top.t2{--bg:#000;--ink:#fff;--sub:rgba(255,255,255,.7)}
+.nl-top.t2 *{box-sizing:border-box;min-width:0}
+.nl-top.t2{scroll-behavior:smooth}
+.nl-top.t2{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-top.t2 span.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.nl-top.t2 *,.nl-top.t2 *::before,.nl-top.t2 *::after{animation:none!important;transition:none!important}}
+.nl-top.t2 .hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.nl-top.t2 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:t2_drift 24s ease-in-out infinite alternate}
+@keyframes t2_drift{to{transform:scale(1.14) translate(-1.5%,1%)}}
+.nl-top.t2 .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.15),rgba(0,0,0,.7) 75%),linear-gradient(transparent 60%,#000)}
+.nl-top.t2 .in{position:relative;z-index:3;padding:0 18px}
+.nl-top.t2 .in .lw{display:block!important;width:min(820px,88vw);margin:0 auto;animation:t2_up 1.4s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t2 .in .lw img{display:block;width:100%;filter:drop-shadow(0 6px 30px rgba(0,0,0,.5))}
+.nl-top.t2 h1{font:900 clamp(22px,4vw,44px)/1.3 "Noto Sans JP",sans-serif;letter-spacing:.14em;margin:clamp(18px,3vw,30px) 0 0;text-shadow:0 2px 20px rgba(0,0,0,.6);animation:t2_up 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t2 .org{color:var(--sub);font-size:clamp(12px,1.6vw,15px);margin:10px 0 0;animation:t2_up 1.4s .5s both}
+.nl-top.t2 .play{display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:13px 26px 13px 18px;border-radius:980px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-size:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);animation:t2_up 1.4s .7s both}
+.nl-top.t2 .play:hover{background:rgba(255,255,255,.26)}
+.nl-top.t2 .play svg{width:26px;height:26px}
+@keyframes t2_up{from{opacity:0;transform:translateY(26px)}}
+.nl-top.t2 .toggle{position:absolute;right:16px;bottom:16px;z-index:4;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);color:#fff;display:grid;place-items:center;cursor:pointer}
+.nl-top.t2 .toggle svg{width:16px;height:16px}
+.nl-top.t2 .movie{padding:clamp(48px,8vw,110px) max(5vw,14px) clamp(56px,9vw,120px);text-align:center}
+.nl-top.t2 .movie h2{font:900 clamp(28px,4.8vw,52px)/1.15 "Noto Sans JP",sans-serif;margin:0}
+.nl-top.t2 .movie p{color:var(--sub);margin:10px 0 0}
+.nl-top.t2 .frame{max-width:1160px;margin:clamp(28px,4vw,48px) auto 0;border-radius:clamp(14px,2.2vw,26px);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 40px 100px -30px rgba(70,150,255,.45)}
+.nl-top.t2 .frame video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nl-top.t2 footer{border-top:1px solid #1d1d1f;padding:24px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:#86868b;font-size:13px}
+.nl-top.t2 footer a{color:#f5f5f7;text-decoration:none}
+/* 案3 案3 Aurora Glass */
+.nl-top.t3{--bg:#05070f;--ink:#f5f7fb;--sub:rgba(235,240,255,.62);--c1:#2f7bff;--c2:#ff6a1f;--c3:#ffd23f;--c4:#31d07a}
+.nl-top.t3 *{box-sizing:border-box;min-width:0}
+.nl-top.t3{scroll-behavior:smooth}
+.nl-top.t3{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){.nl-top.t3 *,.nl-top.t3 *::before,.nl-top.t3 *::after{animation:none!important;transition:none!important}}
+.nl-top.t3 .pic{width:32px;height:32px;flex:none;display:inline-block;vertical-align:middle;filter:drop-shadow(0 0 10px rgba(255,255,255,.22))}
+.nl-top.t3 .sky{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.nl-top.t3 .orb{position:absolute;width:52vmax;aspect-ratio:1;border-radius:50%;filter:blur(70px);opacity:.55;mix-blend-mode:screen}
+.nl-top.t3 .o1{background:var(--c1);left:-12vmax;top:-14vmax;animation:t3_d1 18s ease-in-out infinite alternate}
+.nl-top.t3 .o2{background:var(--c2);right:-16vmax;top:6vmax;animation:t3_d2 21s ease-in-out infinite alternate}
+.nl-top.t3 .o3{background:var(--c3);left:10vmax;bottom:-24vmax;opacity:.38;animation:t3_d3 24s ease-in-out infinite alternate}
+.nl-top.t3 .o4{background:var(--c4);right:2vmax;bottom:-18vmax;animation:t3_d1 20s ease-in-out infinite alternate-reverse}
+@keyframes t3_d1{to{transform:translate(14vmax,10vmax) scale(1.1)}}
+@keyframes t3_d2{to{transform:translate(-16vmax,12vmax) scale(.9)}}
+@keyframes t3_d3{to{transform:translate(10vmax,-12vmax) scale(1.15)}}
+.nl-top.t3 .grain{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,rgba(5,7,15,.7))}
+.nl-top.t3 main{position:relative;z-index:1}
+.nl-top.t3 .hero{min-height:100svh;display:grid;place-items:center;padding:56px 16px}
+.nl-top.t3 .glass{position:relative;z-index:3;width:min(860px,100%);text-align:center;padding:clamp(36px,6vw,72px) clamp(20px,5vw,64px);border-radius:clamp(24px,3vw,40px);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 80px -20px rgba(0,0,0,.6);animation:t3_up 1.3s cubic-bezier(.2,.7,.2,1) both}
+.nl-top.t3 .glass .emb{width:clamp(96px,15vw,150px);filter:drop-shadow(0 10px 30px rgba(0,0,0,.4))}
+.nl-top.t3 .ww{display:block!important;width:min(560px,90%);margin:18px auto 0}
+.nl-top.t3 .glass .word{display:block;width:100%;filter:brightness(1.35) saturate(1.1)}
+.nl-top.t3 .glass h1{font-size:clamp(21px,3.8vw,38px);font-weight:700;letter-spacing:.12em;margin:22px 0 0;line-height:1.3}
+.nl-top.t3 .glass p{color:var(--sub);margin:10px 0 0;font-size:clamp(13px,1.6vw,15px)}
+.nl-top.t3 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.nl-top.t3 .chips span{display:inline-flex;align-items:center;gap:10px;padding:9px 18px 9px 10px;border-radius:980px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font:600 15px/1 "Inter",sans-serif}
+.nl-top.t3 .chips i{width:22px;height:22px;border-radius:50%;box-shadow:0 0 16px currentColor,inset 0 -3px 6px rgba(0,0,0,.25);background:currentColor;border:2px solid rgba(255,255,255,.85)}
+@keyframes t3_up{from{opacity:0;transform:translateY(30px) scale(.98)}}
+.nl-top.t3 .movie{padding:clamp(24px,5vw,72px) max(5vw,16px) clamp(64px,9vw,120px);text-align:center}
+.nl-top.t3 .movie h2{font-size:clamp(30px,5vw,54px);line-height:1.1;margin:0;letter-spacing:.02em}
+.nl-top.t3 .movie p{color:var(--sub);margin:12px 0 0}
+.nl-top.t3 .frame{max-width:1160px;margin:clamp(28px,4vw,48px) auto 0;padding:clamp(6px,1vw,12px);border-radius:clamp(20px,2.6vw,34px);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.nl-top.t3 .frame video{display:block;width:100%;aspect-ratio:16/9;border-radius:clamp(14px,1.8vw,24px);background:#000}
+.nl-top.t3 footer{position:relative;z-index:1;text-align:center;color:var(--sub);font-size:13px;padding:0 16px 36px}
+.nl-top.t3 footer a{color:var(--ink)}
+/* 案4 案4 Cinematic Scroll */
+.nl-top.t4{--bg:#000;--ink:#f5f5f7;--dim:#2a2a2e;--sub:#86868b}
+.nl-top.t4 *{box-sizing:border-box;min-width:0}
+.nl-top.t4{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){.nl-top.t4 *,.nl-top.t4 *::before,.nl-top.t4 *::after{animation:none!important;transition:none!important}}
+.nl-top.t4 .act1{height:200svh}
+.nl-top.t4 .pin{position:sticky;top:0;height:100svh;display:grid;place-items:center;text-align:center;padding:0 20px;overflow:hidden}
+.nl-top.t4 .mark{will-change:transform,opacity}
+.nl-top.t4 .mark{position:relative;z-index:3}
+.nl-top.t4 .mw{display:block!important;width:min(880px,88vw);margin:0 auto}
+.nl-top.t4 .mark img{width:100%;display:block}
+.nl-top.t4 .mark h1{font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:clamp(22px,4.4vw,48px);letter-spacing:.16em;margin:clamp(18px,3vw,30px) 0 0;line-height:1.3}
+.nl-top.t4 .mark p{color:var(--sub);font-size:clamp(13px,1.6vw,15px);margin:10px 0 0}
+.nl-top.t4 .hint{position:absolute;bottom:28px;left:50%;translate:-50% 0;color:var(--sub);font-size:12px;letter-spacing:.2em;display:grid;justify-items:center;gap:8px}
+.nl-top.t4 .hint::after{content:"";width:1px;height:38px;background:linear-gradient(var(--sub),transparent);animation:t4_drop 2s ease-in-out infinite}
+@keyframes t4_drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.nl-top.t4 .act2{padding:10vh max(6vw,18px) 24vh;max-width:1100px;margin:0 auto}
+.nl-top.t4 .line{font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:clamp(30px,6.2vw,76px);line-height:1.22;margin:0 0 .35em;color:var(--dim);transition:color .5s}
+.nl-top.t4 .line.on{background:linear-gradient(90deg,#5aa0ff,#ff9a4a 40%,#ffd84a 70%,#45d98a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-top.t4 .line.w.on{background:none;color:var(--ink)}
+.nl-top.t4 .act3{height:220svh}
+.nl-top.t4 .act3 .pin{padding:0}
+.nl-top.t4 .screen{width:100vw;max-width:100%;will-change:transform;transform-origin:center}
+.nl-top.t4 .screen video{display:block;width:100%;max-height:100svh;aspect-ratio:16/9;object-fit:contain;background:#000}
+.nl-top.t4 .cap{position:absolute;top:clamp(20px,6vh,60px);left:0;right:0;text-align:center;font-weight:700;font-size:clamp(18px,2.6vw,28px);transition:opacity .4s}
+.nl-top.t4 footer{border-top:1px solid #1d1d1f;padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:13px}
+.nl-top.t4 footer a{color:var(--ink);text-decoration:none}
+/* 案5 案5 Bento */
+.nl-top.t5{--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--sub:#6e6e73;--c1:#1a6fd6;--c2:#e8711c;--c3:#d4a000;--c4:#1f9d55}
+.nl-top.t5 *{box-sizing:border-box;min-width:0}
+.nl-top.t5{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){.nl-top.t5 *,.nl-top.t5 *::before,.nl-top.t5 *::after{animation:none!important;transition:none!important}}
+.nl-top.t5 .wrap{max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,72px) max(4vw,14px)}
+.nl-top.t5 .top{text-align:center;margin-bottom:clamp(24px,4vw,44px)}
+.nl-top.t5 .top p{margin:0;color:var(--sub);font-size:clamp(14px,1.6vw,17px)}
+.nl-top.t5 .top h1{margin:6px 0 0;font:900 clamp(25px,5.4vw,60px)/1.18 "Noto Sans JP",sans-serif;letter-spacing:.04em;text-wrap:balance}
+.nl-top.t5 .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.nl-top.t5 .t{background:var(--card);border-radius:clamp(20px,2.4vw,30px);padding:clamp(20px,2.6vw,34px);overflow:hidden;position:relative;opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.nl-top.t5 .t.show{opacity:1;transform:none}
+.nl-top.t5 .hero{grid-column:span 8;background:#000;color:#f5f5f7;display:grid;place-items:center;text-align:center;min-height:clamp(300px,36vw,460px)}
+.nl-top.t5 .hero .in{position:relative;z-index:3}
+.nl-top.t5 .hero img{width:min(560px,100%);display:block}
+.nl-top.t5 .hero b{display:block;margin-top:14px;font:700 clamp(15px,1.8vw,19px)/1.4 "Noto Sans JP",sans-serif;letter-spacing:.18em;color:#9fdcf0}
+.nl-top.t5 .ja{grid-column:span 4;background:linear-gradient(160deg,#0b1a33,#1f3f78);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.nl-top.t5 .ja small{color:rgba(255,255,255,.65);font-size:14px}
+.nl-top.t5 .ja strong{font:900 clamp(26px,3.2vw,40px)/1.2 "Noto Sans JP",sans-serif;letter-spacing:.04em}
+.nl-top.t5 .ja span{font-size:14px;color:rgba(255,255,255,.75)}
+.nl-top.t5 .p{grid-column:span 3;display:flex;flex-direction:column;gap:4px}
+.nl-top.t5 .pi{width:clamp(48px,5vw,64px);height:auto;margin-bottom:8px}
+.nl-top.t5 .p i{font:800 clamp(30px,4vw,46px)/1 "Inter",sans-serif;font-style:normal;letter-spacing:-.02em}
+.nl-top.t5 .p span{color:var(--sub);font-size:15px}
+.nl-top.t5 .p::after{content:"";position:absolute;right:-30px;bottom:-30px;width:140px;height:140px;border-radius:50%;background:currentColor;opacity:.12;filter:blur(6px)}
+.nl-top.t5 .mv{grid-column:1/-1;background:#000;color:#f5f5f7;padding:clamp(20px,2.6vw,34px)}
+.nl-top.t5 .mv .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:clamp(14px,2vw,22px);position:relative;z-index:3}
+.nl-top.t5 .mv h2{margin:0;font:900 clamp(22px,3vw,34px)/1.2 "Noto Sans JP",sans-serif}
+.nl-top.t5 .mv .head span{color:#86868b;font-size:15px}
+.nl-top.t5 .mv video{position:relative;z-index:3;display:block;width:100%;aspect-ratio:16/9;border-radius:clamp(12px,1.6vw,20px);background:#111}
+.nl-top.t5 .link{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px}
+.nl-top.t5 .link a{color:#0071e3;text-decoration:none;font-weight:600}
+.nl-top.t5 .link a:hover{text-decoration:underline}
+.nl-top.t5 .link span{color:var(--sub);font-size:14px}
+@media(max-width:900px){.nl-top.t5 .hero,.nl-top.t5 .ja{grid-column:1/-1}
+.nl-top.t5 .p{grid-column:span 6}
+.nl-top.t5 .ja{gap:10px}}
+@media(max-width:560px){.nl-top.t5 .p{grid-column:span 6}
+.nl-top.t5 .p i{font-size:28px}
+.nl-top.t5 .p span{font-size:13px}}
+/* 案6 案6 HUD */
+.nl-top.t6{--bg:#020a0f;--ink:#dffaff;--cy:#4ee6ff;--sub:rgba(160,230,245,.6);--line:rgba(78,230,255,.22)}
+.nl-top.t6 *{box-sizing:border-box;min-width:0}
+.nl-top.t6{scroll-behavior:smooth}
+.nl-top.t6{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;background-position:center top}
+.nl-top.t6::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.22) 3px 4px);z-index:9}
+.nl-top.t6 .mono{font-family:"Orbitron",sans-serif;letter-spacing:.12em}
+.nl-top.t6 span.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.nl-top.t6 *,.nl-top.t6 *::before,.nl-top.t6 *::after{animation:none!important;transition:none!important}}
+.nl-top.t6 .pic{width:32px;height:32px;flex:none;display:inline-block;vertical-align:middle;filter:drop-shadow(0 0 10px rgba(255,255,255,.22))}
+.nl-top.t6 .hero{min-height:100svh;position:relative;display:grid;place-items:center;padding:64px 16px 48px;text-align:center;background:radial-gradient(circle at 50% 42%,rgba(78,230,255,.16),transparent 55%)}
+.nl-top.t6 .corner{position:absolute;font:500 11px/1.6 "Orbitron",sans-serif;letter-spacing:.14em;color:var(--sub);text-align:left}
+.nl-top.t6 .tl{top:18px;left:18px}
+.nl-top.t6 .tr{top:18px;right:18px;text-align:right}
+.nl-top.t6 .bl{bottom:18px;left:18px}
+.nl-top.t6 .br{bottom:18px;right:18px;text-align:right}
+.nl-top.t6 .corner b{color:var(--cy);font-weight:700}
+.nl-top.t6 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;box-shadow:0 0 8px currentColor;background:currentColor}
+.nl-top.t6 .reticle{position:relative;width:min(440px,78vw);aspect-ratio:1;margin:0 auto}
+.nl-top.t6 .reticle svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.nl-top.t6 .r1{animation:t6_spin 24s linear infinite;transform-origin:50% 50%}
+.nl-top.t6 .r2{animation:t6_spin 16s linear infinite reverse;transform-origin:50% 50%}
+.nl-top.t6 .r3{animation:t6_spin 40s linear infinite;transform-origin:50% 50%}
+@keyframes t6_spin{to{transform:rotate(360deg)}}
+.nl-top.t6 .reticle .rimg{position:absolute;left:50%;top:50%;width:44%;translate:-50% -50%;filter:drop-shadow(0 0 24px rgba(78,230,255,.6));animation:t6_boot 1.6s steps(8) both}
+@keyframes t6_boot{0%{opacity:0}40%{opacity:.4}50%{opacity:0}100%{opacity:1}}
+.nl-top.t6 .title{position:relative;z-index:3}
+.nl-top.t6 h1{font:900 clamp(56px,13vw,150px)/1 "Orbitron",sans-serif;letter-spacing:.04em;margin:8px 0 0;color:#fff;text-shadow:0 0 18px rgba(78,230,255,.75),0 0 60px rgba(78,230,255,.35)}
+.nl-top.t6 .ja{font-size:clamp(19px,3.4vw,32px);font-weight:700;letter-spacing:.18em;margin:14px 0 0}
+.nl-top.t6 .type{font:500 clamp(11px,1.5vw,14px)/1.6 "Orbitron",sans-serif;letter-spacing:.16em;color:var(--cy);margin:16px 0 0;min-height:1.6em}
+.nl-top.t6 .type::after{content:"_";animation:t6_blink 1s steps(1) infinite}
+@keyframes t6_blink{50%{opacity:0}}
+.nl-top.t6 .org{color:var(--sub);font-size:13px;margin:6px 0 0}
+.nl-top.t6 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:22px;font:700 15px "Orbitron",sans-serif;letter-spacing:.14em}
+.nl-top.t6 .legend span{display:inline-flex;align-items:center;gap:10px}
+.nl-top.t6 .legend i{width:22px;height:22px;border-radius:50%;background:currentColor;box-shadow:0 0 18px currentColor;border:2px solid rgba(255,255,255,.85)}
+@media(max-width:600px){.nl-top.t6 .corner{font-size:9px}
+.nl-top.t6 .bl,.nl-top.t6 .br{display:none}}
+.nl-top.t6 .movie{padding:clamp(48px,8vw,110px) max(5vw,14px);text-align:center}
+.nl-top.t6 .movie .lab{font:700 12px "Orbitron",sans-serif;letter-spacing:.22em;color:var(--cy);margin:0}
+.nl-top.t6 .movie h2{font-size:clamp(26px,4.4vw,48px);margin:8px 0 0;line-height:1.2}
+.nl-top.t6 .hud{position:relative;max-width:1120px;margin:clamp(28px,4vw,44px) auto 0;padding:clamp(10px,1.4vw,18px);background:rgba(78,230,255,.05);border:1px solid var(--line)}
+.nl-top.t6 .hud::before,.nl-top.t6 .hud::after,.nl-top.t6 .hud i::before,.nl-top.t6 .hud i::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--cy)}
+.nl-top.t6 .hud::before{top:-2px;left:-2px;border-right:0;border-bottom:0}
+.nl-top.t6 .hud::after{top:-2px;right:-2px;border-left:0;border-bottom:0}
+.nl-top.t6 .hud i::before{bottom:-2px;left:-2px;border-right:0;border-top:0}
+.nl-top.t6 .hud i::after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.nl-top.t6 .hud video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nl-top.t6 .meta{display:flex;justify-content:space-between;gap:10px;font:500 11px "Orbitron",sans-serif;letter-spacing:.14em;color:var(--sub);padding-top:10px}
+.nl-top.t6 footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:12px;position:relative;z-index:10}
+.nl-top.t6 footer a{color:var(--ink)}
+/* 案7 案7 Warp */
+.nl-top.t7{--bg:#02030a;--ink:#fff;--sub:rgba(220,230,255,.68);--c1:#3d8bff;--c2:#ff6a1f;--c3:#ffd23f;--c4:#2fe39a}
+.nl-top.t7 *{box-sizing:border-box;min-width:0}
+.nl-top.t7{scroll-behavior:smooth}
+.nl-top.t7{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-top.t7 span.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.nl-top.t7 *,.nl-top.t7 *::before,.nl-top.t7 *::after{animation:none!important;transition:none!important}}
+.nl-top.t7 .pic{width:32px;height:32px;flex:none;display:inline-block;vertical-align:middle;filter:drop-shadow(0 0 10px rgba(255,255,255,.22))}
+.nl-top.t7 .hero{position:relative;height:100svh;min-height:600px;overflow:hidden;display:grid;place-items:center;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.nl-top.t7 #warp{position:absolute;inset:0;width:100%;height:100%}
+.nl-top.t7 .core{position:absolute;left:50%;top:44%;width:min(70vmin,620px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(150,200,255,.22) 22%,transparent 60%);animation:t7_pulse 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes t7_pulse{50%{opacity:.6;scale:1.1}}
+.nl-top.t7 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;animation:t7_flash 2.6s ease-out both}
+@keyframes t7_flash{0%,52%{opacity:0}58%{opacity:.95}100%{opacity:0}}
+.nl-top.t7 .in{position:relative;z-index:3;pointer-events:none;padding:0 16px}
+.nl-top.t7 .emb{width:clamp(130px,22vw,230px);filter:drop-shadow(0 0 30px rgba(170,215,255,.9)) drop-shadow(0 0 80px rgba(90,150,255,.6));animation:t7_arrive 2.6s cubic-bezier(.16,.84,.3,1) both}
+@keyframes t7_arrive{0%,45%{opacity:0;transform:scale(.05)}60%{opacity:1;transform:scale(1.18)}100%{transform:scale(1)}}
+.nl-top.t7 h1{font:400 clamp(58px,13vw,160px)/1 "Audiowide",sans-serif;letter-spacing:.03em;margin:12px 0 0;color:#fff;
+  text-shadow:-3px 0 0 rgba(61,139,255,.85),3px 0 0 rgba(255,106,31,.75),0 0 30px rgba(255,255,255,.55),0 0 80px rgba(100,160,255,.5);animation:t7_slam 2.6s cubic-bezier(.16,.84,.3,1) both}
+@keyframes t7_slam{0%,55%{opacity:0;transform:scale(2.4);filter:blur(10px)}72%{opacity:1;transform:scale(.97);filter:blur(0)}100%{transform:scale(1)}}
+.nl-top.t7 .ja{font:900 clamp(20px,3.8vw,38px)/1.3 "Noto Sans JP",sans-serif;letter-spacing:.14em;margin:14px 0 0;text-shadow:0 0 20px rgba(0,0,0,.8);animation:t7_rise 1s 2.1s both}
+.nl-top.t7 .org{color:var(--sub);font-size:clamp(12px,1.5vw,14px);margin:8px 0 0;animation:t7_rise 1s 2.3s both}
+.nl-top.t7 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:22px;font:15px "Audiowide",sans-serif;letter-spacing:.08em;animation:t7_rise 1s 2.5s both}
+.nl-top.t7 .legend span{display:inline-flex;align-items:center;gap:10px}
+.nl-top.t7 .legend i{width:22px;height:22px;border-radius:50%;background:currentColor;box-shadow:0 0 18px currentColor;border:2px solid rgba(255,255,255,.9)}
+.nl-top.t7 .tap{margin-top:22px;color:var(--sub);font-size:12px;letter-spacing:.1em;animation:t7_rise 1s 2.8s both}
+@keyframes t7_rise{from{opacity:0;transform:translateY(16px)}}
+.nl-top.t7 .movie{padding:clamp(48px,8vw,110px) max(5vw,14px) clamp(56px,9vw,120px);text-align:center;background:radial-gradient(ellipse at 50% 0,#0c1640,transparent 60%)}
+.nl-top.t7 .movie h2{font:900 clamp(28px,4.8vw,52px)/1.15 "Noto Sans JP",sans-serif;margin:0}
+.nl-top.t7 .movie p{color:var(--sub);margin:10px 0 0}
+.nl-top.t7 .frame{position:relative;max-width:1160px;margin:clamp(28px,4vw,48px) auto 0;border-radius:clamp(16px,2.2vw,26px);padding:3px;background:conic-gradient(from var(--a,0deg),var(--c1),var(--c2),var(--c3),var(--c4),var(--c1));animation:t7_turn 4s linear infinite}
+.nl-top.t7 .frame::before{content:"";position:absolute;inset:-14px;border-radius:inherit;background:inherit;filter:blur(26px);opacity:.55;z-index:-1}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes t7_turn{to{--a:360deg}}
+.nl-top.t7 .frame video{display:block;width:100%;aspect-ratio:16/9;border-radius:clamp(13px,1.9vw,23px);background:#000}
+.nl-top.t7 footer{border-top:1px solid rgba(255,255,255,.08);padding:24px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:12px}
+.nl-top.t7 footer a{color:var(--ink)}
+/* 案8 案8 Network */
+.nl-top.t8{--bg:#030816;--ink:#eaf2ff;--sub:rgba(200,220,255,.62)}
+.nl-top.t8 *{box-sizing:border-box;min-width:0}
+.nl-top.t8{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-top.t8 span.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.nl-top.t8 *,.nl-top.t8 *::before,.nl-top.t8 *::after{animation:none!important;transition:none!important}}
+.nl-top.t8 .pic{width:32px;height:32px;flex:none;display:inline-block;vertical-align:middle;filter:drop-shadow(0 0 10px rgba(255,255,255,.22))}
+.nl-top.t8 .hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:56px 16px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#0d2147,transparent 60%)}
+.nl-top.t8 #net{position:absolute;inset:0;width:100%;height:100%}
+.nl-top.t8 .in{position:relative;z-index:3;pointer-events:none}
+.nl-top.t8 .emb{width:clamp(110px,18vw,180px);filter:drop-shadow(0 0 30px rgba(120,190,255,.55))}
+.nl-top.t8 h1{font:200 clamp(60px,14vw,170px)/1 "Exo 2",sans-serif;letter-spacing:.14em;margin:10px 0 0;padding-left:.14em}
+.nl-top.t8 h1 b{font-weight:700}
+.nl-top.t8 .ja{font:500 clamp(18px,3.2vw,30px)/1.4 "Noto Sans JP",sans-serif;letter-spacing:.3em;margin:14px 0 0;padding-left:.3em}
+.nl-top.t8 .org{color:var(--sub);font-size:clamp(12px,1.5vw,14px);margin:10px 0 0}
+.nl-top.t8 .key{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:center;margin-top:24px;font:700 15px "Exo 2",sans-serif;letter-spacing:.18em;color:var(--sub)}
+.nl-top.t8 .key span{display:inline-flex;align-items:center;gap:8px;color:var(--ink)}
+.nl-top.t8 .key i{display:inline-block;width:22px;height:22px;border-radius:50%;margin-right:10px;box-shadow:0 0 18px currentColor;background:currentColor;border:2px solid rgba(255,255,255,.85)}
+.nl-top.t8 .movie{padding:clamp(48px,8vw,110px) max(5vw,14px);text-align:center;background:linear-gradient(#030816,#061230)}
+.nl-top.t8 .movie h2{font:700 clamp(26px,4.4vw,46px)/1.2 "Noto Sans JP",sans-serif;margin:0}
+.nl-top.t8 .movie p{color:var(--sub);margin:8px 0 0}
+.nl-top.t8 .frame{position:relative;max-width:1120px;margin:clamp(26px,4vw,44px) auto 0;border-radius:clamp(14px,2vw,22px);overflow:hidden;box-shadow:0 0 0 1px rgba(120,190,255,.25),0 0 60px rgba(70,140,255,.25)}
+.nl-top.t8 .frame video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nl-top.t8 footer{padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:12px;background:#061230;border-top:1px solid rgba(120,190,255,.15)}
+.nl-top.t8 footer a{color:var(--ink)}
+/* 案9 案9 Orbit */
+.nl-top.t9{--bg:#040611;--ink:#f1f4ff;--sub:rgba(210,220,255,.6);--c1:#4f95ff;--c2:#ff9a55;--c3:#ffd23f;--c4:#33e0a0}
+.nl-top.t9 *{box-sizing:border-box;min-width:0}
+.nl-top.t9{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-top.t9 span.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.nl-top.t9 *,.nl-top.t9 *::before,.nl-top.t9 *::after{animation:none!important;transition:none!important}}
+.nl-top.t9 .hero{min-height:100svh;overflow:hidden;display:grid;place-items:center;text-align:center;padding:40px 16px 56px;background:radial-gradient(ellipse at 50% 38%,#16234d 0,transparent 55%),radial-gradient(ellipse at 80% 90%,#1b1030,transparent 50%)}
+.nl-top.t9 .in{position:relative;z-index:3}
+.nl-top.t9 .scene{position:relative;width:min(700px,92vw);aspect-ratio:1.25;margin:0 auto;perspective:1100px;transform-style:preserve-3d}
+.nl-top.t9 .plane{position:absolute;inset:0;transform:rotateX(70deg) rotateZ(-12deg);transform-style:preserve-3d}
+.nl-top.t9 .ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,.28);translate:-50% -50%;transform-style:preserve-3d}
+.nl-top.t9 .ra{width:64%;aspect-ratio:1}
+.nl-top.t9 .rb{width:92%;aspect-ratio:1;border-style:dashed;border-color:rgba(255,255,255,.18)}
+.nl-top.t9 .arm{position:absolute;inset:0;transform-style:preserve-3d;animation:t9_orb var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes t9_orb{to{transform:rotate(360deg)}}
+.nl-top.t9 .pl{position:absolute;left:100%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.nl-top.t9 .face{position:absolute;transform-style:preserve-3d;animation:t9_counter var(--t) linear infinite;animation-delay:var(--d)}
+@keyframes t9_counter{from{transform:rotate(0) rotateZ(12deg) rotateX(-70deg)}to{transform:rotate(-360deg) rotateZ(12deg) rotateX(-70deg)}}
+.nl-top.t9 .ball{position:absolute;width:var(--s);height:var(--s);left:calc(var(--s)/-2);top:calc(var(--s)/-2);border-radius:50%;background:var(--img) center/100% no-repeat;box-shadow:0 0 26px var(--c)}
+.nl-top.t9 .ball+b{position:absolute;left:50%;top:calc(var(--s)/2 + 6px);translate:-50% 0;font:700 clamp(11px,1.6vw,14px) "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--c);white-space:nowrap;text-shadow:0 0 10px rgba(0,0,0,.8)}
+.nl-top.t9 .sun{position:absolute;left:50%;top:50%;width:30%;translate:-50% -56%;filter:drop-shadow(0 0 40px rgba(160,210,255,.7))}
+.nl-top.t9 .glow{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(170,215,255,.35),transparent 65%)}
+.nl-top.t9 h1{font:700 clamp(60px,13vw,150px)/1 "Space Grotesk",sans-serif;letter-spacing:-.02em;margin:0;background:linear-gradient(90deg,#9fc3ff,#fff 45%,#ffe3a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-top.t9 .ja{font:900 clamp(20px,3.6vw,36px)/1.3 "Noto Sans JP",sans-serif;letter-spacing:.12em;margin:12px 0 0}
+.nl-top.t9 .org{color:var(--sub);font-size:clamp(12px,1.5vw,14px);margin:8px 0 0}
+.nl-top.t9 .movie{padding:clamp(40px,7vw,100px) max(5vw,14px);text-align:center}
+.nl-top.t9 .movie h2{font:900 clamp(26px,4.4vw,46px)/1.2 "Noto Sans JP",sans-serif;margin:0}
+.nl-top.t9 .movie p{color:var(--sub);margin:8px 0 0}
+.nl-top.t9 .frame{max-width:1120px;margin:clamp(26px,4vw,44px) auto 0;border-radius:clamp(14px,2vw,24px);overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 80px -10px rgba(110,160,255,.35)}
+.nl-top.t9 .frame video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.nl-top.t9 footer{padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:12px;border-top:1px solid rgba(255,255,255,.08)}
+.nl-top.t9 footer a{color:var(--ink)}
+/* 案10 案10 Plasma */
+.nl-top.t10{--bg:#05010f;--ink:#fff;--sub:rgba(235,230,255,.75);--cy:#00e5ff;--vi:#7b2cff;--mg:#ff2bd6;--li:#b8ff2c}
+.nl-top.t10 *{box-sizing:border-box;min-width:0}
+.nl-top.t10{scroll-behavior:smooth}
+.nl-top.t10{margin:0;background:radial-gradient(circle at 20% 20%,#3a0d7a,transparent 50%),radial-gradient(circle at 80% 70%,#003a55,transparent 50%),var(--bg) fixed;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-top.t10 span.nb{display:inline-block}
+.nl-top.t10 #fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+.nl-top.t10 main,.nl-top.t10 footer{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.nl-top.t10 *,.nl-top.t10 *::before,.nl-top.t10 *::after{animation:none!important;transition:none!important}}
+.nl-top.t10 .pic{width:32px;height:32px;flex:none;display:inline-block;vertical-align:middle;filter:drop-shadow(0 0 10px rgba(255,255,255,.22))}
+.nl-top.t10 .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:56px 14px 48px;position:relative;background:radial-gradient(ellipse at 50% 50%,rgba(5,1,15,.15),rgba(5,1,15,.65) 80%)}
+.nl-top.t10 .in{position:relative;z-index:3}
+.nl-top.t10 .emb{width:clamp(130px,21vw,230px);filter:drop-shadow(0 0 26px rgba(0,229,255,.75)) drop-shadow(0 0 60px rgba(255,43,214,.45))}
+.nl-top.t10 h1{font:400 clamp(54px,13.5vw,190px)/1.05 "Krona One",sans-serif;letter-spacing:-.02em;margin:16px 0 0;
+  background:linear-gradient(100deg,#ffffff 8%,#a8fbff 30%,#ffd1f6 52%,#eaffb5 72%,#ffffff 92%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 22px rgba(0,229,255,.45)) drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.nl-top.t10 .ja{font:900 clamp(21px,4vw,42px)/1.3 "Noto Sans JP",sans-serif;letter-spacing:.14em;margin:clamp(14px,2.4vw,24px) 0 0;text-shadow:0 0 18px rgba(0,229,255,.6),0 2px 12px rgba(0,0,0,.8)}
+.nl-top.t10 .org{color:var(--sub);font-size:clamp(12px,1.5vw,14px);margin:8px 0 0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.nl-top.t10 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:24px}
+.nl-top.t10 .legend span{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 9px;border-radius:980px;background:rgba(10,4,30,.55);border:1px solid rgba(255,255,255,.18);font:13px "Krona One",sans-serif;letter-spacing:.06em;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nl-top.t10 .legend i{width:22px;height:22px;border-radius:50%;background:currentColor;box-shadow:0 0 18px currentColor;border:2px solid rgba(255,255,255,.9)}
+.nl-top.t10 .cue{display:inline-block;margin-top:26px;color:#fff;text-decoration:none;font-weight:700;padding:13px 28px;border-radius:980px;background:linear-gradient(90deg,var(--cy),var(--vi),var(--mg));box-shadow:0 0 30px rgba(255,43,214,.45)}
+.nl-top.t10 .movie{padding:clamp(40px,7vw,100px) max(5vw,14px) clamp(56px,9vw,120px);text-align:center}
+.nl-top.t10 .glass{max-width:1200px;margin:0 auto;padding:clamp(22px,3.4vw,44px);border-radius:clamp(22px,3vw,36px);background:rgba(8,3,25,.62);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(26px) saturate(150%);-webkit-backdrop-filter:blur(26px) saturate(150%)}
+.nl-top.t10 .movie h2{font:900 clamp(28px,4.8vw,52px)/1.15 "Noto Sans JP",sans-serif;margin:0}
+.nl-top.t10 .movie p{color:var(--sub);margin:8px 0 0}
+.nl-top.t10 .frame{margin:clamp(22px,3vw,36px) auto 0;padding:3px;border-radius:clamp(16px,2vw,24px);background:conic-gradient(from var(--a,0deg),var(--cy),var(--vi),var(--mg),var(--li),var(--cy));animation:t10_turn 5s linear infinite;box-shadow:0 0 60px rgba(123,44,255,.45)}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes t10_turn{to{--a:360deg}}
+.nl-top.t10 .frame video{display:block;width:100%;aspect-ratio:16/9;border-radius:clamp(13px,1.7vw,21px);background:#000}
+.nl-top.t10 footer{padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;color:var(--sub);font-size:12px;background:rgba(5,1,15,.7)}
+.nl-top.t10 footer a{color:#fff}
+:root{--bg:#03060f;--ink:#f4f7ff;--sub:#c3cdea;--line:rgba(170,195,255,.22);--card:#0d1a3d;--c1:#3d8bff;--c2:#ff7a2f;--c3:#ffcf3a;--c4:#2fe0a0}
+.nl-story *{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 -apple-system,BlinkMacSystemFont,"Inter","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.nl-story img{max-width:100%;display:block}
+.nl-story .nb{display:inline-block}
+.nl-story .in{max-width:1280px;margin:0 auto}
+.nl-story .gr{background:linear-gradient(90deg,var(--c4),var(--c1) 34%,var(--c3) 67%,var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-story .gr .nb{display:inline;white-space:nowrap}
+.nl-story .gr{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.nl-story .note{color:#8f9cc2;font-size:15px;margin:14px 0 0}
+.nl-story .ph{position:relative;margin:0;overflow:hidden;background:#0b2350}
+.nl-story .ph img{width:100%;height:100%;object-fit:cover}
+.nl-story .ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;font:700 15px/1.4 "Noto Sans JP",sans-serif;color:#fff;background:linear-gradient(transparent,rgba(3,6,15,.9))}
+.nl-story .you{margin:0;padding:10px 12px;border-radius:12px;background:rgba(255,207,58,.1);border:1px solid rgba(255,207,58,.35);font-size:17px;line-height:1.55}
+.nl-story .you i{display:block;font-style:normal;font:900 14px "Noto Sans JP",sans-serif;color:var(--c3);letter-spacing:.06em;margin-bottom:2px}
+.nl-story .top{max-width:1280px;margin:0 auto;padding:clamp(28px,5vw,56px) max(4vw,16px) 0;text-align:center}
+.nl-story .top img{width:64px;margin:0 auto}
+.nl-story .top h1{font:900 clamp(24px,3.6vw,40px)/1.3 "Noto Sans JP",sans-serif;margin:12px 0 0}
+.nl-story .top p{color:var(--sub);margin:10px auto 0;max-width:44em;font-size:17px}
+.nl-story .jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.nl-story .jump a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:980px;padding:10px 18px;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+.nl-story .lab{max-width:1280px;margin:0 auto;padding:clamp(56px,7vw,96px) max(4vw,16px) 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;border-top:1px solid var(--line)}
+.nl-story .lab b{font:900 clamp(21px,2.4vw,28px)/1.35 "Noto Sans JP",sans-serif}
+.nl-story .lab span{color:var(--sub);font-size:16px}
+.nl-story .hero{position:relative;overflow:hidden;padding:clamp(36px,5.5vw,84px) max(4vw,16px) clamp(30px,4vw,56px);background:radial-gradient(ellipse at 80% 0%,#16306b,#03060f 62%)}
+.nl-story .hg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 48px;align-items:end}
+@media(min-width:980px){.nl-story .hg{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}}
+.nl-story .kw{display:inline-flex;align-items:center;gap:10px;font:800 15px/1 "Inter",sans-serif;letter-spacing:.18em;color:var(--sub)}
+.nl-story .kw i{font-style:normal;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:980px;padding:8px 16px;font:900 16px "Noto Sans JP",sans-serif;letter-spacing:.04em}
+.nl-story .h{font:900 clamp(46px,7.6vw,112px)/1.06 "Noto Sans JP",sans-serif;margin:16px 0 0;letter-spacing:-.01em}
+.nl-story .lead{color:#dbe3f8;font-size:clamp(18px,1.75vw,23px);line-height:1.8;margin:0}
+.nl-story .eq{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:16px;padding:12px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid var(--line);font:900 clamp(18px,1.7vw,22px) "Noto Sans JP",sans-serif}
+.nl-story .eq em{font-style:normal;color:var(--sub)}
+.nl-story .steps4{list-style:none;margin:clamp(26px,3.5vw,44px) 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;position:relative}
+@media(min-width:900px){.nl-story .steps4{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.nl-story .steps4::before{content:"";position:absolute;left:5%;right:5%;top:38px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--c4),var(--c1),var(--c3),var(--c2));opacity:.55}}
+.nl-story .steps4 a{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-items:center;text-decoration:none;color:var(--ink);padding:14px 16px;border-radius:20px;background:rgba(10,20,52,.86);border:2px solid color-mix(in srgb,var(--k) 55%,transparent);transition:transform .25s,background .25s,box-shadow .25s;min-height:44px}
+@media(min-width:900px){.nl-story .steps4 a{grid-template-columns:minmax(0,1fr);text-align:left;padding:16px 18px 18px}}
+.nl-story .steps4 a:hover,.nl-story .steps4 li.cur a{transform:translateY(-3px);background:color-mix(in srgb,var(--k) 20%,#0a1434);box-shadow:0 0 28px color-mix(in srgb,var(--k) 35%,transparent)}
+.nl-story .steps4 .sn{grid-row:span 2;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--k);color:#06102a;font:900 22px "Inter",sans-serif}
+@media(min-width:900px){.nl-story .steps4 .sn{grid-row:auto;margin-bottom:10px;width:46px;height:46px;font-size:19px}}
+.nl-story .steps4 .st{font:900 clamp(22px,2.1vw,28px)/1.2 "Noto Sans JP",sans-serif;color:var(--k)}
+.nl-story .steps4 .ss{font-size:16px;color:#dbe3f8;line-height:1.5;margin-top:2px}
+.nl-story .steps4 a:focus-visible{outline:3px solid var(--c3);outline-offset:3px}
+.nl-story .stage{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) max(4vw,16px)}
+.nl-story .stage::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--k),transparent);opacity:.6}
+.nl-story .sthd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px clamp(14px,2vw,26px);align-items:start;margin-bottom:clamp(22px,3vw,40px)}
+.nl-story .sthd .n{font:900 clamp(56px,8.4vw,124px)/.86 "Inter",sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--k);text-shadow:0 0 40px color-mix(in srgb,var(--k) 35%,transparent)}
+.nl-story .sthd h3{margin:0;font:900 clamp(32px,4.6vw,64px)/1.15 "Noto Sans JP",sans-serif}
+.nl-story .sthd p{margin:12px 0 0;font-size:clamp(18px,1.7vw,22px);line-height:1.75;color:#dbe3f8;max-width:46em}
+@media(max-width:560px){.nl-story .sthd{grid-template-columns:minmax(0,1fr)}
+.nl-story .sthd .n{font-size:56px}}
+.nl-story .js .rvs .in>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.nl-story .js .rvs.shown .in>*{opacity:1;transform:none}
+.nl-story .js .rvs.shown .in>*:nth-child(2){transition-delay:.12s}
+.nl-story .js .rvs.shown .in>*:nth-child(3){transition-delay:.22s}
+.nl-story .f4{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:18px}
+@media(min-width:620px){.nl-story .f4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.nl-story .f4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nl-story .ft{position:relative;border-radius:24px;padding:clamp(16px,1.8vw,22px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,#0a1430),#0a1430 75%);border:2px solid color-mix(in srgb,var(--c) 70%,transparent);transition:filter .8s,opacity .8s,transform .8s}
+@media(min-width:1040px){.nl-story .ft{grid-template-columns:minmax(0,1fr)}}
+.nl-story .fi{width:clamp(76px,7.6vw,104px);filter:drop-shadow(0 8px 18px color-mix(in srgb,var(--c) 45%,transparent))}
+.nl-story .fx b{display:block;font:900 clamp(24px,2.3vw,30px)/1.1 "Inter",sans-serif;color:var(--c)}
+.nl-story .fx strong{display:block;font:900 clamp(22px,2.1vw,27px)/1.3 "Noto Sans JP",sans-serif;margin-top:4px}
+.nl-story .fx p{margin:8px 0 0;font-size:17.5px;line-height:1.6;color:#e2e8fa}
+.nl-story .f4.off .ft{filter:grayscale(1) brightness(.85);border-style:dashed;border-color:rgba(200,210,235,.35);background:#0b1124;transform:rotate(var(--r))}
+.nl-story .f4.off .ft::after{content:"つながっていない";position:absolute;right:12px;top:12px;font:900 13px "Noto Sans JP",sans-serif;color:#cfd6ea;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.3);border-radius:980px;padding:3px 10px}
+@media(max-width:560px){.nl-story .f4.off .ft{transform:none}}
+.nl-story .f4.compact .fx p{font-size:16.5px}
+.nl-story .go{display:inline-block;margin-top:12px;font:900 16px "Noto Sans JP",sans-serif;color:var(--c)}
+.nl-story .f4.you .ft{cursor:default}
+.nl-story .f4.you .ft:hover{transform:translateY(-4px);box-shadow:0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
+.nl-story .punch{margin:clamp(24px,3vw,38px) 0 0;text-align:center;font:900 clamp(26px,3.6vw,48px)/1.4 "Noto Sans JP",sans-serif}
+.nl-story .conn{display:block;width:100%;height:70px;margin-top:6px}
+.nl-story .conn .base{fill:none;stroke:rgba(200,215,255,.22);stroke-width:3;vector-effect:non-scaling-stroke}
+.nl-story .conn .flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:3 16;vector-effect:non-scaling-stroke;animation:dn 1s linear infinite}
+@keyframes dn{to{stroke-dashoffset:-38}}
+.nl-story .mobArrow{display:none;text-align:center;color:var(--sub);font:900 17px "Noto Sans JP",sans-serif;padding:12px 0}
+@media(max-width:1039px){.nl-story .conn{display:none}
+.nl-story .mobArrow{display:block}}
+.nl-story .kern{position:relative;border-radius:26px;padding:clamp(16px,2.2vw,26px);display:grid;grid-template-columns:minmax(0,1fr);gap:14px 26px;align-items:center;background:linear-gradient(100deg,rgba(47,224,160,.3),rgba(61,139,255,.32) 35%,rgba(255,207,58,.24) 65%,rgba(255,122,47,.28));border:2px solid rgba(255,255,255,.45);box-shadow:0 0 60px rgba(120,170,255,.3);overflow:hidden}
+@media(min-width:900px){.nl-story .kern{grid-template-columns:minmax(0,.85fr) minmax(0,2fr)}}
+.nl-story .kern::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 4s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{55%,100%{transform:translateX(100%)}}
+.nl-story .kn{display:flex;align-items:center;gap:14px}
+.nl-story .kn img{width:clamp(60px,6.4vw,84px)}
+.nl-story .kn b{display:block;font:900 clamp(28px,3vw,40px)/1.1 "Noto Sans JP",sans-serif}
+.nl-story .kn span{display:block;font:900 clamp(18px,1.8vw,23px) "Noto Sans JP",sans-serif}
+.nl-story .verbs{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:600px){.nl-story .verbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.nl-story .verbs div{border-radius:16px;padding:12px 14px;background:rgba(3,6,15,.55);border:1px solid rgba(255,255,255,.2)}
+.nl-story .verbs b{display:block;font:900 clamp(24px,2.4vw,31px) "Noto Sans JP",sans-serif}
+.nl-story .verbs span{font-size:17px;color:#e2e8fa;line-height:1.5}
+.nl-story .ana{display:grid;gap:10px;margin-bottom:8px}
+.nl-story .anr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.nl-story .anr.hi{background:linear-gradient(100deg,rgba(47,224,160,.14),rgba(61,139,255,.16));border-color:rgba(255,255,255,.4)}
+.nl-story .anl{flex:none;width:5.2em;font:900 clamp(17px,1.6vw,20px) "Noto Sans JP",sans-serif;color:var(--sub)}
+.nl-story .anr.hi .anl{color:#fff}
+.nl-story .anp{font:800 clamp(17px,1.6vw,21px) "Noto Sans JP","Inter",sans-serif;padding:6px 14px;border-radius:12px;background:rgba(255,255,255,.08)}
+.nl-story .anp.os{background:#fff;color:#06102a}
+.nl-story .anp.os small{font-size:.8em;margin-left:4px}
+.nl-story .ana_{color:var(--sub);font-weight:900}
+.nl-story .scene{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8);margin-bottom:16px}
+.nl-story .scene svg{display:block;width:100%;height:auto}
+.nl-story .chipS{position:absolute;z-index:2;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;padding:5px 15px 5px 5px;border-radius:980px;background:rgba(3,8,24,.85);border:2px solid var(--c);font:900 clamp(13px,1.45vw,19px) "Noto Sans JP",sans-serif;white-space:nowrap;box-shadow:0 0 18px color-mix(in srgb,var(--c) 50%,transparent)}
+.nl-story .chipS img{width:clamp(26px,3.3vw,44px)}
+.nl-story .chipS em{font-style:normal;color:var(--c);font-family:Inter,sans-serif;margin-right:6px}
+@media(max-width:560px){.nl-story .chipS{gap:4px;padding:3px 8px 3px 3px;border-width:1.5px}
+.nl-story .chipS span{display:none}}
+.nl-story .qmark{position:absolute;z-index:2;transform:translate(-50%,-50%);font:900 clamp(30px,5vw,64px) "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 0 22px rgba(255,255,255,.7);animation:qm 2.4s ease-in-out infinite}
+@keyframes qm{50%{transform:translate(-50%,-62%);opacity:.55}}
+.nl-story .scene[data-scene=night] .k-drone,.nl-story .scene[data-scene=night] .k-cloud,.nl-story .scene[data-scene=night] .k-ai,.nl-story .scene[data-scene=night] .k-crowd,.nl-story .scene[data-scene=night] .k-ring{display:none}
+.nl-story .scene[data-scene=sky] .k-ai,.nl-story .scene[data-scene=sky] .k-crowd,.nl-story .scene[data-scene=sky] .k-rain,.nl-story .scene[data-scene=sky] .k-glow{display:none}
+.nl-story .scene[data-scene=all] .k-rain,.nl-story .scene[data-scene=all] .k-glow{display:none}
+.nl-story .sv .ring{fill:none;stroke:#2fe0a0;stroke-width:3;animation:ping 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ping{from{opacity:1;transform:scale(.3)}to{opacity:0;transform:scale(1.9)}}
+.nl-story .sv .dash{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:4 14;animation:dsh 1s linear infinite}
+@keyframes dsh{to{stroke-dashoffset:-36}}
+.nl-story .sv .bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.nl-story .sv .cone{animation:sway 4s ease-in-out infinite;transform-box:view-box}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.nl-story .sv .heat rect{animation:ht 2.4s ease-in-out infinite}
+@keyframes ht{50%{opacity:.15}}
+.nl-story .sv .heat2 rect{animation:ht2 2.4s ease-in-out infinite}
+@keyframes ht2{50%{opacity:.55}}
+.nl-story .sv .wave{animation:wv 6s linear infinite}
+@keyframes wv{to{transform:translateX(-200px)}}
+.nl-story .sv .walk{animation:walk 5s ease-in-out infinite}
+@keyframes walk{50%{transform:translateX(-14px)}}
+.nl-story .sv .wing{animation:wing 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:20% 90%}
+@keyframes wing{50%{transform:rotate(-28deg)}}
+.nl-story .sv .rot{animation:rot .25s linear infinite}
+@keyframes rot{50%{opacity:.35}}
+.nl-story .sv .tgt{animation:tg 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tg{50%{transform:scale(1.15)}}
+.nl-story .sv .rain line{animation:rain .8s linear infinite}
+@keyframes rain{to{transform:translate(-18px,60px)}}
+.nl-story .sv .glow{animation:gl 1.6s ease-in-out infinite}
+@keyframes gl{50%{opacity:.25}}
+.nl-story .result{margin-top:16px;border-radius:24px;padding:clamp(18px,2.6vw,30px);display:grid;grid-template-columns:minmax(0,1fr);gap:10px 30px;align-items:center;background:linear-gradient(100deg,rgba(47,224,160,.22),rgba(61,139,255,.2));border:1px solid rgba(47,224,160,.5)}
+@media(min-width:900px){.nl-story .result{grid-template-columns:auto minmax(0,1fr)}}
+.nl-story .result .big{font:900 clamp(44px,7.4vw,104px)/1 "Inter",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.nl-story .result .big s{color:var(--sub);text-decoration-thickness:5px;font-size:.52em}
+.nl-story .result .big .arr{font-size:.5em;margin:0 .15em;color:var(--sub)}
+.nl-story .result .big b{background:linear-gradient(90deg,var(--c4),var(--c1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-story .result .big small{font:900 .4em "Noto Sans JP",sans-serif}
+.nl-story .result p{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.65}
+.nl-story .proofs{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+@media(min-width:820px){.nl-story .proofs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nl-story .pf{border-radius:22px;overflow:hidden;background:var(--card);border:2px solid color-mix(in srgb,var(--c) 60%,transparent);display:grid;grid-template-columns:minmax(0,1fr)}
+.nl-story .pf .ph{aspect-ratio:16/10}
+@media(min-width:1100px){.nl-story .pf{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.nl-story .pf .ph{aspect-ratio:auto;height:100%;min-height:240px}}
+.nl-story .pt{padding:16px 18px}
+.nl-story .pd{display:inline-block;font:900 15px "Noto Sans JP",sans-serif;color:#06102a;background:var(--c);border-radius:980px;padding:4px 12px}
+.nl-story .pt b{display:block;font:900 clamp(44px,5vw,66px)/1.05 "Inter",sans-serif;color:var(--c);margin-top:8px}
+.nl-story .pt p{margin:6px 0 0;font-size:17px;line-height:1.6}
+.nl-story .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:860px){.nl-story .duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nl-story .dc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;border-radius:22px;padding:clamp(16px,2vw,22px);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 24%,#0a1430),#0a1430 75%);border:2px solid color-mix(in srgb,var(--c) 65%,transparent)}
+.nl-story .di{width:clamp(72px,7vw,96px)}
+.nl-story .dc b{display:block;font:900 clamp(24px,2.4vw,30px)/1.25 "Noto Sans JP","Inter",sans-serif;color:var(--c)}
+.nl-story .dc p{margin:8px 0 0;font-size:18px;line-height:1.65}
+.nl-story .dc .ph.sm,.nl-story .dc .ill{margin-top:12px;border-radius:12px;aspect-ratio:16/9;position:relative;overflow:hidden;background:#0b2350}
+.nl-story .dc .ill svg{position:absolute;inset:0;width:100%;height:100%}
+.nl-story .dc .ill .cap{position:absolute;left:10px;bottom:8px;font:700 15px "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 1px 6px #000}
+.nl-story .tell{max-width:52em}
+.nl-story .tell .big1{font:900 clamp(26px,3.4vw,44px)/1.4 "Noto Sans JP",sans-serif;margin:6px 0 8px}
+.nl-story .tell p{font-size:clamp(18px,1.7vw,21px);margin:0}
+.nl-story .tower2{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start;margin-bottom:22px}
+@media(min-width:1000px){.nl-story .tower2{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.nl-story .tw{display:grid;gap:4px}
+.nl-story .twr{display:grid;grid-template-columns:minmax(130px,230px) minmax(0,1fr);align-items:center;gap:14px}
+@media(max-width:560px){.nl-story .twt img{display:none}
+.nl-story .twr{grid-template-columns:140px minmax(0,1fr)}}
+.nl-story .slab{filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+.nl-story .slab svg{display:block;width:100%;height:auto}
+.nl-story .slab .gl{animation:glow 5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes glow{0%,12%,100%{opacity:0}5%{opacity:.85}}
+.nl-story .twt{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nl-story .twt img{width:clamp(52px,5vw,68px)}
+.nl-story .twt b{font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.nl-story .twt em{font-style:normal;font:900 18px Inter;color:var(--c)}
+.nl-story .twq{margin:0 0 12px;font:900 clamp(22px,2.2vw,28px) "Noto Sans JP",sans-serif}
+.nl-story .proj{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:700px){.nl-story .proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.nl-story .proj{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.nl-story .proj.mini{grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.nl-story .proj.mini{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.nl-story .proj.mini{grid-template-columns:minmax(0,1fr)}
+.nl-story .proj.mini .pj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.nl-story .proj.mini .pj .ph,.nl-story .proj.mini .pj .ill{aspect-ratio:auto;height:100%;min-height:200px}}
+.nl-story .pj{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.nl-story .pj:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.45)}
+.nl-story .pj .ph,.nl-story .pj .ill{aspect-ratio:16/10}
+.nl-story .pj .ill{position:relative;background:#0b2350}
+.nl-story .pj .ill svg{position:absolute;inset:0;width:100%;height:100%}
+.nl-story .pj .ill .cap{position:absolute;left:12px;bottom:9px;font:700 15px "Noto Sans JP",sans-serif;color:#fff;text-shadow:0 1px 6px #000}
+.nl-story .pj .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.nl-story .pj h4{margin:0;font:900 clamp(24px,2.3vw,30px)/1.25 "Noto Sans JP",sans-serif}
+.nl-story .pj .uses{display:flex;gap:6px}
+.nl-story .pj .uses img{width:36px;height:36px}
+.nl-story .pj .you{margin-top:auto}
+.nl-story .pj .out{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.nl-story .pj .out b{font:900 clamp(26px,2.6vw,34px) "Inter","Noto Sans JP",sans-serif;color:var(--hl)}
+.nl-story .pj .out span{font-size:16px;color:var(--sub)}
+.nl-story .os3{margin-bottom:18px}
+.nl-story .learn{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);margin-top:18px}
+@media(min-width:820px){.nl-story .learn{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.nl-story .learn .ph{aspect-ratio:16/9;height:100%}
+.nl-story .learn .lt{padding:clamp(18px,2.4vw,30px);display:flex;flex-direction:column;justify-content:center}
+.nl-story .learn b{font:900 clamp(26px,2.8vw,36px) "Noto Sans JP",sans-serif}
+.nl-story .learn p{margin:8px 0 0;font-size:18px;line-height:1.7}
+.nl-story .rwide{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:960px){.nl-story .rwide{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
+.nl-story .rph{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:620px){.nl-story .rph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nl-story .rph .ph{border-radius:18px;aspect-ratio:4/3}
+.nl-story .rtx{display:flex;flex-direction:column;gap:14px}
+.nl-story .award{margin:0;padding:12px 14px;border-radius:14px;background:rgba(255,207,58,.1);border:1px solid rgba(255,207,58,.35);font-size:16.5px;line-height:1.6}
+.nl-story .award b{display:inline-block;margin-right:8px;font:900 15px "Noto Sans JP",sans-serif;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 10px}
+.nl-story .blk.full .cos{gap:18px}
+.nl-story .pathH{margin:0 0 16px;font:900 clamp(28px,3vw,40px) "Noto Sans JP",sans-serif}
+.nl-story .path{margin-top:26px}
+.nl-story .newc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 14px;align-items:center;padding:12px;border-radius:18px;background:linear-gradient(110deg,rgba(255,207,58,.22),rgba(255,122,47,.16));border:2px solid rgba(255,207,58,.6);box-shadow:0 0 26px rgba(255,207,58,.18)}
+.nl-story .nd{display:grid;justify-items:center;align-content:center;min-width:86px;padding:8px 10px;border-radius:14px;background:#fff;color:#06102a;line-height:1.05}
+.nl-story .nd b{font:900 30px "Inter",sans-serif;letter-spacing:-.02em}
+.nl-story .nd small{font:800 13px "Inter","Noto Sans JP",sans-serif;color:#4a5578}
+.nl-story .nt b{display:block;font:900 clamp(20px,1.9vw,24px)/1.35 "Noto Sans JP",sans-serif}
+.nl-story .nt>span:last-child{display:block;font-size:15.5px;color:#e6ebfa;margin-top:2px}
+.nl-story .nw{display:inline-block;font:900 13px "Inter",sans-serif;letter-spacing:.1em;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 10px;margin-bottom:4px;animation:nwp 1.8s ease-in-out infinite}
+@keyframes nwp{50%{box-shadow:0 0 0 6px rgba(255,207,58,.25)}}
+.nl-story .cgh{margin:4px 0 0;font:900 18px "Noto Sans JP",sans-serif}
+.nl-story .cgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.nl-story .cg{position:relative;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#0b2350}
+.nl-story .cg img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.nl-story .cg:hover img{transform:scale(1.05)}
+.nl-story .cg .dt{position:absolute;left:8px;top:8px;font:900 13px "Inter",sans-serif;color:#06102a;background:rgba(255,255,255,.92);border-radius:8px;padding:2px 8px}
+.nl-story .cg figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 9px 7px;background:linear-gradient(transparent,rgba(3,6,15,.92));line-height:1.35}
+.nl-story .cg figcaption b{display:block;font:900 14px "Noto Sans JP",sans-serif;color:#fff}
+.nl-story .cg figcaption span{display:block;font:700 14px "Noto Sans JP",sans-serif;color:#ffd77a}
+.nl-story .cgal.wide{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:760px){.nl-story .cgal.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1100px){.nl-story .cgal.wide{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nl-story .cgal.wide .cg:first-child{grid-column:span 2;grid-row:span 2}}
+.nl-story .cgal.wide .cg figcaption b{font-size:15px}
+.nl-story .cgal.wide .cg figcaption span{font-size:15px}
+@media(min-width:1100px){.nl-story .cgal.wide .cg:first-child figcaption b,.nl-story .cgal.wide .cg:first-child figcaption span{font-size:19px}
+.nl-story .cgal.wide .cg:first-child .dt{font-size:16px}}
+.nl-story .rtop{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:16px;align-items:stretch}
+@media(min-width:960px){.nl-story .rtop{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}}
+.nl-story .rtop .newc .nd b{font-size:36px}
+.nl-story .rtop .award{display:flex;align-items:center}
+.nl-story .cg figcaption .s{display:none}
+.nl-story .cgal.n6 .cg figcaption .l{display:none}
+.nl-story .cgal.n6 .cg figcaption .s{display:block}
+@media(max-width:759px){.nl-story .cgal.wide .cg figcaption .l{display:none}
+.nl-story .cgal.wide .cg figcaption .s{display:block}}
+.nl-story .hist{display:none;margin-top:2px}
+@media(min-width:1080px){.nl-story .blk.res .hist{display:block;flex:1 1 0;min-height:0;overflow:hidden}}
+.nl-story .yr{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.nl-story .yh{display:flex;align-items:baseline;gap:4px;margin-bottom:8px}
+.nl-story .yh b{font:900 30px/1 "Inter",sans-serif;background:linear-gradient(90deg,var(--c3),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-story .yh span{font:900 15px "Noto Sans JP",sans-serif;color:var(--sub)}
+.nl-story .ytiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.nl-story .ht{position:relative;margin:0;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#0b2350}
+.nl-story .ht img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.nl-story .ht figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 5px;background:linear-gradient(transparent,rgba(3,6,15,.92));line-height:1.25}
+.nl-story .ht figcaption b{display:block;font:900 14px "Noto Sans JP",sans-serif;color:#fff}
+.nl-story .ht figcaption span{display:block;font:800 13px "Noto Sans JP",sans-serif;color:#ffd77a}
+.nl-story .ynote{margin:6px 0 0;font-size:14px;line-height:1.55;color:#dbe3f8}
+.nl-story .awards{margin-top:16px}
+.nl-story .awHd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.nl-story .awHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.nl-story .awLg{display:flex;flex-wrap:wrap;gap:6px 12px;margin-left:auto}
+.nl-story .awLg span{display:inline-flex;align-items:center;gap:5px;font:900 14px "Inter",sans-serif;color:#dbe3f8}
+.nl-story .awLg img{width:24px;height:24px}
+.nl-story .icup{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:14px 16px;border-radius:16px;background:linear-gradient(100deg,rgba(61,139,255,.26),rgba(47,224,160,.18));border:1px solid rgba(120,180,255,.5)}
+.nl-story .ict{font:900 14px "Inter",sans-serif;letter-spacing:.06em;color:#06102a;background:#fff;border-radius:980px;padding:3px 12px}
+.nl-story .icup b{font:900 clamp(20px,2vw,26px)/1.3 "Noto Sans JP",sans-serif}
+.nl-story .icy{font:800 16px "Noto Sans JP","Inter",sans-serif;color:#cfe0ff}
+.nl-story .awg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:760px){.nl-story .awg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1180px){.nl-story .awg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nl-story .awc{position:relative;border-radius:16px;padding:12px 14px 14px;background:linear-gradient(160deg,rgba(255,207,58,.16),rgba(10,20,52,.9) 60%);border:1px solid rgba(255,207,58,.4);display:flex;flex-direction:column;gap:4px;transition:transform .3s}
+.nl-story .awc:hover{transform:translateY(-3px)}
+.nl-story .awt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-bottom:2px}
+.nl-story .md{width:40px;height:40px;flex:none;filter:drop-shadow(0 4px 8px rgba(255,190,40,.35))}
+.nl-story .awy{flex:none;font:900 15px "Inter",sans-serif;color:#dbe3f8}
+.nl-story .aww{flex:none;white-space:nowrap;margin-left:auto;font:900 13px "Inter","Noto Sans JP",sans-serif;color:#06102a;background:var(--c3);border-radius:980px;padding:2px 9px}
+.nl-story .awc b{font:900 clamp(17px,1.5vw,20px)/1.35 "Noto Sans JP",sans-serif}
+.nl-story .awc small{font:700 14px/1.45 "Noto Sans JP",sans-serif;color:#cfd8f2}
+.nl-story .awc p{margin:2px 0 0;font-size:15px;line-height:1.5;color:#ffe39a}
+@media(max-width:420px){.nl-story .awc{padding:10px}
+.nl-story .md{width:34px;height:34px}
+.nl-story .awc b{font-size:16px}}
+.nl-story .awf{flex:none;margin-left:auto;display:inline-flex;gap:4px}
+.nl-story .awf img{width:30px;height:30px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+@media(max-width:420px){.nl-story .awf img{width:26px;height:26px}}
+.nl-story .path{margin-top:22px;border-radius:28px;padding:clamp(16px,2.6vw,32px);background:linear-gradient(120deg,#14295d,#0b1736);border:1px solid var(--line)}
+.nl-story .path>h3{margin:0 0 16px;font:900 clamp(28px,3vw,40px) "Noto Sans JP",sans-serif}
+.nl-story .tagP{font-style:normal;display:inline-block;font:900 15px "Noto Sans JP",sans-serif;letter-spacing:.08em;color:#06102a;background:var(--c);border-radius:980px;padding:5px 14px}
+.nl-story .row1{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:1080px){.nl-story .row1{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+.nl-story .blk{border-radius:22px;padding:clamp(14px,1.8vw,20px);background:rgba(255,255,255,.06);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.nl-story .blk .ph{border-radius:14px;aspect-ratio:4/3}
+.nl-story .rsum b{display:block;font:900 clamp(30px,3vw,40px)/1.15 "Inter","Noto Sans JP",sans-serif}
+.nl-story .rsum span{color:var(--sub);font-size:15px}
+.nl-story .rnum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.nl-story .rnum div{border-radius:16px;padding:10px 14px;background:color-mix(in srgb,var(--c) 16%,transparent);border:1px solid color-mix(in srgb,var(--c) 55%,transparent)}
+.nl-story .rnum small{display:block;font:900 16px "Noto Sans JP",sans-serif}
+.nl-story .rnum b{font:900 clamp(40px,4.4vw,58px)/1 "Inter",sans-serif;color:var(--c)}
+.nl-story .rnum b i{font:900 20px "Noto Sans JP",sans-serif;font-style:normal;color:var(--ink);margin-left:3px}
+.nl-story .venues{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:16px}
+.nl-story .venues li{display:flex;gap:8px;align-items:baseline}
+.nl-story .venues li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--c3);transform:translateY(-2px)}
+.nl-story .venues em{font-style:normal;color:var(--sub)}
+.nl-story .suHd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.nl-story .suHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.nl-story .cos{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:720px){.nl-story .cos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nl-story .co{border-radius:20px;overflow:hidden;background:#0a1534;border:2px solid var(--k);display:flex;flex-direction:column}
+.nl-story .coTop{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(100deg,color-mix(in srgb,var(--k) 30%,#0a1534),#0a1534)}
+.nl-story .logoChip{flex:none;height:54px;min-width:54px;padding:6px 10px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.nl-story .logoChip img{max-height:42px;width:auto;max-width:118px}
+@media(max-width:560px){.nl-story .coTop{flex-direction:column;align-items:flex-start;gap:8px}
+.nl-story .link2 .ar{display:none}}
+.nl-story .coTop b{display:block;font:900 clamp(20px,1.9vw,24px)/1.25 "Noto Sans JP",sans-serif}
+.nl-story .coTop small{display:block;color:#dfe6fb;font-size:15px}
+.nl-story .coPh{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:4px;background:#0a1534}
+.nl-story .coPh .ph{aspect-ratio:auto;height:100%;min-height:150px;border-radius:0}
+.nl-story .coPh .ph.tall{grid-row:span 2;min-height:230px}
+.nl-story .coPh .ph img{object-position:center 30%}
+.nl-story .coPh.two{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+.nl-story .coPh.two .ph{min-height:0;aspect-ratio:16/8}
+.nl-story .coPh .ph.scr img{object-fit:contain;object-position:center;padding:6px 6px 30px}
+.nl-story .coBd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.nl-story .coBd .what{margin:0;font:700 17px/1.6 "Noto Sans JP",sans-serif}
+.nl-story .coBd .what em{font-style:normal;color:var(--k);font-weight:900}
+.nl-story .facts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.nl-story .facts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;font-size:16px;line-height:1.5;color:#dfe6fb}
+.nl-story .facts li b{font:900 clamp(18px,1.7vw,22px) "Inter","Noto Sans JP",sans-serif;color:#fff;white-space:nowrap}
+.nl-story .facts li b.num{color:var(--k)}
+.nl-story .roles{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:4px}
+.nl-story .roles i{font-style:normal;font:900 14px "Noto Sans JP",sans-serif;color:var(--c3);margin-right:4px}
+.nl-story .roles span{font:800 15px "Noto Sans JP",sans-serif;padding:5px 11px;border-radius:980px;background:color-mix(in srgb,var(--k) 24%,transparent);border:1px solid color-mix(in srgb,var(--k) 60%,transparent)}
+.nl-story .link2{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.35);font:900 clamp(16px,1.6vw,19px)/1.5 "Noto Sans JP",sans-serif;text-align:center}
+.nl-story .link2 .m{color:#2fd3c0}
+.nl-story .link2 .a{color:#5fd36a}
+.nl-story .link2 .ar{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.nl-story .jobs{margin-top:16px}
+.nl-story .jobsHd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.nl-story .jobsHd h4{margin:0;font:900 clamp(24px,2.4vw,32px) "Noto Sans JP",sans-serif}
+.nl-story .jobsHd span{color:var(--sub);font-size:15px}
+.nl-story .cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:600px){.nl-story .cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.nl-story .cgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.nl-story .cgrid span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font:900 clamp(16px,1.5vw,19px)/1.3 "Noto Sans JP","Inter",sans-serif;transition:opacity .5s,transform .5s;transition-delay:calc(var(--i)*40ms)}
+.nl-story .jobs.pre:not(.vis) .cgrid span{opacity:0;transform:translateY(10px)}
+.nl-story .cta{margin-top:22px;text-align:center;font:900 clamp(24px,3vw,40px)/1.4 "Noto Sans JP",sans-serif}
+.nl-story .which{display:flex;justify-content:center;align-items:center;gap:10px;padding:14px 16px 0;margin:0;color:var(--sub);font:800 15px "Noto Sans JP",sans-serif}
+.nl-story .which img{width:28px}
+.nl-story .which b{color:#06102a;background:#fff;border-radius:980px;padding:3px 12px;font-weight:900}
+.nl-story .foot{text-align:center;color:#8f9cc2;font-size:15px;margin:36px 16px 48px}
+.nl-story .hero .which{justify-content:flex-start;flex-wrap:wrap;padding:0;margin:0 0 clamp(18px,3vw,30px)}
+
+.nl-story .ox{position:relative;padding:clamp(64px,9vw,120px) 0 clamp(28px,4vw,48px);background:radial-gradient(ellipse at 50% 0%,#152a63,#03060f 62%);overflow:hidden}
+.nl-story .ox .oxIn{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.nl-story .oxHd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 28px;margin-bottom:clamp(20px,3vw,32px)}
+.nl-story .oxHd h3{margin:10px 0 0;font:900 clamp(30px,4.4vw,56px)/1.15 "Noto Sans JP",sans-serif}
+.nl-story .oxHd p{margin:0;color:var(--sub);font-size:clamp(15px,1.6vw,18px)}
+.nl-story .oxTag{display:inline-block;font:900 13px/1 "Inter",sans-serif;letter-spacing:.16em;color:#06102a;background:var(--k,var(--c4));border-radius:980px;padding:7px 13px}
+.nl-story .oxQ{overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;padding:10px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.nl-story .oxQ+.oxQ{margin-top:clamp(4px,1vw,10px)}
+.nl-story .oxQ.drag{cursor:grabbing}
+.nl-story .oxQT{display:flex;gap:clamp(12px,1.6vw,18px);width:max-content;will-change:transform}
+.nl-story .oxc{flex:none;display:block;width:clamp(214px,23vw,292px);border-radius:18px;overflow:hidden;background:#0d1a3d;border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .3s,box-shadow .3s,border-color .3s;-webkit-user-drag:none}
+.nl-story .oxc:hover,.nl-story .oxc:focus-visible{transform:translateY(-5px);border-color:rgba(170,195,255,.55);box-shadow:0 18px 40px -12px rgba(61,139,255,.5);outline:none}
+.nl-story .oxc .oxp{display:block;aspect-ratio:4/3;overflow:hidden;background:#0a1430}
+.nl-story .oxc img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s;-webkit-user-drag:none;pointer-events:none}
+.nl-story .oxc:hover img{transform:scale(1.07)}
+.nl-story .oxc .oxt{display:block;padding:10px 14px 14px}
+.nl-story .oxc .oxm{display:flex;gap:8px;align-items:center;font:800 13px/1 "Inter","Noto Sans JP",sans-serif;color:var(--sub)}
+.nl-story .oxc .oxm b{color:#06102a;background:var(--k);border-radius:980px;padding:4px 9px;font-weight:900;font-size:12px}
+.nl-story .oxc .oxtt{display:-webkit-box;margin-top:8px;font:700 15px/1.45 "Noto Sans JP",sans-serif;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.nl-story .oxHint{margin:12px 0 0;text-align:center;color:#8f9cc2;font-size:14px}
+.nl-story .oxL3{display:grid;gap:14px;margin-top:clamp(40px,6vw,72px)}
+@media(min-width:820px){.nl-story .oxL3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.nl-story .oxL{position:relative;display:flex;gap:14px;align-items:flex-start;padding:18px 18px 18px 16px;border-radius:20px;background:rgba(13,26,61,.85);border:1.5px solid color-mix(in srgb,var(--k) 55%,transparent);color:var(--ink);text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.nl-story .oxL:hover,.nl-story .oxL:focus-visible{transform:translateY(-3px);box-shadow:0 0 30px color-mix(in srgb,var(--k) 35%,transparent);background:rgba(18,34,78,.95);outline:none}
+.nl-story .oxL .oxI{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--k);color:#06102a}
+.nl-story .oxL .oxI svg{width:26px;height:26px}
+.nl-story .oxL .oxX{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:20px}
+.nl-story .oxL b{font:900 clamp(17px,1.7vw,19px)/1.35 "Noto Sans JP",sans-serif}
+.nl-story .oxL small{font:700 14px/1.3 "Inter",sans-serif;color:var(--k);overflow-wrap:anywhere}
+.nl-story .oxL em{font-style:normal;color:var(--sub);font-size:15px;line-height:1.55}
+.nl-story .oxL .oxG{position:absolute;top:16px;right:16px;width:16px;height:16px;color:#8f9cc2}
+.nl-story .oxL .oxG svg{width:100%;height:100%;display:block}
+.nl-story .oxO{position:relative;display:grid;gap:22px 36px;align-items:center;margin-top:clamp(36px,5vw,56px);padding:clamp(24px,4vw,44px);border-radius:28px;background:linear-gradient(135deg,rgba(255,122,47,.16),rgba(61,139,255,.14) 55%,rgba(47,224,160,.12));border:2px solid transparent;background-clip:padding-box;isolation:isolate}
+.nl-story .oxO::before{content:"";position:absolute;inset:-2px;border-radius:30px;padding:2px;background:linear-gradient(90deg,#2fe0a0,#3d8bff 34%,#ffcf3a 67%,#ff7a2f);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:-1}
+@media(min-width:820px){.nl-story .oxO{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+.nl-story .oxO h3{margin:12px 0 0;font:900 clamp(30px,4.2vw,54px)/1.18 "Noto Sans JP",sans-serif}
+.nl-story .oxO p{margin:12px 0 0;color:var(--sub);font-size:clamp(16px,1.7vw,19px)}
+.nl-story .oxO p.oxNote{margin:8px 0 0;font-size:clamp(13px,1.3vw,15px);color:#8f9cc2}
+.nl-story .oxOR{display:flex;flex-direction:column;gap:8px;padding:clamp(18px,2.6vw,26px);border-radius:22px;background:rgba(3,6,15,.55);border:1px solid var(--line)}
+.nl-story .oxD{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+.nl-story .oxD .oxY{font:800 clamp(18px,2vw,22px) "Inter",sans-serif;color:var(--sub)}
+.nl-story .oxD .oxMD{font:900 clamp(64px,8.4vw,104px)/.95 "Inter",sans-serif;letter-spacing:-.03em;background:linear-gradient(90deg,#ffcf3a,#ff7a2f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl-story .oxD .oxW{font:900 clamp(22px,2.6vw,30px) "Noto Sans JP",sans-serif;color:#06102a;background:#fff;border-radius:12px;padding:2px 12px}
+.nl-story .oxTm{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;font:900 clamp(30px,3.6vw,44px)/1.1 "Inter",sans-serif}
+.nl-story .oxTm i{font-style:normal;color:var(--sub);font-weight:700}
+.nl-story .oxTm .oxYt{font:900 15px/1 "Noto Sans JP",sans-serif;color:#06102a;background:var(--c3);border-radius:980px;padding:7px 12px}
+.nl-story .oxOR small{color:var(--sub);font-size:15px}
+.nl-story .oxPast{margin:12px 2px 0;text-align:right;color:#8f9cc2;font-size:14px}
+.nl-story .oxPast a{color:var(--c4);font:800 14px "Inter",sans-serif;text-decoration:none;margin-left:10px;border-bottom:1px solid rgba(47,224,160,.45)}
+.nl-story .oxPast a:hover{border-bottom-color:var(--c4)}
+.nl-story .oxMem{margin-top:clamp(36px,5vw,56px)}
+.nl-story .oxMemHd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(16px,2.4vw,24px)}
+.nl-story .oxMemHd h4{margin:0;font:900 clamp(22px,2.6vw,30px)/1.3 "Noto Sans JP",sans-serif}
+.nl-story .oxMemG{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,28px)}
+@media(min-width:760px){.nl-story .oxMemG{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.nl-story .oxMb{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.nl-story .oxAvW{position:relative;width:min(100%,190px)}
+.nl-story .oxAv{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid transparent;background:linear-gradient(#fbf8f3,#fbf8f3) padding-box,linear-gradient(135deg,var(--k1),var(--k2)) border-box;box-shadow:0 18px 40px -14px color-mix(in srgb,var(--k1) 70%,transparent)}
+.nl-story .oxFi{position:absolute;right:-6%;bottom:-2%;display:flex;justify-content:flex-end}
+.nl-story .oxFi img{width:clamp(34px,3.4vw,46px);height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 3px #03060f;background:#03060f}
+.nl-story .oxFi img+img{margin-left:-8px}
+.nl-story .oxFl{font:900 13px/1.2 "Inter",sans-serif;letter-spacing:.1em;color:#8f9cc2}
+.nl-story .oxFl b{font-weight:900}
+.nl-story .oxAv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.nl-story .oxNm{font:900 clamp(17px,1.9vw,21px)/1.25 "Inter",sans-serif;letter-spacing:.01em;margin-top:6px}
+.nl-story .oxGr{font:900 14px/1 "Inter",sans-serif;color:#06102a;background:var(--k1);border-radius:980px;padding:6px 14px}
+.nl-story .oxMeta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px}
+
+</style>
+<!-- gate:start --><link rel="stylesheet" href="../assets/gate.css"><!-- gate:end -->
+<style id="oxhot">/* オープンラボの先行配属の案内を大きく強く（大事なので．2026-12-19） */.nl-story .oxO p.oxNote.oxHot{margin:18px 0 0;padding:14px 18px;font:900 clamp(19px,2.1vw,26px)/1.5 "Noto Sans JP",sans-serif;color:#fff;background:rgba(255,207,58,.16);border:2px solid #FFCF3A;border-left-width:8px;border-radius:14px;box-shadow:0 0 28px rgba(255,207,58,.22)}.nl-story .oxPl{display:flex;align-items:center;gap:10px;margin-top:6px;font:900 clamp(20px,2.2vw,26px)/1.3 "Noto Sans JP",sans-serif;color:#fff}.nl-story .oxPl .oxPlT{font:800 13px/1 "Noto Sans JP",sans-serif;letter-spacing:.1em;color:#06102a;background:#fff;border-radius:980px;padding:6px 10px}.nl-story .oxO p.oxNote.oxHot>span{display:inline-block}.nl-story .oxO p.oxNote.oxHot b{color:#FFCF3A;font-size:1.12em}</style>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<div class="nl-top" id="nl-top"></div>
+<div class="nl-story">
+<section class="hero" id="s3-0"><div class="in">
+  <p class="which"><img src="../assets/emblem.png" alt=""><b>4年間で知る</b><a href="index.html" style="color:var(--sub);text-decoration:underline;text-underline-offset:3px">3つの入口にもどる</a></p>
+  <div class="hg">
+    <div><div class="kw">NISLabの研究 <i>分散システム</i></div>
+      <h2 class="h"><span class="nb">AI社会の</span><br><span class="gr"><span class="nb">OSを</span><span class="nb">つくる。</span></span></h2></div>
+    <div><p class="lead">配属されたら，みんなは何をする？ AI社会のOSを知り，研究をつくり，学会で発表し，その先へ．研究室での道のりを4つのステップで．</p><div class="eq">AI社会のOS <em>＝</em> 分散システム</div></div>
+  </div>
+  <ol class="steps4" data-story="s3"><li style="--k:#2fe0a0"><a href="#s3-1"><span class="sn">01</span><span class="st">知る</span><span class="ss">AI社会のOSを知る</span></a></li><li style="--k:#3d8bff"><a href="#s3-2"><span class="sn">02</span><span class="st">つくる</span><span class="ss">テーマを選んで，研究をつくる</span></a></li><li style="--k:#ffcf3a"><a href="#s3-3"><span class="sn">03</span><span class="st">発表する</span><span class="ss">B3から学会へ</span></a></li><li style="--k:#ff7a2f"><a href="#s3-4"><span class="sn">04</span><span class="st">羽ばたく</span><span class="ss">起業・就職，その先へ</span></a></li></ol>
+</div></section><section class="stage rvs" id="s3-1" style="--k:#2fe0a0;background:radial-gradient(ellipse at 50% 20%,#16306b,#03060f 62%)"><div class="in">
+  <div class="sthd"><span class="n">01</span><div><h3><span class="nb">まず，</span><span class="nb">AI社会のOSを知る。</span></h3><p>研究室のすべての研究は，1つの考え方でつながっている．4つの力をまとめて動かす分散システム＝AI社会のOS．</p></div></div>
+  <div class="os3"><div class="f4 on compact"><div class="ft" style="--c:#2fe0a0;--r:-2.5deg">
+      <img class="fi" src="../assets/icon_iot.svg" alt=""><div class="fx"><b>IoT</b><strong>とらえる</strong><p>ドローンやセンサーで，現実の世界をデータにする</p></div></div><div class="ft" style="--c:#3d8bff;--r:1.8deg">
+      <img class="fi" src="../assets/icon_cloud.svg" alt=""><div class="fx"><b>CLOUD</b><strong>計算する</strong><p>集まったデータを，クラウドで安く速く計算する</p></div></div><div class="ft" style="--c:#ffcf3a;--r:-1.4deg">
+      <img class="fi" src="../assets/icon_ai.svg" alt=""><div class="fx"><b>AI</b><strong>考える</strong><p>データから，人のいる場所や危険を推定する</p></div></div><div class="ft" style="--c:#ff7a2f;--r:2.4deg">
+      <img class="fi" src="../assets/icon_crowd.svg" alt=""><div class="fx"><b>CROWD</b><strong>人の知恵を集める</strong><p>AIだけでは決められないことを，多くの人の力で解く</p></div></div></div><svg class="conn" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path class="base" d="M150 0 C150 40 600 30 600 70"/><path class="base" d="M450 0 C450 40 600 30 600 70"/><path class="base" d="M750 0 C750 40 600 30 600 70"/><path class="base" d="M1050 0 C1050 40 600 30 600 70"/><path class="flow" stroke="#2fe0a0" style="animation-delay:-0.00s" d="M150 0 C150 40 600 30 600 70"/><path class="flow" stroke="#3d8bff" style="animation-delay:-0.25s" d="M450 0 C450 40 600 30 600 70"/><path class="flow" stroke="#ffcf3a" style="animation-delay:-0.50s" d="M750 0 C750 40 600 30 600 70"/><path class="flow" stroke="#ff7a2f" style="animation-delay:-0.75s" d="M1050 0 C1050 40 600 30 600 70"/></svg><div class="mobArrow">↓ 1つのOSに集まる</div><div class="kern"><div class="kn"><img src="../assets/emblem.png" alt=""><div><b>AI社会のOS</b><span>＝ 分散システム</span></div></div><div class="verbs">
+      <div><b>分ける</b><span>仕事を小さく分けて，配る</span></div>
+      <div><b>つなぐ</b><span>4つの力を1つにつなぐ</span></div>
+      <div><b>集める</b><span>結果を集めて，答えにする</span></div>
+    </div></div></div>
+    <div class="learn"><figure class="ph "><img src="../assets/r/godo_seminar.jpg" alt="研究室で開いた合同ゼミで，たくさんの学生が発表を聞いている様子" loading="lazy"><figcaption>合同ゼミ2026（5学部・約70名）</figcaption></figure><div class="lt"><b>ゼミで学ぶ</b><p>論文を読み，議論し，自分の研究テーマを決める．合同ゼミ2026には5学部・約70名が参加．</p></div></div>
+</div></section><section class="stage rvs" id="s3-2" style="--k:#3d8bff;background:radial-gradient(ellipse at 70% 0%,#1a2f6a,#03060f 60%)"><div class="in">
+  <div class="sthd"><span class="n">02</span><div><h3><span class="nb">テーマを選んで，</span><span class="nb">研究をつくる。</span></h3><p>OSの上で動く研究を，自分の手でつくる．たとえば，こんなテーマ．</p></div></div>
+  <div class="proj "><article class="pj" style="--hl:#2fe0a0"><div class="ill" data-drone="1"><span class="cap">ドローン捜索（図はイメージ）</span></div><div class="bd">
+      <h4><span class="nb">ドローンで，</span><span class="nb">人を探す。</span></h4><div class="uses"><img class="" src="../assets/icon_iot.svg" alt="IoT"><img class="" src="../assets/icon_ai.svg" alt="AI"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></div>
+      <p class="you"><i>みんながやること</i>ドローンを飛ばし，スマホのWi-Fi電波から人のいる場所を推定する</p>
+      <div class="out"><b>約200分→約19分</b><span>捜索時間（CSCE 2026）</span></div></div></article><article class="pj" style="--hl:#ff7a2f"><figure class="ph "><img src="../assets/r/bousai_vr.jpg" alt="VR洪水避難シミュレーションの体験" loading="lazy"><figcaption>VR洪水避難の体験（ぼうさいこくたい2026）</figcaption></figure><div class="bd">
+      <h4><span class="nb">VRで，</span><span class="nb">洪水から逃げる。</span></h4><div class="uses"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"><img class="" src="../assets/icon_ai.svg" alt="AI"></div>
+      <p class="you"><i>みんながやること</i>洪水のVR世界をつくり，人がどう逃げるかを記録・分析する</p>
+      <div class="out"><b>55人</b><span>2日間で体験（ぼうさいこくたい2026）</span></div></div></article><article class="pj" style="--hl:#ff7a2f"><figure class="ph "><img src="../assets/r/hearing_farmer2.jpg" alt="学生が農家の方に話を聞いている様子" loading="lazy"><figcaption>学生が農業の現場でヒアリング</figcaption></figure><div class="bd">
+      <h4><span class="nb">農業の研究が，</span><span class="nb">スタートアップになる。</span></h4><div class="uses"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></div>
+      <p class="you"><i>みんながやること</i>農家に話を聞いて要件を決め，人と作業を割り振るシステムを研究・開発する</p>
+      <div class="out"><b>2,998人</b><span>アグリコの労働供給数（大分県）</span></div></div></article><article class="pj" style="--hl:#ffcf3a"><figure class="ph "><img src="../assets/r/icaise_talk.jpg" alt="ICAISE 2026での研究発表" loading="lazy"><figcaption>ICAISE 2026での発表</figcaption></figure><div class="bd">
+      <h4><span class="nb">生成AIに，</span><span class="nb">クラウドを組ませる。</span></h4><div class="uses"><img class="" src="../assets/icon_ai.svg" alt="AI"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></div>
+      <p class="you"><i>みんながやること</i>生成AIが書いたクラウドの設定を，自動で検証・修正する</p>
+      <div class="out"><b>89.7%</b><span>修正の成功率（116テンプレート，ICAISE 2026）</span></div></div></article><article class="pj" style="--hl:#3d8bff"><figure class="ph "><img src="../assets/r/csce_talk.jpg" alt="CSCE 2026でのスポットインスタンスの研究発表" loading="lazy"><figcaption>CSCE 2026での発表</figcaption></figure><div class="bd">
+      <h4><span class="nb">クラウドを，</span><span class="nb">安く確実に使う。</span></h4><div class="uses"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></div>
+      <p class="you"><i>みんながやること</i>AWSで1週間計測し，割安なスポットインスタンスが止まりにくい時間帯を見つける</p>
+      <div class="out"><b>4リージョン×3タイプ</b><span>計測した範囲（CSCE 2026）</span></div></div></article><article class="pj" style="--hl:#ff7a2f"><div class="ill" data-ill="crowd"><span class="cap">クラウドソーシング（図はイメージ）</span></div><div class="bd">
+      <h4><span class="nb">人の力で，</span><span class="nb">AIの苦手を解く。</span></h4><div class="uses"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"><img class="" src="../assets/icon_ai.svg" alt="AI"></div>
+      <p class="you"><i>みんながやること</i>AIでは判断できない問題（例：レシートの費目）を，多くの人に少しずつ解いてもらう仕組みをつくる</p>
+      <div class="out"><b>Human Computation</b><span>クラウドソーシングの研究</span></div></div></article></div>
+</div></section><section class="stage rvs" id="s3-3" style="--k:#ffcf3a;background:radial-gradient(ellipse at 50% 0%,#2a2a5a,#03060f 60%)"><div class="in">
+  <div class="sthd"><span class="n">03</span><div><h3><span class="nb">B3から，</span><span class="nb">学会へ。</span></h3><p>つくった研究は，学会で発表する．B3で全国大会に出た先輩も．国内だけでなく，海外の国際会議へも．</p></div></div>
+  <div class="rtop"><div class="newc"><div class="nd"><small>2026</small><b>12.13</b><small>日</small></div>
+        <div class="nt"><span class="nw">NEW</span><b><span class="nb">B4 6人が，</span><span class="nb">ポスター発表</span></b><span>電気学会 関西支部 若手研究発表会</span></div></div><div class="rtx"><div class="rsum"><b>学会発表 50件</b><span>2026年度4月から（延べ・予定を含む）</span></div>
+        <div class="rnum"><div style="--c:var(--c1)"><small>国際会議</small><b>12<i>件</i></b></div><div style="--c:var(--c2)"><small>国内学会</small><b>38<i>件</i></b></div></div></div>
+        <p class="award"><b>受賞</b>小比賀准教授が情報処理学会 CDSトランザクション論文賞（VRによる水害避難行動データの研究）</p></div>
+        <div class="cgal wide"><figure class="cg"><img src="../assets/r/conf_soc_all.jpg" alt="ソサイエティ大会2026（北海道大学）：B4 16人が発表" loading="lazy"><span class="dt">2026.9</span>
+          <figcaption><b class="l">ソサイエティ大会2026（北海道大学）</b><span class="l">B4 16人が発表</span><b class="s">北海道大学</b><span class="s">B4 16人が発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_candar.jpg" alt="CANDAR 2026（石垣島）：M1・国際会議で英語発表" loading="lazy"><span class="dt">2026.11</span>
+          <figcaption><b class="l">CANDAR 2026（石垣島）</b><span class="l">M1・国際会議で英語発表</span><b class="s">石垣島</b><span class="s">M1・英語で発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/csce_talk.jpg" alt="CSCE 2026（ラスベガス）：M2・国際会議で英語発表" loading="lazy"><span class="dt">2026.7</span>
+          <figcaption><b class="l">CSCE 2026（ラスベガス）</b><span class="l">M2・国際会議で英語発表</span><b class="s">ラスベガス</b><span class="s">M2・英語で発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_comsys.jpg" alt="ComSys 2026（金沢）：M1・初めての学会でポスター発表" loading="lazy"><span class="dt">2026.12</span>
+          <figcaption><b class="l">ComSys 2026（金沢）</b><span class="l">M1・初めての学会でポスター発表</span><b class="s">金沢</b><span class="s">M1・ポスター発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_ipsj.jpg" alt="情報処理学会 全国大会（松山大学）：B3が特別演習の成果を発表" loading="lazy"><span class="dt">2026.3</span>
+          <figcaption><b class="l">情報処理学会 全国大会（松山大学）</b><span class="l">B3が特別演習の成果を発表</span><b class="s">松山大学</b><span class="s">B3が発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_kansai.jpg" alt="情報処理学会 関西支部大会（立命館大学）：M1・VRのデモ付きポスター" loading="lazy"><span class="dt">2026.9</span>
+          <figcaption><b class="l">情報処理学会 関西支部大会（立命館大学）</b><span class="l">M1・VRのデモ付きポスター</span><b class="s">立命館大学</b><span class="s">M1・VRデモ付き</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_sigcss.jpg" alt="SIG-CSS（慶應義塾大学）：M2・口頭発表" loading="lazy"><span class="dt">2026.12</span>
+          <figcaption><b class="l">SIG-CSS（慶應義塾大学）</b><span class="l">M2・口頭発表</span><b class="s">慶應義塾大学</b><span class="s">M2・口頭発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_soc_talk.jpg" alt="ソサイエティ大会2026：B4・口頭発表" loading="lazy"><span class="dt">2026.9</span>
+          <figcaption><b class="l">ソサイエティ大会2026</b><span class="l">B4・口頭発表</span><b class="s">北海道大学</b><span class="s">B4・口頭発表</span></figcaption></figure><figure class="cg"><img src="../assets/r/conf_kanazawa.jpg" alt="学会で金沢へ：ComSys 2026の会場の近く" loading="lazy"><span class="dt">2026.12</span>
+          <figcaption><b class="l">学会で金沢へ</b><span class="l">ComSys 2026の会場の近く</span><b class="s">学会で金沢へ</b><span class="s">ComSys 2026</span></figcaption></figure></div>
+</div></section><section class="stage rvs" id="s3-4" style="--k:#ff7a2f;background:radial-gradient(ellipse at 50% 0%,#1a2f6a,#03060f 60%)"><div class="in">
+  <div class="sthd"><span class="n">04</span><div><h3><span class="nb">そして，</span><span class="nb">その先へ。</span></h3><p>研究からスタートアップが生まれ，先輩たちは多くの企業へ羽ばたいている．</p></div></div>
+  <div class="path"><div class="blk full" style="--c:var(--c2)">
+        <div class="suHd"><i class="tagP">起業</i><h4><span class="nb">研究から生まれた</span><span class="nb">2つのスタートアップ</span></h4></div>
+        <div class="cos">
+          <article class="co" style="--k:#5fd36a">
+            <div class="coTop"><span class="logoChip"><img src="../assets/r/logo_agripass.png" alt="AGRI-PASS ロゴ"></span><div><b>株式会社AGRI-PASS</b><small>2024年6月創業・同志社大学発</small></div></div>
+            <div class="coPh">
+              <figure class="ph tall"><img src="../assets/r/agripass_team.jpg" alt="AGRI-PASS のメンバーの集合写真"><figcaption>AGRI-PASS のメンバー</figcaption></figure>
+              <figure class="ph"><img src="../assets/r/field_mountain.jpg" alt="農業の現場で話を聞く学生たち"><figcaption>農業の現場へ</figcaption></figure>
+              <figure class="ph"><img src="../assets/r/hearing_table.jpg" alt="農家の方に困りごとを聞く学生"><figcaption>農家に話を聞く</figcaption></figure>
+            </div>
+            <div class="coBd">
+              <p class="what">農業の担い手不足に挑む会社．農作業の請け負いと働き手をつなぐ「アグリコ」で，<em>日本の農業を次の世代へPASS</em>する．</p>
+              <ul class="facts">
+                <li><b>CEO・CTO</b><span>研究室OB（博士課程在学中）</span></li>
+                <li><b class="num">2,998人</b><span>大分県での労働供給数</span></li>
+                <li><b>きっかけ</b><span>大分の請負会社で，週約150人のシフトを1人が手作業で組んでいた．学生が約半年で試作</span></li>
+                <li><b>現場へ</b><span>大分・和歌山・京都・福岡の農家にヒアリング</span></li>
+                <li><b>受賞</b><span>ローム記念プロジェクト優秀賞</span></li>
+              </ul>
+              <div class="roles"><i>学生の関わり</i><span>開発</span><span>現場ヒアリング</span><span>技術調査・分析</span></div>
+            </div>
+          </article>
+          <article class="co" style="--k:#2fd3c0">
+            <div class="coTop"><span class="logoChip"><img src="../assets/r/logo_manamu.png" alt="manamu ロゴ"></span><div><b>株式会社manamu</b><small>2024年12月設立・研究室発</small></div></div>
+            <div class="coPh two">
+              <figure class="ph scr" style="background:#2ea24e"><img src="../assets/r/agrico_app.jpg" alt="manamuが開発した農業支援システム「アグリコ」の紹介画像"><figcaption>開発：アグリコ（AGRI-PASS）</figcaption></figure>
+              <figure class="ph scr" style="background:#fff"><img src="../assets/r/manamu_ncnews.jpg" alt="manamuが開発した記事配信サービスの画面"><figcaption>開発：記事配信サービス</figcaption></figure>
+            </div>
+            <div class="coBd">
+              <p class="what">研究室で身につけた技術で，企業の<em>業務システム・Webアプリ・スマホアプリ</em>をつくる会社．要件整理から保守・運用まで．</p>
+              <ul class="facts">
+                <li><b>代表</b><span>大学院生．京都駅前にオフィス</span></li>
+                <li><b class="num">アグリコ</b><span>シフト管理のWebアプリと，働き手のLINEミニアプリ（AGRI-PASS）</span></li>
+                <li><b class="num">記事配信</b><span>サブスク型の記事配信サービス（日本消費経済新聞社）</span></li>
+                <li><b>研究開発</b><span>大学・企業との共同研究開発も</span></li>
+              </ul>
+              <div class="roles"><i>学生の関わり</i><span>要件定義</span><span>サービス開発</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="link2"><span>2社はつながっている：</span><span><span class="nb"><span class="m">manamu</span>が開発した</span><span class="nb">「アグリコ」を，</span><span class="nb"><span class="a">AGRI-PASS</span>が</span><span class="nb">農業の現場へ届ける</span></span></div>
+      
+      </div><div class="blk awards" style="--c:var(--c3)">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="mdg" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#fff2a8"/><stop offset=".55" stop-color="#ffcf3a"/><stop offset="1" stop-color="#c98a0c"/></radialGradient></defs></svg>
+      <div class="awHd"><i class="tagP">受賞</i><h4>主な受賞</h4><div class="awLg"><span><img class="" src="../assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="" src="../assets/icon_crowd.svg" alt="">CROWD</span><span><img class="" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="" src="../assets/icon_iot.svg" alt="">IoT</span></div></div>
+      <div class="icup"><span class="ict">Microsoft Imagine Cup</span><b><span class="nb">日本大会で3回優勝し，</span><span class="nb">世界大会へ</span></b><span class="icy">2008 フランス・2009 エジプト・2011 アメリカ</span></div>
+      <div class="awg"><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026.3</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"><img class="" src="../assets/icon_ai.svg" alt="AI"></span></div>
+          <b>優秀研究賞</b><small>電子情報通信学会 ICTSSL研究会</small><p>犯罪検知 × Human-in-the-Loop</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>CDSトランザクション論文賞</b><small>情報処理学会</small><p>VRによる水害避難行動データ</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2026.1</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>グッドプレゼンテーション賞</b><small>電子情報通信学会 LOIS研究会</small><p>ピアレビューとスキル向上</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2025.12</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>企業賞</b><small>同志社ベンチャーコンテスト</small><p>大学寄付のクラウドファンディング</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2025.11</span><span class="awf"><img class="" src="../assets/icon_iot.svg" alt="IoT"><img class="" src="../assets/icon_ai.svg" alt="AI"></span></div>
+          <b>優秀ポスター賞</b><small>情報処理学会 DPSWS2025</small><p>ボクシングの打撃を深層学習で分類</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2024.3</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>学術奨励賞</b><small>電子情報通信学会</small><p>クラウドソーシングの回答方式</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2024.3</span><span class="awf"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>ローム記念プロジェクト優秀賞</b><small>同志社大学</small><p>農業労働力アプリ（AGRI-PASS）</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.10</span><span class="awf"><img class="" src="../assets/icon_ai.svg" alt="AI"><img class="" src="../assets/icon_crowd.svg" alt="CROWD"></span></div>
+          <b>LOIS若手研究者賞</b><small>電子情報通信学会 LOIS研究会</small><p>深層学習 × クラウドワーカーで動画の異常を検知</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.10</span><span class="awf"><img class="" src="../assets/icon_iot.svg" alt="IoT"></span></div>
+          <b>優秀ポスター賞</b><small>情報処理学会 DPSWS2023</small><p>UAVとWi-Fiで端末の位置を推定</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2023.3</span><span class="awf"><img class="" src="../assets/icon_iot.svg" alt="IoT"></span></div>
+          <b>若手研究奨励賞</b><small>電子情報通信学会 IN研究会</small><p>UAVで景観の状況を集めて届ける</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2022.12</span><span class="awf"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>最優秀ポスター賞</b><small>情報処理学会 ComSys2022</small><p>スポットインスタンスの中断率</p></div><div class="awc"><div class="awt"><svg class="md" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 2h8l4 14h-8z" fill="#3d8bff"/><path d="M34 2h-8l-4 14h8z" fill="#ff7a2f"/><circle cx="24" cy="30" r="15" fill="url(#mdg)"/><circle cx="24" cy="30" r="11" fill="none" stroke="#fff6c9" stroke-width="1.5" opacity=".8"/><path d="M24 22l2.4 5 5.4.6-4 3.7 1.1 5.3-4.9-2.7-4.9 2.7 1.1-5.3-4-3.7 5.4-.6z" fill="#fff8d6"/></svg><span class="awy">2016.11</span><span class="awf"><img class="" src="../assets/icon_cloud.svg" alt="CLOUD"></span></div>
+          <b>奨励賞</b><small>電気関係学会 関西連合大会</small><p>科学技術計算のためのAuto Scaling</p></div></div>
+      <p class="note">出典：researchmap（小板隆浩）の受賞歴と研究室ブログ．</p>
+    </div><div class="blk jobs" style="--c:var(--c1)">
+      <div class="jobsHd"><i class="tagP">就職</i><h4>主な内定先</h4></div>
+      <div class="cgrid"><span style="--i:0">富士通</span><span style="--i:1">ソニー</span><span style="--i:2">任天堂</span><span style="--i:3">日立製作所</span><span style="--i:4">IBM</span><span style="--i:5">NTTデータ</span><span style="--i:6">NTTドコモ</span><span style="--i:7">パナソニック</span><span style="--i:8">フューチャー</span><span style="--i:9">サイバーエージェント</span><span style="--i:10">シャープ</span><span style="--i:11">日本マイクロソフト</span><span style="--i:12">LINEヤフー</span><span style="--i:13">日本M&amp;Aセンター</span><span style="--i:14">NEC</span><span style="--i:15">AWS</span><span style="--i:16">デロイト</span><span style="--i:17">PKSHA Technology</span><span style="--i:18">ゲームフリーク</span><span style="--i:19">ソフトバンク</span><span style="--i:20">NTT</span><span style="--i:21">ダイキン</span><span style="--i:22">Honda</span><span style="--i:23">住友商事</span><span style="--i:24">GMOインターネットグループ</span></div>
+    </div></div><p class="cta"><span class="nb">次の研究は，</span><span class="nb gr">みんながつくる。</span></p>
+</div></section>
+<section class="ox" aria-label="研究室ブログとリンク">
+  <div class="oxIn"><div class="oxHd"><div><span class="oxTag" style="--k:var(--c4)">BLOG</span><h3><span class="nb">研究室の毎日は，</span><span class="nb">ブログで。</span></h3></div>
+    <p>写真をクリックすると，その記事が開きます．</p></div></div>
+  <div class="oxQ" data-dir="1" data-v="36"><div class="oxQT"><a class="oxc" href="https://nisk.doshisha.ac.jp/comsys-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog01.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.12</span><span class="oxtt">ComSys 2026（金沢）でM1が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90candar2026%e7%9f%b3%e5%9e%a3%e5%b3%b6%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e7%99%ba%e8%a1%a8/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog03.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.11</span><span class="oxtt">CANDAR 2026（石垣島）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/clover-festival-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog05.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.11</span><span class="oxtt">クローバー祭に「サウンドゾーン」を出展</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2026%ef%bc%a0%e5%8c%97%e6%b5%b7%e9%81%93/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog07.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.9</span><span class="oxtt">ソサイエティ大会（北海道大学）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/my-presentation-experience-at-icaise-2026-in-tokyo-japan-2026-08-21-2026-08-23/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog09.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.8</span><span class="oxtt">ICAISE 2026（東京）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e5%90%88%e5%90%8c%e3%82%bc%e3%83%9f-2026%e7%a0%94%e7%a9%b6%e5%ae%a4%e3%80%91%e6%b4%bb%e5%8b%95%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff"><span class="oxp"><img src="../assets/blog/blog11.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2026.8</span><span class="oxtt">5学部・約70名の合同ゼミ</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/58hackathon-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog13.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.6</span><span class="oxtt">ハッカソン（大阪公立大学）に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/ipsj-ubi-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog15.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.5</span><span class="oxtt">UBI研究会（奈良）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/ieice-kansai-wakate-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog17.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.12</span><span class="oxtt">若手研究発表会（なんば）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/aiat-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog19.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.12</span><span class="oxtt">AIAT（京都リサーチパーク）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e7%89%b9%e5%88%a5%e6%bc%94%e7%bf%92%e5%ae%9f%e9%a8%93%e9%96%8b%e5%a7%8b%e6%87%87%e8%a6%aa%e4%bc%9a-%e7%a0%94%e7%a9%b6%e5%ae%a4-%ef%bc%9ab3%e4%b8%ad%e6%9c%ac%e3%81%95%e3%82%93all%e3%80%91/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff"><span class="oxp"><img src="../assets/blog/blog21.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2025.11</span><span class="oxtt">B3の特別演習スタートと懇親会</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90uw-madison%e3%81%aetim%e3%81%95%e3%82%93%e3%81%8cnislab%e3%81%ab%e3%81%94%e6%9d%a5%e8%a8%aa%e3%81%95%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%e5%85%a8%e4%bd%93%e3%82%bc%e3%83%9f%e3%80%91/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff"><span class="oxp"><img src="../assets/blog/blog23.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2025.9</span><span class="oxtt">海外の研究者が研究室を来訪</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90csce%ef%bc%a0%e3%83%a9%e3%82%b9%e3%83%99%e3%82%ac%e3%82%b9%ef%bc%9am2%e3%80%91%e5%9b%bd%e9%9a%9b%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog25.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.8</span><span class="oxtt">CSCE 2025（ラスベガス）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e6%b4%be%e9%81%a3%e7%95%99%e5%ad%a6%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0-wollongongaustralia-%ef%bc%9ab4%e3%80%91%e7%95%99%e5%ad%a6%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff9ad5"><span class="oxp"><img src="../assets/blog/blog27.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>留学</b>2025.7</span><span class="oxtt">オーストラリアへ派遣留学</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90ibisml%e7%90%89%e7%90%83%e5%a4%a7%e5%ad%a6%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog29.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.6</span><span class="oxtt">IBISML（琉球大学）でM1が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/comsys-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog01.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.12</span><span class="oxtt">ComSys 2026（金沢）でM1が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90candar2026%e7%9f%b3%e5%9e%a3%e5%b3%b6%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e7%99%ba%e8%a1%a8/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog03.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.11</span><span class="oxtt">CANDAR 2026（石垣島）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/clover-festival-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog05.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.11</span><span class="oxtt">クローバー祭に「サウンドゾーン」を出展</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2026%ef%bc%a0%e5%8c%97%e6%b5%b7%e9%81%93/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog07.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.9</span><span class="oxtt">ソサイエティ大会（北海道大学）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/my-presentation-experience-at-icaise-2026-in-tokyo-japan-2026-08-21-2026-08-23/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog09.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.8</span><span class="oxtt">ICAISE 2026（東京）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e5%90%88%e5%90%8c%e3%82%bc%e3%83%9f-2026%e7%a0%94%e7%a9%b6%e5%ae%a4%e3%80%91%e6%b4%bb%e5%8b%95%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog11.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2026.8</span><span class="oxtt">5学部・約70名の合同ゼミ</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/58hackathon-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog13.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.6</span><span class="oxtt">ハッカソン（大阪公立大学）に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/ipsj-ubi-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog15.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.5</span><span class="oxtt">UBI研究会（奈良）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/ieice-kansai-wakate-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog17.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.12</span><span class="oxtt">若手研究発表会（なんば）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/aiat-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog19.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.12</span><span class="oxtt">AIAT（京都リサーチパーク）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e7%89%b9%e5%88%a5%e6%bc%94%e7%bf%92%e5%ae%9f%e9%a8%93%e9%96%8b%e5%a7%8b%e6%87%87%e8%a6%aa%e4%bc%9a-%e7%a0%94%e7%a9%b6%e5%ae%a4-%ef%bc%9ab3%e4%b8%ad%e6%9c%ac%e3%81%95%e3%82%93all%e3%80%91/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog21.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2025.11</span><span class="oxtt">B3の特別演習スタートと懇親会</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90uw-madison%e3%81%aetim%e3%81%95%e3%82%93%e3%81%8cnislab%e3%81%ab%e3%81%94%e6%9d%a5%e8%a8%aa%e3%81%95%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%e5%85%a8%e4%bd%93%e3%82%bc%e3%83%9f%e3%80%91/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog23.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2025.9</span><span class="oxtt">海外の研究者が研究室を来訪</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90csce%ef%bc%a0%e3%83%a9%e3%82%b9%e3%83%99%e3%82%ac%e3%82%b9%ef%bc%9am2%e3%80%91%e5%9b%bd%e9%9a%9b%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog25.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.8</span><span class="oxtt">CSCE 2025（ラスベガス）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e6%b4%be%e9%81%a3%e7%95%99%e5%ad%a6%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%a0-wollongongaustralia-%ef%bc%9ab4%e3%80%91%e7%95%99%e5%ad%a6%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff9ad5" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog27.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>留学</b>2025.7</span><span class="oxtt">オーストラリアへ派遣留学</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90ibisml%e7%90%89%e7%90%83%e5%a4%a7%e5%ad%a6%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog29.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.6</span><span class="oxtt">IBISML（琉球大学）でM1が発表</span></span></a></div></div><div class="oxQ" data-dir="-1" data-v="30"><div class="oxQT"><a class="oxc" href="https://nisk.doshisha.ac.jp/sig-css-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog02.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.12</span><span class="oxtt">SIG-CSS（慶應義塾大学）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/sportsday-nov2026/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff"><span class="oxp"><img src="../assets/blog/blog04.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2026.11</span><span class="oxtt">研究室の運動会</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e6%83%85%e5%a0%b1%e5%87%a6%e7%90%86%e5%ad%a6%e4%bc%9a-%e9%96%a2%e8%a5%bf%e6%94%af%e9%83%a8-%e7%ac%ac25%e5%9b%9e%e6%94%af%e9%83%a8%e5%a4%a7%e4%bc%9a%e7%ab%8b%e5%91%bd%e9%a4%a8%e5%a4%a7/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog06.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.10</span><span class="oxtt">情報処理学会 関西支部大会（立命館大学）</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2026%ef%bc%a0%e5%8c%97%e6%b5%b7%e9%81%93%e5%a4%a7/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog08.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.10</span><span class="oxtt">ソサイエティ大会2日目（北海道大学）</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90csce2026%e3%83%a9%e3%82%b9%e3%83%99%e3%82%ac%e3%82%b9%ef%bc%9am2%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a%e5%be%8c%e7%b7%a8/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog10.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.8</span><span class="oxtt">CSCE 2026（ラスベガス）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/aws-summit-japan-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog12.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.7</span><span class="oxtt">AWS Summit Japan に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90interop-tokyo-2026%e5%b9%95%e5%bc%b5%e3%83%a1%e3%83%83%e3%82%bb%ef%bc%9am2m1%e3%80%91%e5%8f%82%e5%8a%a0%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog14.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.6</span><span class="oxtt">Interop Tokyo（幕張メッセ）に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e5%ad%a6%e4%bc%9a%e5%90%8d%e4%bd%90%e8%b3%80%e5%a4%a7%e5%ad%a6%ef%bc%9am2%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog16.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.1</span><span class="oxtt">LOIS研究会（佐賀大学）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/jssst-wiss-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog18.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.12</span><span class="oxtt">WISS 2025（定山渓）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90dpsws2025%e4%b8%89%e7%bf%a0%e5%9c%92%ef%bc%9am2%e3%80%91%e5%84%aa%e7%a7%80%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e8%b3%9e%e5%8f%97%e8%b3%9e/" target="_blank" rel="noopener" draggable="false" style="--k:#ffcf3a"><span class="oxp"><img src="../assets/blog/blog20.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>受賞</b>2025.11</span><span class="oxtt">DPSWS 2025で優秀ポスター賞</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2025%e5%b2%a1%e5%b1%b1%e5%a4%a7%e5%ad%a6-2/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff"><span class="oxp"><img src="../assets/blog/blog22.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.9</span><span class="oxtt">ソサイエティ大会（岡山大学）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/agripass-fukuokahearing-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog24.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>産学連携</b>2025.9</span><span class="oxtt">福岡で現場のヒアリング</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/pksha-hackathon-2025-a%e6%97%a5%e7%a8%8b/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0"><span class="oxp"><img src="../assets/blog/blog26.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2025.7</span><span class="oxtt">PKSHA HACKATHON に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90compsafe2025%e7%a5%9e%e6%88%b8%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog28.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.7</span><span class="oxtt">COMPSAFE 2025（神戸）で発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90cds%e3%83%99%e3%83%88%e3%83%8a%e3%83%a0%ef%bc%9am%ef%bc%92%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f"><span class="oxp"><img src="../assets/blog/blog30.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.5</span><span class="oxtt">CDSシンポジウム（ハノイ）で英語発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/sig-css-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog02.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.12</span><span class="oxtt">SIG-CSS（慶應義塾大学）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/sportsday-nov2026/" target="_blank" rel="noopener" draggable="false" style="--k:#c9a7ff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog04.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>研究室</b>2026.11</span><span class="oxtt">研究室の運動会</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e6%83%85%e5%a0%b1%e5%87%a6%e7%90%86%e5%ad%a6%e4%bc%9a-%e9%96%a2%e8%a5%bf%e6%94%af%e9%83%a8-%e7%ac%ac25%e5%9b%9e%e6%94%af%e9%83%a8%e5%a4%a7%e4%bc%9a%e7%ab%8b%e5%91%bd%e9%a4%a8%e5%a4%a7/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog06.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.10</span><span class="oxtt">情報処理学会 関西支部大会（立命館大学）</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2026%ef%bc%a0%e5%8c%97%e6%b5%b7%e9%81%93%e5%a4%a7/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog08.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.10</span><span class="oxtt">ソサイエティ大会2日目（北海道大学）</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90csce2026%e3%83%a9%e3%82%b9%e3%83%99%e3%82%ac%e3%82%b9%ef%bc%9am2%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a%e5%be%8c%e7%b7%a8/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog10.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2026.8</span><span class="oxtt">CSCE 2026（ラスベガス）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/aws-summit-japan-2026/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog12.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.7</span><span class="oxtt">AWS Summit Japan に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90interop-tokyo-2026%e5%b9%95%e5%bc%b5%e3%83%a1%e3%83%83%e3%82%bb%ef%bc%9am2m1%e3%80%91%e5%8f%82%e5%8a%a0%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog14.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2026.6</span><span class="oxtt">Interop Tokyo（幕張メッセ）に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e5%ad%a6%e4%bc%9a%e5%90%8d%e4%bd%90%e8%b3%80%e5%a4%a7%e5%ad%a6%ef%bc%9am2%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog16.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2026.1</span><span class="oxtt">LOIS研究会（佐賀大学）でM2が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/jssst-wiss-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog18.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.12</span><span class="oxtt">WISS 2025（定山渓）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90dpsws2025%e4%b8%89%e7%bf%a0%e5%9c%92%ef%bc%9am2%e3%80%91%e5%84%aa%e7%a7%80%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e8%b3%9e%e5%8f%97%e8%b3%9e/" target="_blank" rel="noopener" draggable="false" style="--k:#ffcf3a" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog20.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>受賞</b>2025.11</span><span class="oxtt">DPSWS 2025で優秀ポスター賞</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90%e9%9b%bb%e5%ad%90%e6%83%85%e5%a0%b1%e9%80%9a%e4%bf%a1%e5%ad%a6%e4%bc%9a%e3%82%bd%e3%82%b5%e3%82%a4%e3%82%a8%e3%83%86%e3%82%a3%e5%a4%a7%e4%bc%9a2025%e5%b2%a1%e5%b1%b1%e5%a4%a7%e5%ad%a6-2/" target="_blank" rel="noopener" draggable="false" style="--k:#3d8bff" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog22.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>学会</b>2025.9</span><span class="oxtt">ソサイエティ大会（岡山大学）でB4が発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/agripass-fukuokahearing-2025/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog24.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>産学連携</b>2025.9</span><span class="oxtt">福岡で現場のヒアリング</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/pksha-hackathon-2025-a%e6%97%a5%e7%a8%8b/" target="_blank" rel="noopener" draggable="false" style="--k:#2fe0a0" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog26.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>イベント</b>2025.7</span><span class="oxtt">PKSHA HACKATHON に参加</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90compsafe2025%e7%a5%9e%e6%88%b8%ef%bc%9am1%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog28.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.7</span><span class="oxtt">COMPSAFE 2025（神戸）で発表</span></span></a><a class="oxc" href="https://nisk.doshisha.ac.jp/%e3%80%90cds%e3%83%99%e3%83%88%e3%83%8a%e3%83%a0%ef%bc%9am%ef%bc%92%e3%80%91%e5%ad%a6%e4%bc%9a%e5%a0%b1%e5%91%8a/" target="_blank" rel="noopener" draggable="false" style="--k:#ff7a2f" aria-hidden="true" tabindex="-1"><span class="oxp"><img src="../assets/blog/blog30.jpg" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="oxt"><span class="oxm"><b>国際会議</b>2025.5</span><span class="oxtt">CDSシンポジウム（ハノイ）で英語発表</span></span></a></div></div>
+  <p class="oxHint">研究室ブログ（nisk.doshisha.ac.jp）より</p>
+  <div class="oxIn">
+    <div class="oxL3"><a class="oxL" href="https://nisk.doshisha.ac.jp/" target="_blank" rel="noopener" style="--k:#3d8bff"><span class="oxI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="oxX"><b>研究室のホームページ</b><small>nisk.doshisha.ac.jp</small><em>研究・メンバー・ブログ</em></span><span class="oxG" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h7v7"/><path d="M13 3 4 12"/></svg></span></a><a class="oxL" href="https://zenn.dev/p/nislab" target="_blank" rel="noopener" style="--k:#ffcf3a"><span class="oxI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14 3v5h5"/><path d="M9 12.5h7M9 16h7"/></svg></span><span class="oxX"><b>Zenn の技術記事</b><small>zenn.dev/p/nislab</small><em>NISLab 小板・小比賀研究室のメンバーが書いた記事</em></span><span class="oxG" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h7v7"/><path d="M13 3 4 12"/></svg></span></a><a class="oxL" href="https://nisk-doshisha.github.io/nislab-advent-calendar/2026/" target="_blank" rel="noopener" style="--k:#2fe0a0"><span class="oxI"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9.2 14.6 1.9 1.9 3.8-3.8"/></svg></span><span class="oxX"><b>NISLab Advent Calendar 2026</b><small>nisk-doshisha.github.io</small><em>12月1日〜25日，ゼミ生が毎日1本ずつ技術記事を公開</em></span><span class="oxG" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h7v7"/><path d="M13 3 4 12"/></svg></span></a></div>
+    <p class="oxPast">これまでのアドベントカレンダー<a href="https://nislab-advendcallender-2025.vercel.app/" target="_blank" rel="noopener">2025</a><a href="https://nislab-advent-calendar-2024-12.vercel.app/" target="_blank" rel="noopener">2024</a></p>
+    <div class="oxO">
+      <div class="oxOL"><span class="oxTag" style="--k:var(--c2)">OPEN LAB</span>
+        <h3><span class="nb">研究室を，</span><span class="nb">見に来て。</span></h3>
+        <p>オープンラボで，研究室の様子を見て，話を聞けます．</p><p class="oxNote oxHot"><span>（先行配属希望者は，</span><span><b>「早め」</b>に</span><span>小板 or 小比賀まで）</span></p></div>
+      <div class="oxOR" aria-label="オープンラボ 2027年2月15日（月） 10:00〜11:00（予定） 恵喜館KE116にて">
+        <div class="oxD"><span class="oxY">2027</span><span class="oxMD">2.15</span><span class="oxW">月</span></div>
+        <div class="oxTm"><span>10:00<i> – </i>11:00</span><span class="oxYt">予定</span></div>
+        <div class="oxPl"><span class="oxPlT">場所</span>恵喜館KE116にて</div>
+      </div>
+    </div>
+    <div class="oxMem">
+      <div class="oxMemHd"><span class="oxTag" style="--k:var(--c1)">PRESENTERS</span><h4><span class="nb">研究室の先輩たちから</span><span class="nb">みなさんへ</span></h4></div>
+      <div class="oxMemG"><div class="oxMb" style="--k1:#ff7a2f;--k2:#2fe0a0"><div class="oxAvW"><div class="oxAv"><img src="../assets/members/sato.jpg" alt="Sato Haruki（B4）のイラスト" loading="lazy" decoding="async"></div><div class="oxFi"><img src="../assets/icon_crowd.svg" alt="CROWD"><img src="../assets/icon_iot.svg" alt="IoT"></div></div><div class="oxNm">Sato Haruki</div><div class="oxMeta"><span class="oxGr">B4</span><span class="oxFl"><b style="color:#ff7a2f">CROWD</b> × <b style="color:#2fe0a0">IoT</b></span></div></div><div class="oxMb" style="--k1:#ffcf3a;--k2:#2fe0a0"><div class="oxAvW"><div class="oxAv"><img src="../assets/members/hirano.jpg" alt="Hirano Shotaro（B4）のイラスト" loading="lazy" decoding="async"></div><div class="oxFi"><img src="../assets/icon_ai.svg" alt="AI"><img src="../assets/icon_iot.svg" alt="IoT"></div></div><div class="oxNm">Hirano Shotaro</div><div class="oxMeta"><span class="oxGr">B4</span><span class="oxFl"><b style="color:#ffcf3a">AI</b> × <b style="color:#2fe0a0">IoT</b></span></div></div><div class="oxMb" style="--k1:#3d8bff;--k2:#3d8bff"><div class="oxAvW"><div class="oxAv"><img src="../assets/members/kanno.jpg" alt="Kanno Atsuya（M1）のイラスト" loading="lazy" decoding="async"></div><div class="oxFi"><img src="../assets/icon_cloud.svg" alt="CLOUD"></div></div><div class="oxNm">Kanno Atsuya</div><div class="oxMeta"><span class="oxGr">M1</span><span class="oxFl"><b style="color:#3d8bff">CLOUD</b></span></div></div><div class="oxMb" style="--k1:#ff7a2f;--k2:#ffcf3a"><div class="oxAvW"><div class="oxAv"><img src="../assets/members/noseyama.jpg" alt="Noseyama Ryota（M1）のイラスト" loading="lazy" decoding="async"></div><div class="oxFi"><img src="../assets/icon_crowd.svg" alt="CROWD"><img src="../assets/icon_ai.svg" alt="AI"></div></div><div class="oxNm">Noseyama Ryota</div><div class="oxMeta"><span class="oxGr">M1</span><span class="oxFl"><b style="color:#ff7a2f">CROWD</b> × <b style="color:#ffcf3a">AI</b></span></div></div></div>
+    </div>
+  </div>
+</section>
+<p class="foot">同志社大学 ネットワーク情報システム研究室（小板・小比賀研究室）</p>
+</div>
+<template id="nl-t1">
+<header class="hero" data-sparkle="#ffffff,#9fdcf0,#a9c4ff,#ffe9a8" data-sparkle-n="46">
+  <div class="halo" aria-hidden="true"></div>
+  <div class="in">
+    <span data-shine data-3d><img class="emb" src="../assets/emblem.png" alt="NISLab ロゴ"></span>
+    <h1 class="name" data-3d>NISLab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.01</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <a class="cue" href="#movie">紹介ムービーを見る <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 2v10M2.5 7.5 7 12l4.5-4.5"/></svg></a>
+  </div>
+</header>
+
+<section class="movie" id="movie" data-sparkle="#ffffff,#4f8cff,#ff9a3d,#ffd23f,#3ed37f" data-sparkle-n="18">
+  <h2><span>4つの力。</span><br>未来をひらく。</h2>
+  <p>クラウド，クラウドソーシング，AI，IoT．いろんな力を集めて，今までにない大きな力を生み出す研究室です．</p>
+  <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</template>
+<template id="nl-t2">
+<header class="hero" data-sparkle="#ffffff,#bfe8ff,#ffe9b0" data-sparkle-n="40">
+  <video class="bg" id="bg" src="../assets/bg.mp4" poster="../assets/bg.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div class="shade"></div>
+  <div class="in">
+    <span class="lw" data-shine data-3d><img src="../assets/logo_white.png" alt="NISLab ロゴ"></span>
+    <h1><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></h1>
+    <div class="tno">Type No.02</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <a class="play" href="#movie"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12.5" fill="#fff"/><path d="M10.5 8.5v9l7-4.5z" fill="#000"/></svg>音付きで紹介ムービーを見る</a>
+  </div>
+  <button class="toggle" id="tg" aria-label="背景映像を一時停止"></button>
+</header>
+
+<section class="movie" id="movie">
+  <h2>研究室紹介ムービー</h2>
+  <p>長尺版 約2分40秒</p>
+  <div class="frame"><video id="main" src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</template>
+<template id="nl-t3">
+<div class="sky" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div><div class="grain"></div></div>
+<main>
+<header class="hero" data-sparkle="#ffffff,#7fb2ff,#ffb27a,#ffe27a,#7ff0b0" data-sparkle-n="60">
+  <div class="glass">
+    <span data-shine data-3d><img class="emb" src="../assets/emblem.png" alt=""></span>
+    <span class="ww" data-shine data-3d data-3d-amp=".8"><img class="word" src="../assets/logo_word.png" alt="NISLab"></span>
+    <h1><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></h1>
+    <div class="tno">Type No.03</div>
+    <p>同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <div class="chips">
+      <span><img class="pic" src="../assets/icon_cloud.svg" alt="">Cloud</span><span><img class="pic" src="../assets/icon_crowd.svg" alt="">Crowd</span><span><img class="pic" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="pic" src="../assets/icon_iot.svg" alt="">IoT</span>
+    </div>
+  </div>
+</header>
+
+<section class="movie" id="movie">
+  <h2><span class="nb">4つの力。</span><span class="nb">未来をひらく。</span></h2>
+  <p>研究室紹介ムービー（長尺版 約2分40秒）</p>
+  <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</main>
+</template>
+<template id="nl-t4">
+<section class="act1">
+  <div class="pin" data-sparkle="#ffffff,#cfe6ff,#ffe9b0" data-sparkle-n="50">
+    <div class="mark" id="mark">
+      <span class="mw" data-shine data-3d data-3d-amp=".8"><img src="../assets/logo_white.png" alt="NISLab ロゴ"></span>
+      <h1><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></h1>
+    <div class="tno">Type No.04</div>
+      <p>同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    </div>
+    <div class="hint" id="hint">SCROLL</div>
+  </div>
+</section>
+
+<section class="act2" aria-label="メッセージ">
+  <p class="line w">社会の困りごとを，</p>
+  <p class="line w">どう解決する？</p>
+  <p class="line">Cloud，Crowd，AI，IoT．</p>
+  <p class="line w">4つの力を集めて，</p>
+  <p class="line w">未来をひらく。</p>
+</section>
+
+<section class="act3" id="act3">
+  <div class="pin">
+    <p class="cap" id="cap">研究室紹介ムービー</p>
+    <div class="screen" id="screen"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+  </div>
+</section>
+</template>
+<template id="nl-t5">
+<main class="wrap">
+  <div class="top">
+    <p>同志社大学 理工学部 情報システムデザイン学科</p>
+    <h1><span class="nb">いろんな力を集めて，</span><span class="nb">今までにない</span><span class="nb">大きな力を。</span></h1>
+  </div>
+  <div class="grid">
+    <div class="t hero" data-sparkle="#ffffff,#9fdcf0,#a9c4ff,#ffe9a8" data-sparkle-n="44">
+      <div class="in"><span data-shine data-3d style="display:block"><img src="../assets/logo_bright.png" alt="NISLab ロゴ"></span><b>NETWORK INFORMATION SYSTEMS LAB</b></div>
+    </div>
+    <div class="t ja" data-sparkle="#ffffff,#9fdcf0" data-sparkle-n="14">
+      <small>Lab</small>
+      <strong>ネットワーク<br>情報システム<br>研究室</strong>
+    <div class="tno">Type No.05</div>
+      <span>小板・小比賀研究室</span>
+    </div>
+    <div class="t p" style="color:var(--c1)"><img class="pi" src="../assets/icon_cloud.svg" alt=""><i>Cloud</i><span>コンピュータの力</span></div>
+    <div class="t p" style="color:var(--c2)"><img class="pi" src="../assets/icon_crowd.svg" alt=""><i>Crowd</i><span>人の知恵</span></div>
+    <div class="t p" style="color:var(--c3)"><img class="pi" src="../assets/icon_ai.svg" alt=""><i>AI</i><span>分析する力</span></div>
+    <div class="t p" style="color:var(--c4)"><img class="pi" src="../assets/icon_iot.svg" alt=""><i>IoT</i><span>現実とつなぐ力</span></div>
+
+    <div class="t mv" data-sparkle="#ffffff,#4f8cff,#ff9a3d,#ffd23f,#3ed37f" data-sparkle-n="16">
+      <div class="head"><h2><span class="nb">4つの力。</span><span class="nb">未来をひらく。</span></h2><span>研究室紹介ムービー　長尺版 約2分40秒</span></div>
+      <video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video>
+    </div>
+    <div class="t link"><a href="https://nisk.doshisha.ac.jp/">研究室Webサイト nisk.doshisha.ac.jp ›</a></div>
+  </div>
+</main>
+</template>
+<template id="nl-t6">
+<header class="hero" data-sparkle="#ffffff,#4ee6ff,#a8f5ff" data-sparkle-n="28">
+  <div class="corner tl">SYS <b>NISLAB</b><br>DOSHISHA UNIV.</div>
+  <div class="corner tr">34.80N / 135.77E<br>KYOTANABE</div>
+  <div class="corner bl">MODULES<br><b>4 / 4 ACTIVE</b></div>
+  <div class="corner br">STATUS <b>ONLINE</b><br>SCROLL ↓</div>
+  <div class="title">
+    <div class="reticle">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <g class="r3"><circle cx="100" cy="100" r="97" fill="none" stroke="rgba(78,230,255,.25)" stroke-width=".6" stroke-dasharray="1 4"/></g>
+        <g class="r1"><circle cx="100" cy="100" r="88" fill="none" stroke="#4ee6ff" stroke-width="1.2" stroke-dasharray="60 18 8 18" opacity=".85"/></g>
+        <g class="r2"><circle cx="100" cy="100" r="74" fill="none" stroke="rgba(78,230,255,.55)" stroke-width="3" stroke-dasharray="2 6"/>
+          <path d="M100 18v10M100 172v10M18 100h10M172 100h10" stroke="#4ee6ff" stroke-width="1.5"/></g>
+        <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(255,255,255,.18)" stroke-width=".6"/>
+      </svg>
+      <img class="rimg" data-3d src="../assets/emblem.png" alt="NISLab ロゴ">
+    </div>
+    <h1 data-3d data-3d-colors="#4ee6ff">NISLab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.06</div>
+    <p class="type" id="type"></p>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <div class="legend"><span><img class="pic" src="../assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="pic" src="../assets/icon_crowd.svg" alt="">CROWD</span><span><img class="pic" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="pic" src="../assets/icon_iot.svg" alt="">IoT</span></div>
+  </div>
+</header>
+
+<section class="movie" id="movie">
+  <p class="lab">PLAYBACK // LAB_INTRO_LONG</p>
+  <h2>研究室紹介ムービー</h2>
+  <div class="hud"><i></i>
+    <video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video>
+    <div class="meta"><span>REC ● 02:44</span><span>1280×720</span></div>
+  </div>
+</section>
+</template>
+<template id="nl-t7">
+<header class="hero" id="hero">
+  <canvas id="warp" aria-hidden="true"></canvas>
+  <div class="core"></div>
+  <div class="flash"></div>
+  <div class="in">
+    <img class="emb" data-3d src="../assets/emblem.png" alt="NISLab ロゴ">
+    <h1 data-3d>NISLab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.07</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <div class="legend"><span><img class="pic" src="../assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="pic" src="../assets/icon_crowd.svg" alt="">CROWD</span><span><img class="pic" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="pic" src="../assets/icon_iot.svg" alt="">IoT</span></div>
+    <p class="tap">画面を押し続けると加速します</p>
+  </div>
+</header>
+
+<section class="movie" id="movie">
+  <h2>研究室紹介ムービー</h2>
+  <p>長尺版 約2分40秒</p>
+  <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</template>
+<template id="nl-t8">
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="in">
+    <img class="emb" data-3d src="../assets/emblem.png" alt="NISLab ロゴ">
+    <h1 data-3d><b>NIS</b>Lab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.08</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <div class="key"><span><img class="pic" src="../assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="pic" src="../assets/icon_crowd.svg" alt="">CROWD</span><span><img class="pic" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="pic" src="../assets/icon_iot.svg" alt="">IoT</span></div>
+  </div>
+</header>
+
+<section class="movie">
+  <h2>研究室紹介ムービー</h2>
+  <p>長尺版 約2分40秒</p>
+  <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</template>
+<template id="nl-t9">
+<header class="hero" data-sparkle="#ffffff,#c9dcff,#ffe9b8" data-sparkle-n="70">
+  <div class="in">
+    <div class="scene" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="plane">
+        <div class="ring ra">
+          <div class="arm" style="--t:14s;--d:0s"><div class="pl"><div class="face"><span class="ball" style="--c:var(--c1);--s:clamp(36px,6vw,54px);--img:url(../assets/icon_cloud.svg)"></span><b style="--c:var(--c1);--s:clamp(36px,6vw,54px)">CLOUD</b></div></div></div>
+          <div class="arm" style="--t:14s;--d:-7s"><div class="pl"><div class="face"><span class="ball" style="--c:var(--c3);--s:clamp(32px,5.4vw,48px);--img:url(../assets/icon_ai.svg)"></span><b style="--c:var(--c3);--s:clamp(32px,5.4vw,48px)">AI</b></div></div></div>
+        </div>
+        <div class="ring rb">
+          <div class="arm" style="--t:22s;--d:-3s"><div class="pl"><div class="face"><span class="ball" style="--c:var(--c2);--s:clamp(38px,6.4vw,58px);--img:url(../assets/icon_crowd.svg)"></span><b style="--c:var(--c2);--s:clamp(38px,6.4vw,58px)">CROWD</b></div></div></div>
+          <div class="arm" style="--t:22s;--d:-14s"><div class="pl"><div class="face"><span class="ball" style="--c:var(--c4);--s:clamp(34px,5.8vw,52px);--img:url(../assets/icon_iot.svg)"></span><b style="--c:var(--c4);--s:clamp(34px,5.8vw,52px)">IoT</b></div></div></div>
+        </div>
+      </div>
+      <img class="sun" data-3d src="../assets/emblem.png" alt="">
+    </div>
+    <h1 data-3d>NISLab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.09</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+  </div>
+</header>
+
+<section class="movie">
+  <h2>研究室紹介ムービー</h2>
+  <p>長尺版 約2分40秒</p>
+  <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+</section>
+</template>
+<template id="nl-t10">
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<header class="hero" data-sparkle="#ffffff,#a8fbff,#ffd1f6,#eaffb5" data-sparkle-n="46">
+  <div class="in">
+    <img class="emb" data-3d src="../assets/emblem.png" alt="NISLab ロゴ">
+    <h1 data-3d data-3d-colors="#00e5ff,#7b2cff,#ff2bd6,#b8ff2c">NISLab</h1>
+    <p class="ja"><span class="nb">ネットワーク</span><span class="nb">情報システム</span><span class="nb">研究室</span></p>
+    <div class="tno">Type No.10</div>
+    <p class="org">同志社大学 理工学部 情報システムデザイン学科　小板・小比賀研究室</p>
+    <div class="legend"><span><img class="pic" src="../assets/icon_cloud.svg" alt="">CLOUD</span><span><img class="pic" src="../assets/icon_crowd.svg" alt="">CROWD</span><span><img class="pic" src="../assets/icon_ai.svg" alt="">AI</span><span><img class="pic" src="../assets/icon_iot.svg" alt="">IoT</span></div>
+    <a class="cue" href="#movie">紹介ムービーを見る</a>
+  </div>
+</header>
+
+<section class="movie" id="movie">
+  <div class="glass">
+    <h2>研究室紹介ムービー</h2>
+    <p>長尺版 約2分40秒</p>
+    <div class="frame"><video src="../assets/long.mp4" poster="../assets/poster_long.jpg" controls playsinline preload="metadata"></video></div>
+  </div>
+</section>
+</main>
+</template>
+<script>const NL_INIT={1:[],2:[()=>{
+  const bg=document.getElementById('bg'),tg=document.getElementById('tg'),main=document.getElementById('main');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pauseIcon='<svg viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>';
+  const playIcon='<svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>';
+  const sync=()=>{tg.innerHTML=bg.paused?playIcon:pauseIcon;tg.setAttribute('aria-label',bg.paused?'背景映像を再生':'背景映像を一時停止')};
+  if(reduce){bg.removeAttribute('autoplay');bg.pause()}
+  bg.addEventListener('play',sync);bg.addEventListener('pause',sync);
+  tg.addEventListener('click',()=>{bg.paused?bg.play().catch(()=>{}):bg.pause()});
+  main.addEventListener('play',()=>bg.pause());
+  sync();
+}],3:[],4:[()=>{
+  const mark=document.getElementById('mark'),hint=document.getElementById('hint'),act3=document.getElementById('act3'),scr=document.getElementById('screen'),cap=document.getElementById('cap');
+  const lines=[...document.querySelectorAll('.line')];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+  let ticking=false;
+  const update=()=>{
+    ticking=false;
+    const vh=innerHeight,y=scrollY;
+    const p1=clamp(y/vh,0,1);
+    if(!reduce){mark.style.transform=`scale(${1-p1*.35}) translateY(${-p1*6}vh)`;mark.style.opacity=String(1-p1*1.1)}
+    hint.style.opacity=String(1-p1*4);
+    for(const l of lines){const r=l.getBoundingClientRect();l.classList.toggle('on',r.top<vh*.62)}
+    const r3=act3.getBoundingClientRect();
+    const p3=clamp(-r3.top/(vh*.9),0,1);
+    const s=reduce?1:.62+.38*p3;
+    scr.style.transform=`scale(${s})`;
+    scr.style.borderRadius=scr.firstElementChild.style.borderRadius=`${(1-p3)*28}px`;
+    scr.style.overflow='hidden';
+    cap.style.opacity=String(1-p3*1.6);
+  };
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+  addEventListener('resize',update);
+  update();
+}],5:[()=>{
+  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}},{threshold:.12});
+  document.querySelectorAll('.t').forEach((t,i)=>{t.style.transitionDelay=(i%6)*70+'ms';io.observe(t)});
+}],6:[()=>{
+  const el=document.getElementById('type');
+  const lines=['BOOTING NISLAB ...','LINKING CLOUD / CROWD / AI / IOT','SYSTEM ONLINE — WELCOME'];
+  let li=0,ci=0;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){el.textContent=lines[2]}else{
+    const step=()=>{const L=lines[li];el.textContent=L.slice(0,++ci);
+      if(ci<L.length)setTimeout(step,45);else if(li<lines.length-1)setTimeout(()=>{li++;ci=0;step()},900)};
+    setTimeout(step,900);
+  }
+}],7:[()=>{
+  const hero=document.getElementById('hero'),cv=document.getElementById('warp'),ctx=cv.getContext('2d');
+  const cols=['#3d8bff','#ff6a1f','#ffd23f','#2fe39a','#ffffff','#ffffff','#cfe2ff'];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W=0,H=0,cx=0,cy=0,stars=[],speed=reduce?.002:.09,target=.012,boost=false,vis=true;
+  const N=()=>Math.round(Math.min(700,Math.max(260,W*H/2600)));
+  const mk=z=>({x:(Math.random()-.5)*2,y:(Math.random()-.5)*2,z:z??Math.random(),c:cols[Math.floor(Math.random()*cols.length)],pz:0});
+  const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cx=W/2;cy=H*.44;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);stars=Array.from({length:N()},()=>mk())};
+  const proj=(s,z)=>{const k=Math.max(W,H)*.5/z;return[cx+s.x*k,cy+s.y*k]};
+  const frame=()=>{
+    if(vis){
+      const goal=boost?.075:target;speed+=(goal-speed)*.035;
+      ctx.fillStyle=`rgba(2,3,10,${boost?.28:.4})`;ctx.fillRect(0,0,W,H);
+      ctx.globalCompositeOperation='lighter';ctx.lineCap='round';
+      for(const s of stars){
+        const oz=s.z;s.z-=speed;
+        if(s.z<=.02){Object.assign(s,mk(1));continue}
+        const [x1,y1]=proj(s,oz+speed*2.2),[x2,y2]=proj(s,s.z);
+        if(x2<-50||x2>W+50||y2<-50||y2>H+50){Object.assign(s,mk(1));continue}
+        const a=Math.min(1,(1-s.z)*1.4);
+        ctx.strokeStyle=s.c;ctx.globalAlpha=a;ctx.lineWidth=Math.max(.6,(1-s.z)*3.2);
+        ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();
+      }
+      ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+    }
+    requestAnimationFrame(frame);
+  };
+  const on=()=>{boost=true},off=()=>{boost=false};
+  hero.addEventListener('pointerdown',on);addEventListener('pointerup',off);hero.addEventListener('pointerleave',off);hero.addEventListener('pointercancel',off);
+  const ro=new ResizeObserver(size);ro.observe(hero);
+  const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting});io.observe(hero);
+  size();
+  if(reduce){speed=0;target=0}
+  requestAnimationFrame(frame);
+}],8:[()=>{
+  const cv=document.getElementById('net'),ctx=cv.getContext('2d'),hero=cv.parentElement;
+  const cols=['#4f95ff','#ff6a1f','#ffd23f','#33e0a0'];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W=0,H=0,nodes=[],pulses=[],mx=-1e4,my=-1e4,vis=true;
+  const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+    const n=Math.round(Math.min(110,Math.max(40,W*H/12000)));
+    nodes=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*2+2.6,c:cols[Math.floor(Math.random()*4)]}))};
+  const R=()=>Math.min(150,Math.max(100,W/9));
+  const frame=()=>{
+    if(vis){
+      ctx.clearRect(0,0,W,H);const rr=R();
+      for(const p of nodes){
+        if(!reduce){const dx=mx-p.x,dy=my-p.y,d=Math.hypot(dx,dy);if(d<220){p.vx+=dx/d*.02;p.vy+=dy/d*.02}
+          p.vx*=.992;p.vy*=.992;p.x+=p.vx;p.y+=p.vy;
+          if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+      }
+      ctx.lineWidth=.8;
+      for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+        const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<rr){ctx.strokeStyle=`rgba(150,200,255,${(1-d/rr)*.35})`;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+          if(!reduce&&Math.random()<.0009&&pulses.length<24)pulses.push({a,b,t:0,c:a.c})}
+      }
+      ctx.globalCompositeOperation='lighter';
+      for(const p of nodes){ctx.fillStyle=p.c;ctx.globalAlpha=.9;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fill();ctx.globalAlpha=.18;ctx.beginPath();ctx.arc(p.x,p.y,p.r*4,0,6.283);ctx.fill()}
+      pulses=pulses.filter(s=>(s.t+=.02)<1);
+      for(const s of pulses){const x=s.a.x+(s.b.x-s.a.x)*s.t,y=s.a.y+(s.b.y-s.a.y)*s.t;ctx.globalAlpha=1;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(x,y,2,0,6.283);ctx.fill();ctx.globalAlpha=.35;ctx.fillStyle=s.c;ctx.beginPath();ctx.arc(x,y,7,0,6.283);ctx.fill()}
+      ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+    }
+    if(!reduce)requestAnimationFrame(frame);
+  };
+  const pt=e=>{const r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e;mx=p.clientX-r.left;my=p.clientY-r.top};
+  hero.addEventListener('pointermove',pt);hero.addEventListener('touchmove',pt,{passive:true});
+  hero.addEventListener('pointerleave',()=>{mx=my=-1e4});
+  const ro=new ResizeObserver(size);ro.observe(hero);
+  const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting});io.observe(hero);
+  size();requestAnimationFrame(frame);
+}],9:[],10:[()=>{
+  const cv=document.getElementById('fx');
+  const gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:false,preserveDrawingBuffer:true});
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!gl){cv.style.display='none'}else{
+    const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+    const fs=`precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;
+    vec3 C1=vec3(0.,.9,1.),C2=vec3(.48,.17,1.),C3=vec3(1.,.17,.84),C4=vec3(.72,1.,.17);
+    vec3 pal(float x){x=fract(x)*4.;
+      if(x<1.)return mix(C1,C2,smoothstep(0.,1.,x));
+      if(x<2.)return mix(C2,C3,smoothstep(1.,2.,x));
+      if(x<3.)return mix(C3,C4,smoothstep(2.,3.,x));
+      return mix(C4,C1,smoothstep(3.,4.,x));}
+    void main(){
+      vec2 uv=(gl_FragCoord.xy-.5*r)/min(r.x,r.y);
+      vec2 p=uv*1.6+m*.25;
+      float T=t*.22;
+      for(int i=0;i<6;i++){float fi=float(i);
+        p+=vec2(sin(p.y*1.4+T+fi*1.1),cos(p.x*1.2-T*1.2+fi*.7))*.38;}
+      float v=.5+.5*sin(p.x*1.5+p.y*1.1+T*1.7);
+      float band=pow(.5+.5*sin(length(p)*3.-T*3.),6.);
+      vec3 col=pal(v*.9+T*.05+length(uv)*.15);
+      col*=.28+.55*v;
+      col+=band*.5*pal(v+.5);
+      col*=1.-.55*smoothstep(.35,1.25,length(uv));
+      gl_FragColor=vec4(col,1.);}`;
+    const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o};
+    const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+    if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.style.display='none'}else{
+      gl.useProgram(pr);
+      const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+      const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+      const uR=gl.getUniformLocation(pr,'r'),uT=gl.getUniformLocation(pr,'t'),uM=gl.getUniformLocation(pr,'m');
+      let mx=0,my=0,tmx=0,tmy=0;
+      const size=()=>{const k=Math.min(devicePixelRatio||1,2)*.5;cv.width=Math.round(innerWidth*k);cv.height=Math.round(innerHeight*k);gl.viewport(0,0,cv.width,cv.height)};
+      addEventListener('resize',size);size();
+      addEventListener('pointermove',e=>{tmx=e.clientX/innerWidth-.5;tmy=.5-e.clientY/innerHeight},{passive:true});
+      addEventListener('touchmove',e=>{const q=e.touches[0];if(q){tmx=q.clientX/innerWidth-.5;tmy=.5-q.clientY/innerHeight}},{passive:true});
+      const draw=t=>{mx+=(tmx-mx)*.04;my+=(tmy-my)*.04;
+        gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,reduce?8:t/1000);gl.uniform2f(uM,mx,my);
+        gl.drawArrays(gl.TRIANGLES,0,3);if(!reduce&&!document.hidden)requestAnimationFrame(draw)};
+      document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!reduce)requestAnimationFrame(draw)});
+      requestAnimationFrame(draw);
+    }
+  }
+}]};</script>
+<script>
+{
+  const N=10,D=[{"fonts": ["https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Noto+Sans+JP:wght@500;700;900&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Audiowide&family=Noto+Sans+JP:wght@500;700;900&display=swap"], "srcs": ["alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Exo+2:wght@200;300;700&family=Noto+Sans+JP:wght@300;500;700&display=swap"], "srcs": ["alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}, {"fonts": ["https://fonts.googleapis.com/css2?family=Krona+One&family=Noto+Sans+JP:wght@500;700;900&display=swap"], "srcs": ["sparkle", "alive", "type", "tno"]}];
+  let n=+new URLSearchParams(location.search).get('d');
+  if(!(n>=1&&n<=N)){
+    let last=-1;try{last=+(sessionStorage.getItem('nislab-last')??-1)}catch(e){}
+    n=Math.floor(Math.random()*N)+1;if(n===last)n=n%N+1;
+  }
+  try{sessionStorage.setItem('nislab-last',String(n))}catch(e){}
+  const d=D[n-1],top=document.getElementById('nl-top');
+  for(const f of d.fonts){const l=document.createElement('link');l.rel='stylesheet';l.href=f;document.head.appendChild(l)}
+  top.classList.add('t'+n);top.dataset.design=n;
+  top.appendChild(document.getElementById('nl-t'+n).content.cloneNode(true));
+  for(const v of top.querySelectorAll('video[muted]')){v.muted=true;if(v.autoplay)v.play().catch(()=>{})}
+  (NL_INIT[n]||[]).forEach(f=>f());
+  for(const s of d.srcs){const e=document.createElement('script');e.src='../assets/'+s+'.js';e.async=false;document.body.appendChild(e)}
+}
+</script>
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const R=(a,b)=>a+Math.random()*(b-a);
+
+/* ---------- 洪水の町（場面ごとに見せる部品を切り替える） ---------- */
+const scene=(u)=>{
+  let st='';for(let i=0;i<46;i++)st+=`<circle cx="${R(0,1200).toFixed(0)}" cy="${R(0,200).toFixed(0)}" r="${R(.6,1.8).toFixed(1)}" opacity="${R(.3,.9).toFixed(2)}"/>`;
+  let tw='';[[350,52],[404,88],[470,64],[540,110],[606,70],[828,96],[890,58],[1060,104],[1120,72],[1170,90]].forEach(([x,h],i)=>{tw+=`<rect x="${x}" y="${376-h}" width="${44+(i%3)*10}" height="${h}" fill="${i%2?'#16285a':'#1b3068'}"/>`;
+    for(let yy=376-h+10;yy<366;yy+=14)for(let xx=x+7;xx<x+38;xx+=12)if(Math.random()>.45)tw+=`<rect x="${xx}" y="${yy}" width="6" height="7" fill="#ffd48a" opacity="${R(.5,1).toFixed(2)}"/>`;});
+  let w1='M0 392',w2='M0 430';for(let x=0;x<2400;x+=50){w1+=' q25 -8 50 0';w2+=' q25 7 50 0';}
+  let rf='';[[450,.5],[730,.7],[985,.4],[560,.3],[880,.35]].forEach(([x,o])=>{for(let k=0;k<5;k++)rf+=`<rect x="${x-12+R(-6,6)}" y="${392+k*20}" width="${R(14,30).toFixed(0)}" height="3" rx="1.5" fill="#ffd48a" opacity="${(o*(1-k/6)).toFixed(2)}"/>`;});
+  let ht='';for(let y=286;y<372;y+=17)for(let x=640;x<830;x+=19){const d=Math.hypot(x-730,(y-250)*1.6);const o=Math.max(0,.55-d/170);if(o>.04)ht+=`<rect x="${x}" y="${y}" width="16" height="14" rx="3" fill="#ffcf3a" opacity="${o.toFixed(2)}" style="animation-delay:${(-d/90).toFixed(2)}s"/>`;}
+  let rn='';for(let i=0;i<90;i++){const x=R(0,1240),y=R(-60,480);rn+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x-6).toFixed(0)}" y2="${(y+20).toFixed(0)}" style="animation-delay:-${R(0,.8).toFixed(2)}s"/>`;}
+  return `<svg class="sv" viewBox="0 0 1200 530" aria-hidden="true"><defs>
+  <linearGradient id="${u}Sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06163d"/><stop offset=".5" stop-color="#1d3d85"/><stop offset=".8" stop-color="#6b5aa0"/><stop offset="1" stop-color="#f2965f"/></linearGradient>
+  <radialGradient id="${u}Sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffc58a" stop-opacity=".95"/><stop offset=".35" stop-color="#ff9a62" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a62" stop-opacity="0"/></radialGradient>
+  <linearGradient id="${u}Water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6fbf"/><stop offset=".35" stop-color="#1a4f99"/><stop offset="1" stop-color="#081d48"/></linearGradient>
+  <linearGradient id="${u}Cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fe0a0" stop-opacity=".55"/><stop offset="1" stop-color="#2fe0a0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="${u}Cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7d8ff"/></linearGradient>
+  <linearGradient id="${u}Body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9fb1d9"/></linearGradient>
+  <linearGradient id="${u}Roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4a6e"/><stop offset="1" stop-color="#3b2a52"/></linearGradient>
+  <filter id="${u}Blur"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="${u}Glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="400" fill="url(#${u}Sky)"/><g fill="#fff">${st}</g>
+  <circle cx="960" cy="380" r="300" fill="url(#${u}Sun)"/>
+  <path d="M0 330 L110 278 L220 318 L350 262 L470 308 L610 250 L760 306 L900 266 L1040 318 L1200 276 L1200 400 L0 400Z" fill="#2a3a78" opacity=".85"/>
+  <path d="M0 360 L140 318 L300 350 L460 312 L640 352 L820 320 L1000 356 L1200 326 L1200 400 L0 400Z" fill="#1b2b5e"/>
+  <g>${tw}</g>
+  <path d="M0 380 L0 300 C60 262 170 254 262 290 C300 306 330 340 350 380 Z" fill="#203f74"/>
+  <path d="M0 300 C60 262 170 254 262 290" fill="none" stroke="#3f6aa8" stroke-width="3"/>
+  <g transform="translate(46 222)"><rect x="0" y="18" width="92" height="52" rx="4" fill="#c9d6f2"/><path d="M-8 20 L46 -6 L100 20Z" fill="#8a3f3f"/><rect x="38" y="40" width="16" height="30" fill="#4a5a85"/><g fill="#ffe08a"><rect x="10" y="30" width="14" height="10"/><rect x="68" y="30" width="14" height="10"/></g><path d="M86 -10 V20" stroke="#ddd" stroke-width="3"/><path d="M86 -10 L108 -3 L86 4Z" fill="#2fe0a0"/></g>
+  <g class="k-crowd"><path class="dash" stroke="#ff7a2f" d="M360 372 C300 330 250 300 170 288" style="animation-direction:reverse"/>
+  <g class="walk" fill="#ff7a2f"><g transform="translate(176 270)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g><g transform="translate(200 274)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g><g transform="translate(222 280)"><circle cx="0" cy="-14" r="6"/><path d="M-7 10 L-5 -5 Q0 -8 5 -5 L7 10Z"/></g><g transform="translate(246 290)"><circle cx="0" cy="-16" r="7"/><path d="M-8 10 L-6 -6 Q0 -10 6 -6 L8 10Z"/></g></g></g>
+  <rect y="372" width="1200" height="248" fill="url(#${u}Water)"/><g>${rf}</g>
+  <g class="wave" stroke="#9fd0ff" stroke-width="2.5" fill="none" opacity=".55"><path d="${w1}"/></g>
+  <g class="wave" stroke="#cfe6ff" stroke-width="2" fill="none" opacity=".35" style="animation-duration:9s"><path d="${w2}"/></g>
+  <g><rect x="380" y="334" width="120" height="44" fill="#26406f"/><path d="M366 338 L440 296 L514 338Z" fill="url(#${u}Roof)"/><path d="M366 338 L440 296 L514 338" fill="none" stroke="#a07aa8" stroke-width="3"/><rect x="420" y="346" width="18" height="16" fill="#ffd48a"/></g>
+  <g><rect x="660" y="318" width="140" height="60" fill="#2a4577"/><path d="M640 322 L730 266 L820 322Z" fill="url(#${u}Roof)"/><path d="M640 322 L730 266 L820 322" fill="none" stroke="#a07aa8" stroke-width="3"/><rect x="700" y="332" width="22" height="20" fill="#ffd48a"/><rect x="752" y="332" width="22" height="20" fill="#ffd48a"/></g>
+  <g><rect x="930" y="344" width="110" height="34" fill="#26406f"/><path d="M916 348 L985 310 L1054 348Z" fill="url(#${u}Roof)"/></g>
+  <g class="k-ai heat">${ht}</g>
+  <g transform="translate(730 266)"><path d="M-9 0 L-7 -30 Q0 -36 7 -30 L9 0Z" fill="#ffb27a"/><circle cx="0" cy="-42" r="9" fill="#ffd9b8"/><path class="wing" d="M6 -28 L22 -50" stroke="#ffd9b8" stroke-width="6" stroke-linecap="round"/><rect x="-20" y="-30" width="9" height="15" rx="2" fill="#0b1630" stroke="#9fd0ff" stroke-width="1.5"/></g>
+  <g transform="translate(440 296)"><path d="M-7 0 L-5 -22 Q0 -27 5 -22 L7 0Z" fill="#ffb27a"/><circle cx="0" cy="-32" r="7" fill="#ffd9b8"/><rect x="6" y="-24" width="7" height="12" rx="2" fill="#0b1630" stroke="#9fd0ff" stroke-width="1.2"/></g>
+  <g class="k-glow glow" fill="#9fd0ff"><circle cx="714" cy="244" r="12" opacity=".5"/><circle cx="450" cy="278" r="10" opacity=".5"/></g>
+  <g class="k-ring"><g transform="translate(-15.5 -22.5)"><circle class="ring" cx="730" cy="266" r="16"/><circle class="ring" cx="730" cy="266" r="16" style="animation-delay:-.7s"/><circle class="ring" cx="730" cy="266" r="16" style="animation-delay:-1.4s"/></g>
+  <circle class="ring" cx="450" cy="278" r="12" style="animation-delay:-.4s"/><circle class="ring" cx="450" cy="278" r="12" style="animation-delay:-1.2s"/></g>
+  <g class="k-ai"><g class="tgt"><circle cx="730" cy="236" r="44" fill="none" stroke="#ffcf3a" stroke-width="4" stroke-dasharray="14 8" filter="url(#${u}Glow)"/><path d="M730 182 V200 M730 272 V290 M676 236 H694 M766 236 H784" stroke="#ffcf3a" stroke-width="4"/></g>
+    <path class="dash" stroke="#ffcf3a" d="M1000 178 Q920 250 776 238"/></g>
+  <g class="k-drone"><g class="cone" style="transform-origin:560px 176px"><path d="M560 176 L420 372 L760 372Z" fill="url(#${u}Cone)"/></g>
+    <path class="dash" stroke="#2fe0a0" d="M716 244 Q660 196 578 170"/><path class="dash" stroke="#2fe0a0" d="M450 270 Q500 210 545 172" style="animation-delay:-.4s"/></g>
+  <g class="k-cloud"><path class="dash" stroke="#3d8bff" d="M596 136 Q780 50 900 106"/></g>
+  <g class="k-crowd"><path class="dash" stroke="#ff7a2f" d="M230 252 Q560 -30 908 84" style="animation-delay:-.6s" opacity=".85"/></g>
+  <g class="k-drone bob"><g transform="translate(560 150)">
+    <path d="M-70 -6 L70 -6 M-48 -22 L48 10 M48 -22 L-48 10" stroke="#cfd9f2" stroke-width="5" stroke-linecap="round"/>
+    <g class="rot" fill="#ffffff" opacity=".55" filter="url(#${u}Blur)"><ellipse cx="-70" cy="-12" rx="34" ry="6"/><ellipse cx="70" cy="-12" rx="34" ry="6"/></g>
+    <g fill="#e9efff"><circle cx="-70" cy="-8" r="5"/><circle cx="70" cy="-8" r="5"/></g>
+    <rect x="-34" y="-16" width="68" height="28" rx="12" fill="url(#${u}Body)" stroke="#ffffff" stroke-width="2"/>
+    <rect x="-22" y="-11" width="44" height="8" rx="4" fill="#1b2b55" opacity=".8"/>
+    <circle cx="0" cy="20" r="9" fill="#24365f" stroke="#cfd9f2" stroke-width="2"/><circle cx="0" cy="20" r="4" fill="#2fe0a0"/>
+    <circle cx="-26" cy="4" r="3" fill="#ff5d5d"><animate attributeName="opacity" values="1;.2;1" dur="1s" repeatCount="indefinite"/></circle>
+    <circle cx="26" cy="4" r="3" fill="#2fe0a0"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></circle></g></g>
+  <g class="k-cloud" transform="translate(1010 112)" filter="url(#${u}Glow)">
+    <path d="M-120 40 C-150 40 -160 14 -142 0 C-150 -26 -116 -44 -92 -30 C-82 -62 -30 -70 -6 -42 C14 -66 66 -60 72 -22 C108 -28 132 4 116 28 C126 48 100 60 84 52 Z" fill="url(#${u}Cloud)"/>
+    <g fill="#3d8bff" opacity=".85"><rect x="-70" y="-6" width="30" height="34" rx="4"/><rect x="-30" y="-14" width="30" height="42" rx="4"/><rect x="10" y="-6" width="30" height="34" rx="4"/></g>
+    <g fill="#cfe4ff"><rect x="-64" y="2" width="18" height="3"/><rect x="-64" y="10" width="18" height="3"/><rect x="-24" y="-6" width="18" height="3"/><rect x="-24" y="2" width="18" height="3"/><rect x="16" y="2" width="18" height="3"/><rect x="16" y="10" width="18" height="3"/></g></g>
+  <g class="k-rain rain" stroke="#b9d4ff" stroke-width="1.6" opacity=".45">${rn}</g>
+  </svg>`;
+};
+document.querySelectorAll('[data-scene]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',scene('sc'+i)));
+
+/* ---------- 小さな絵：ドローン捜索，クラウドソーシング ---------- */
+const drone=(u)=>`<svg class="sv" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
+  <linearGradient id="${u}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1f52"/><stop offset=".7" stop-color="#4a4f96"/><stop offset="1" stop-color="#ef9563"/></linearGradient>
+  <linearGradient id="${u}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6fbf"/><stop offset="1" stop-color="#0a2350"/></linearGradient>
+  <linearGradient id="${u}c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fe0a0" stop-opacity=".6"/><stop offset="1" stop-color="#2fe0a0" stop-opacity="0"/></linearGradient>
+  <linearGradient id="${u}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9fb1d9"/></linearGradient></defs>
+  <rect width="400" height="170" fill="url(#${u}s)"/>
+  <path d="M0 150 L70 128 L140 146 L220 120 L300 142 L400 124 L400 170 L0 170Z" fill="#22336c"/>
+  <rect y="164" width="400" height="86" fill="url(#${u}w)"/>
+  <g class="wave" stroke="#9fd0ff" stroke-width="2" fill="none" opacity=".5"><path d="M0 182 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/></g>
+  <rect x="240" y="146" width="80" height="24" fill="#2a4577"/><path d="M228 150 L280 118 L332 150Z" fill="#5b3f66"/>
+  <g transform="translate(284 118)"><path d="M-6 0 L-5 -20 Q0 -24 5 -20 L6 0Z" fill="#ffb27a"/><circle cx="0" cy="-28" r="6" fill="#ffd9b8"/><path class="wing" d="M4 -18 L14 -32" stroke="#ffd9b8" stroke-width="4" stroke-linecap="round"/></g>
+  <circle class="ring" cx="276" cy="104" r="10"/><circle class="ring" cx="276" cy="104" r="10" style="animation-delay:-.7s"/><circle class="ring" cx="276" cy="104" r="10" style="animation-delay:-1.4s"/>
+  <g class="tgt"><circle cx="282" cy="96" r="24" fill="none" stroke="#ffcf3a" stroke-width="3" stroke-dasharray="8 5"/></g>
+  <g class="cone" style="transform-origin:160px 74px"><path d="M160 74 L90 170 L250 170Z" fill="url(#${u}c)"/></g>
+  <path class="dash" stroke="#2fe0a0" d="M270 104 Q220 80 172 70"/>
+  <g class="bob"><g transform="translate(160 60)"><path d="M-44 -4 H44" stroke="#cfd9f2" stroke-width="4" stroke-linecap="round"/>
+    <g class="rot" fill="#fff" opacity=".55"><ellipse cx="-44" cy="-8" rx="22" ry="4"/><ellipse cx="44" cy="-8" rx="22" ry="4"/></g>
+    <rect x="-22" y="-10" width="44" height="18" rx="8" fill="url(#${u}b)"/><circle cx="0" cy="12" r="6" fill="#24365f" stroke="#cfd9f2" stroke-width="1.5"/><circle cx="0" cy="12" r="2.5" fill="#2fe0a0"/></g></g></svg>`;
+document.querySelectorAll('[data-drone]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',drone('dr'+i)));
+const crowdIll=(u)=>{let ppl='';const P=[[52,70],[52,130],[52,190],[348,70],[348,130],[348,190],[110,214],[290,214]];
+  P.forEach(([x,y],i)=>{ppl+=`<g transform="translate(${x} ${y})"><circle r="25" fill="#16295c" stroke="#ff7a2f" stroke-width="2"/><circle cy="-7" r="8" fill="#ffd9b8"/><path d="M-13 15 Q0 -4 13 15Z" fill="#ff9a62"/></g>
+    <path class="dash" stroke="#ff7a2f" d="M${x+(x<200?26:-26)} ${y} Q200 ${y} 200 125" style="animation-delay:-${(i*.15).toFixed(2)}s" opacity=".8"/>`;});
+  return `<svg class="sv" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="${u}g" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#3a2a5e"/><stop offset="1" stop-color="#0a1433"/></radialGradient></defs>
+  <rect width="400" height="250" fill="url(#${u}g)"/>${ppl}
+  <g transform="translate(200 118)"><rect x="-58" y="-82" width="116" height="150" rx="6" fill="#fdfcf7"/><path d="M-58 68 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10 l12 -10 l12 10" fill="#fdfcf7"/>
+  <text x="0" y="-58" text-anchor="middle" font-size="14" font-weight="900" fill="#14213f">RECEIPT</text>
+  <g fill="#9aa6c2"><rect x="-44" y="-42" width="60" height="6" rx="3"/><rect x="-44" y="-26" width="76" height="6" rx="3"/><rect x="-44" y="-10" width="52" height="6" rx="3"/><rect x="-44" y="6" width="70" height="6" rx="3"/></g>
+  <rect x="-48" y="24" width="96" height="30" rx="8" fill="#ffcf3a"/><text x="0" y="45" text-anchor="middle" font-size="16" font-weight="900" fill="#14213f">食費？ 交通費？</text></g></svg>`;};
+document.querySelectorAll('[data-ill=crowd]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',crowdIll('cw'+i)));
+
+const ILL={ ai:u=>{let g='',bg='';for(let y=0;y<9;y++)for(let x=0;x<16;x++){const d=Math.hypot(x-10.5,(y-3.6)*1.3);const o=Math.max(0,1-d/4.6);if(o>.08)g+=`<rect x="${x*25+1}" y="${y*25+1}" width="23" height="23" rx="3" fill="${d<1.6?'#ff7a2f':'#ffcf3a'}" opacity="${o.toFixed(2)}" style="animation-delay:${(-d/3).toFixed(2)}s"/>`;else bg+=`<rect x="${x*25+1}" y="${y*25+1}" width="23" height="23" rx="3" fill="#3d8bff" opacity=".16"/>`;}
+  return `<svg class="sv" viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
+  <linearGradient id="${u}w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a4f99"/><stop offset="1" stop-color="#0a2350"/></linearGradient></defs>
+  <rect width="400" height="225" fill="url(#${u}w)"/>
+  ${bg}<g class="heat2">${g}</g>
+  <g fill="#2a4577" stroke="#9cc4ff" stroke-width="1.2" opacity=".9"><rect x="36" y="40" width="44" height="34"/><rect x="104" y="128" width="54" height="38"/><rect x="228" y="70" width="58" height="40"/><rect x="314" y="150" width="46" height="34"/></g>
+  <g class="tgt"><circle cx="263" cy="92" r="30" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/><path d="M263 52 V66 M263 118 V132 M223 92 H237 M289 92 H303" stroke="#fff" stroke-width="3"/></g>
+  <g transform="translate(46 150)"><rect x="-26" y="-22" width="52" height="44" rx="10" fill="#ffcf3a"/><rect x="-18" y="-10" width="36" height="18" rx="6" fill="#14213f"/><circle cx="-8" cy="-1" r="4" fill="#ffcf3a"/><circle cx="8" cy="-1" r="4" fill="#ffcf3a"/><path d="M0 -22 V-32" stroke="#ffcf3a" stroke-width="3"/><circle cx="0" cy="-34" r="4" fill="#ffcf3a"/></g>
+  <path class="dash" stroke="#ffcf3a" d="M76 140 Q160 96 230 92"/>
+ </svg>`;}};
+document.querySelectorAll('[data-ill=ai]').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',ILL.ai('ai'+i)));
+
+/* ---------- 4層の板（案2） ---------- */
+const SL={crowd:['#ffa36b','#d8581d','#a8420f'],ai:['#ffe07a','#d9a51a','#a87d0e'],cloud:['#7fb2ff','#2f6fd6','#1d4fa6'],iot:['#7ff0c8','#1fb985','#138a62']};
+document.querySelectorAll('[data-slab]').forEach((el,i)=>{const k=el.dataset.slab,[a,b,c]=SL[k],id='sl'+i,d=['iot','cloud','ai','crowd'].indexOf(k)*1+'s';
+  el.innerHTML=`<svg viewBox="0 0 300 200" aria-hidden="true"><defs><linearGradient id="${id}t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
+    <path d="M20 95 L150 160 L150 188 L20 123Z" fill="${c}"/><path d="M280 95 L150 160 L150 188 L280 123Z" fill="${b}" opacity=".85"/>
+    <path d="M150 30 L280 95 L150 160 L20 95Z" fill="url(#${id}t)"/><path d="M150 30 L280 95 L150 160 L20 95Z" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="2"/>
+    <path class="gl" d="M150 30 L280 95 L150 160 L20 95Z" fill="#fff" style="--d:${d}"/>
+    <image href="../assets/icon_${k}.svg" x="112" y="57" width="76" height="76"/></svg>`;});
+
+/* ---------- 見えたら出す／いまの段階を光らせる ---------- */
+const stages=[...document.querySelectorAll('.rvs')];
+if(!('IntersectionObserver' in window)||reduce){stages.forEach(s=>s.classList.add('shown'));}
+else{const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.04});stages.forEach(s=>ro.observe(s));
+  const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const [sid,n]=e.target.id.split('-');
+    document.querySelectorAll(`.steps4[data-story="${sid}"] li`).forEach((li,i)=>li.classList.toggle('cur',i+1==n));}),{rootMargin:'-45% 0px -45% 0px'});
+  stages.forEach(s=>so.observe(s));}
+document.querySelectorAll('.jobs').forEach(jb=>{
+  if(!reduce&&('IntersectionObserver' in window)){jb.classList.add('pre');const jo=new IntersectionObserver(e=>{if(e[0].isIntersecting){jb.classList.add('vis');jo.disconnect()}},{threshold:.15});jo.observe(jb);}
+});
+
+/* ---------- これまでの発表：列の空きに収まる年だけ見せる ---------- */
+const fitHist=()=>document.querySelectorAll('.blk.res .hist').forEach(h=>{
+  const yrs=[...h.querySelectorAll('.yr')],hd=h.querySelector('.cgh');
+  yrs.forEach(y=>y.hidden=false); if(hd)hd.hidden=false;
+  if(getComputedStyle(h).display==='none')return;
+  const top=h.getBoundingClientRect().top,avail=h.clientHeight;let cut=false,any=false;
+  yrs.forEach(y=>{if(cut){y.hidden=true;return}const b=y.getBoundingClientRect().bottom-top;if(b>avail+1){y.hidden=true;cut=true}else any=true});
+  if(hd)hd.hidden=!any;});
+let fhT;addEventListener('resize',()=>{clearTimeout(fhT);fhT=setTimeout(fitHist,120)});
+addEventListener('load',fitHist);document.fonts&&document.fonts.ready.then(fitHist);fitHist();
+}
+
+</script>
+<script>
+{
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for(const mq of document.querySelectorAll('.nl-story .oxQ')){
+    const T=mq.querySelector('.oxQT'),dir=+(mq.dataset.dir||1),v=-dir*(+mq.dataset.v||36);
+    // ドラッグ（マウス・指）で左右に送れる．はなすと少しすべって止まり，1.2秒後にまた流れ出す
+    let x=0,half=0,hover=false,drag=null,moved=0,vis=false,last=0,hold=0,fling=0;
+    const wrap=()=>{if(half>0){while(x<=-half)x+=half;while(x>0)x-=half}};
+    const measure=()=>{const h=T.scrollWidth/2;if(h>0){if(!half&&dir<0)x=-h/2;half=h;wrap()}};
+    const frame=t=>{const dt=last?Math.min(.05,(t-last)/1000):0;last=t;
+      if(!drag&&fling){x+=fling*dt;fling*=Math.pow(.03,dt);if(Math.abs(fling)<8)fling=0;hold=t+1200}
+      else if(vis&&!reduce&&!hover&&!drag&&t>hold)x+=v*dt;wrap();
+      T.style.transform='translate3d('+x.toFixed(2)+'px,0,0)';requestAnimationFrame(frame)};
+    mq.addEventListener('dragstart',e=>e.preventDefault());
+    mq.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true});
+    mq.addEventListener('pointerleave',()=>{hover=false;if(drag&&!drag.on)drag=null});
+    mq.addEventListener('pointerdown',e=>{if(e.button>0)return;drag={id:e.pointerId,sx:e.clientX,lx:e.clientX,lt:e.timeStamp,on:false};moved=0;fling=0});
+    mq.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;
+      const dx=e.clientX-drag.lx,ms=e.timeStamp-drag.lt;drag.lx=e.clientX;drag.lt=e.timeStamp;
+      if(!drag.on){if(Math.abs(e.clientX-drag.sx)<=6)return;drag.on=true;mq.classList.add('drag');
+        try{mq.setPointerCapture(e.pointerId)}catch(_){}x+=e.clientX-drag.sx;moved=Math.abs(e.clientX-drag.sx);wrap();return}
+      x+=dx;moved+=Math.abs(dx);wrap();
+      if(ms>0)drag.vx=(drag.vx||0)*.5+dx/ms*.5});
+    // 指のときは，ブラウザが最初にさわったカードへ自動でつかまえている．それを外枠へ移したときに
+    // カードの側で lostpointercapture が出るので，外枠そのものが手放したときだけ終わりにする
+    const end=e=>{if(!drag||e.pointerId!==drag.id)return;
+      const d=drag;drag=null;mq.classList.remove('drag');hold=performance.now()+1200;
+      fling=(d.on&&!reduce&&e.type==='pointerup'&&e.timeStamp-d.lt<90)?Math.max(-2400,Math.min(2400,(d.vx||0)*1000)):0};
+    mq.addEventListener('pointerup',end);mq.addEventListener('pointercancel',end);
+    mq.addEventListener('lostpointercapture',e=>{if(e.target===mq)end(e)});
+    mq.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation();moved=0}},true);
+    new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)measure()}).observe(mq);
+    addEventListener('resize',measure);addEventListener('load',measure);
+    measure();requestAnimationFrame(frame);
+  }
+}
+</script>
+<!-- cursor:start --><script src="../assets/cursor.js" data-theme="journey"></script><!-- cursor:end -->
+<!-- gate:start --><script src="../assets/gate.js"></script><script src="../assets/track.js"></script><!-- gate:end -->
+</body>
+</html>
