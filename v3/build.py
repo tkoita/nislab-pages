@@ -66,7 +66,7 @@ VIEW = '''<div class="vw" aria-label="研究スタンス">
 CSS = '''<style id="v3css">
 /* v3：2026-12-18 の打合せを受けた版 */
 /* しくみで知るの4枚のカード：見出しを 01〜04 の見出しにそろえて長くなったので，1行に収まる大きさに（2026-12-20） */
-.nl-story .steps4[data-story="s1"] .st,.nl-story .steps4[data-story="s2"] .st{font-size:clamp(20px,1.8vw,26px)}
+.nl-story .steps4[data-story="s1"] .st,.nl-story .steps4[data-story="s2"] .st,.nl-story .steps4[data-story="s3"] .st{font-size:clamp(20px,1.8vw,26px)}
 .pillar{max-width:40em;color:#fff}
 .pillar b{display:block;font-weight:900;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-bottom:2px}
 .c4lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 18px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(170,195,255,.22);font:700 14px/1.4 "Noto Sans JP",sans-serif;color:#dbe3f8}
@@ -203,28 +203,33 @@ PER_PAGE = {
     'story3': CONCEPT + EQ + [
         # 「知る・つくる・発表する・羽ばたく」はどの研究室でも言えるので，この研究室の言葉に
         ('<span class="st">知る</span><span class="ss">AI社会のOSを知る</span>',
-         '<span class="st">OSを知る</span><span class="ss">分散システムと4つの力</span>'),
+         '<span class="st"><span class="nb">対象とする</span><span class="nb">研究技術</span></span><span class="ss">分散システムと4つの力</span>'),
         ('<span class="st">つくる</span><span class="ss">テーマを選んで，研究をつくる</span>',
-         '<span class="st">研究をつくる</span><span class="ss">自分のテーマを持ち込んでもいい</span>'),
+         '<span class="st"><span class="nb">応用例</span></span><span class="ss">自分のテーマを持ち込んでもいい</span>'),
         ('<span class="st">発表する</span><span class="ss">B3から学会へ</span>',
-         '<span class="st">学会へ</span><span class="ss">B3から，国内・海外の学会へ</span>'),
+         '<span class="st"><span class="nb">研究発表</span></span><span class="ss">B3から，国内・海外の学会へ</span>'),
         ('<span class="st">羽ばたく</span><span class="ss">起業・就職，その先へ</span>',
-         '<span class="st">社会へ</span><span class="ss">研究から2社．そして就職</span>'),
+         '<span class="st"><span class="nb">社会実装と</span><span class="nb">その先</span></span><span class="ss">研究から2社．そして就職</span>'),
         ('配属されたら，みんなは何をする？ AI社会のOSを知り，研究をつくり，学会で発表し，その先へ．',
          '配属されたら，みんなは何をする？ AI社会のOSを知り，自分のテーマで研究をつくり，学会で発表し，社会へ．'),
         ('<span class="nb">テーマを選んで，</span><span class="nb">研究をつくる。</span>',
-         '<span class="nb">4つの力で，</span><span class="nb">研究をつくる。</span>'),
+         '<span class="nb">応用例</span>'),
         ('<p>OSの上で動く研究を，自分の手でつくる．たとえば，こんなテーマ．</p>',
          '<p>OSの上で動く研究を，自分の手でつくる．4つの力のどこから始めてもいいし，自分のやりたいテーマを持ち込んでもいい．たとえば，こんなテーマ．</p>'),
         ('<span class="nb">そして，</span><span class="nb">その先へ。</span>',
-         '<span class="nb">研究を，</span><span class="nb">社会へ。</span>'),
+         '<span class="nb">社会実装と</span><span class="nb">その先</span>'),
         ('<p>研究からスタートアップが生まれ，先輩たちは多くの企業へ羽ばたいている．</p>',
          '<p>研究から，2つのスタートアップが生まれた．先輩たちの主な内定先も，ここに．</p>'),
-        ('（知る → つくる → 発表する → 羽ばたく）', '（OSを知る → 研究をつくる → 学会へ → 社会へ）'),
+        # 01〜04 の見出しとカードを「対象とする研究技術・応用例・研究発表・社会実装とその先」に（2026-12-20）
+        ('<h3><span class="nb">まず，</span><span class="nb">AI社会のOSを知る。</span></h3>',
+         '<h3><span class="nb">対象とする</span><span class="nb">研究技術</span></h3>'),
+        ('<h3><span class="nb">B3から，</span><span class="nb">学会へ。</span></h3>',
+         '<h3><span class="nb">研究発表</span></h3>'),
+        ('（知る → つくる → 発表する → 羽ばたく）', '（対象とする研究技術 → 応用例 → 研究発表 → 社会実装とその先）'),
     ],
     'index': [
         ('<ol class="steps"><li>知る</li><li>つくる</li><li>発表する</li><li>羽ばたく</li></ol>',
-         '<ol class="steps"><li>OSを知る</li><li>研究をつくる</li><li>学会へ</li><li>社会へ</li></ol>'),
+         '<ol class="steps"><li>対象とする<wbr>研究技術</li><li>応用例</li><li>研究発表</li><li>社会実装と<wbr>その先</li></ol>'),
         # 「しくみで知る」の4段階も，story1 の 01〜04 の見出しにそろえる（2026-12-20）
         # 「物語で知る」の4段階も，story2 の 01〜04 の見出しにそろえる（2026-12-20）
         ('<ol class="steps"><li>その夜</li><li>空から</li><li>見つけた</li><li>その正体</li></ol>',
