@@ -65,6 +65,8 @@ VIEW = '''<div class="vw" aria-label="研究スタンス">
 
 CSS = '''<style id="v3css">
 /* v3：2026-12-18 の打合せを受けた版 */
+/* しくみで知るの4枚のカード：見出しを 01〜04 の見出しにそろえて長くなったので，1行に収まる大きさに（2026-12-20） */
+.nl-story .steps4[data-story="s1"] .st{font-size:clamp(20px,1.8vw,26px)}
 .pillar{max-width:40em;color:#fff}
 .pillar b{display:block;font-weight:900;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-bottom:2px}
 .c4lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 18px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(170,195,255,.22);font:700 14px/1.4 "Noto Sans JP",sans-serif;color:#dbe3f8}
@@ -154,6 +156,17 @@ PER_PAGE = {
         # 04 の見出し（2026-12-19）
         ('<h3><span class="nb">みんなは，</span><span class="nb">どこから始める？</span></h3>',
          '<h3><span class="nb">研究室の取組み</span></h3>'),
+        # 上の4枚のカードの見出しを，01〜04 の見出しにそろえる（2026-12-20）
+        ('<span class="st">ばらばら</span>',
+         '<span class="st"><span class="nb">例：</span><span class="nb">見える世界から</span></span>'),
+        ('<span class="st">つなぐ</span>',
+         '<span class="st"><span class="nb">対象とする</span><span class="nb">研究技術</span></span>'),
+        ('<span class="st">動いた</span>',
+         '<span class="st"><span class="nb">例：</span><span class="nb">実現したい世界観</span></span>'),
+        ('<span class="st">みんながつくる</span>',
+         '<span class="st"><span class="nb">研究室の取組み</span></span>'),
+        ('（ばらばら → つなぐ → 動いた → どこから始める？）',
+         '（例：見える世界から → 対象とする研究技術 → 例：実現したい世界観 → 研究室の取組み）'),
         # 「パソコン → OS → ソフト」「AI社会 → AI社会のOS → 研究」の2行の図を削除（2026-12-19）
         ('  <div class="ana">' '\n'
          '      <div class="anr"><span class="anl">パソコン</span><span class="anp">CPU・メモリ・ディスク</span><span class="ana_">→</span><span class="anp os">OS</span><span class="ana_">→</span><span class="anp">ソフトが動く</span></div>' '\n'
@@ -198,6 +211,10 @@ PER_PAGE = {
     'index': [
         ('<ol class="steps"><li>知る</li><li>つくる</li><li>発表する</li><li>羽ばたく</li></ol>',
          '<ol class="steps"><li>OSを知る</li><li>研究をつくる</li><li>学会へ</li><li>社会へ</li></ol>'),
+        # 「しくみで知る」の4段階も，story1 の 01〜04 の見出しにそろえる（2026-12-20）
+        ('<ol class="steps"><li>ばらばら</li><li>つなぐ</li><li>動いた</li><li>どこから<wbr>始める？</li></ol>',
+         '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>対象とする<wbr>研究技術</li>'
+         '<li>例：<wbr>実現したい<wbr>世界観</li><li>研究室の<wbr>取組み</li></ol>'),
         ('<small>tkoita.github.io/nislab-pages</small>', '<small>tkoita.github.io/nislab-pages/v3</small>'),
         ('<p>ばらばらの力を，1つの「OS」にまとめると何が起きる？',
          '<p>分散している力や情報を，1つの「OS」にまとめると何が起きる？'),
