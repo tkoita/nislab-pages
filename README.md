@@ -7,7 +7,7 @@
 
 - しくみで知る（例：見える世界から → 対象とする研究技術 → 例：実現したい世界観 → 研究室の取組み）：https://tkoita.github.io/nislab-pages/story1.html
 - 物語で知る（洪水の夜，1人を見つけるまで）：https://tkoita.github.io/nislab-pages/story2.html
-- 4年間で知る（OSを知る → 研究をつくる → 学会へ → 社会へ）：https://tkoita.github.io/nislab-pages/story3.html
+- 4年間で知る（対象とする研究技術 → 応用例 → 研究発表 → 社会実装とその先）：https://tkoita.github.io/nislab-pages/story3.html
 
 どのページも，最初の画面は研究室紹介（ロゴと紹介動画）で，開くたびに10種類のデザインから1つがランダムに選ばれます（URLの末尾に `?d=3` のように1〜10を付けると，そのデザインに固定）．
 
