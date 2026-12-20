@@ -805,7 +805,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 -apple-system,
 .vw{margin:clamp(28px,4vw,56px) 0 0;padding:clamp(20px,3vw,36px);border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(170,195,255,.22);text-align:left}
 .vwHd{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:20px}
 .vwTag{font:800 13px/1 "Noto Sans JP",sans-serif;letter-spacing:.12em;color:#03060f;background:#fff;border-radius:980px;padding:8px 14px}
-.vwHd h4{margin:0;font:900 clamp(26px,3.4vw,44px)/1.25 "Noto Sans JP",sans-serif;color:#fff}
+.vwHd h4{flex-basis:100%;margin:0;font:900 clamp(26px,3.4vw,44px)/1.25 "Noto Sans JP",sans-serif;color:#fff}
 .vwBd{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
 @media (max-width:760px){.vwBd{grid-template-columns:1fr}}
 .vwSt{display:flex;flex-direction:column;gap:6px}
@@ -841,20 +841,20 @@ body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 -apple-system,
     <div><p class="lead">配属されたら，みんなは何をする？ AI社会のOSを知り，自分のテーマで研究をつくり，学会で発表し，社会へ．研究室での道のりを4つのステップで．</p></div><div class="eqx"><span class="eqTag">研究対象</span><div class="eqL"><span class="eqA"><span class="nb">AI社会のOS</span><small class="nb">（仕組み・システム）</small></span><span class="eqR"><span class="eqEq">＝</span><span class="eqB">分散システム</span></span></div></div>
   </div>
   <div class="vw" aria-label="研究スタンス">
-  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">見えないところにこそ，</span><span class="nb">研究の醍醐味がある．</span></h4></div>
+  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">すべてを支えるものは，</span><br><span class="nb">いつも目に見えない</span><span class="nb">ところにある．</span></h4></div>
   <div class="vwBd">
     <div class="vwSt" aria-hidden="true">
-      <div class="see">画面・アプリ<small>見える．移ろいやすい</small></div>
+      <div class="see">画面・アプリ<small>見える．だが，移ろう</small></div>
       <div class="inv">ミドルウェア<small>見えない</small></div>
       <div class="inv">OS<small>見えない</small></div>
       <div class="inv">ネットワーク<small>見えない</small></div>
-      <div class="cap"><span class="nb">色のついた見えない層を，</span><span class="nb">この研究室は探究し続けている</span></div>
+      <div class="cap"><span class="nb">色をつけた見えない層こそ，</span><span class="nb">この研究室が探究し続けている場所</span></div>
     </div>
     <div class="vwTx">
-      <p>NISLabの研究対象は，そのほとんどが目に見えません．OS，ミドルウェア，ネットワーク．いずれもあらゆるシステムやアプリケーションを根底から支えながら，その仕組みが画面に現れることはありません．</p>
-      <p>僕自身，小・中学生のころはゲームやCG，音の面白さに惹かれ，数多くのCGを制作しました．しかし，目に見えるものの価値は時代や人の評価によって決まり，時代とともに移ろいます．何が最も強く，学ぶに値するのか．考え抜いた末にたどり着いたのが，OSの層でした．1960年代に生まれたUNIXと，その系譜を継ぐLinuxは，AI時代の今もなお中核を担い続けています．</p>
-      <p>そして今，上位の層が多様化するほど，UNIXやLinuxから広がる分散システムの役割はますます大きくなっています．分散システムはOSと同じく表には現れませんが，自らの新しい発想と技術を存分に生かせる領域です．私たちはこれを「AI社会のOS」と位置づけて研究に取り組むとともに，社会で実際に動くシステムとしての開発を進めています．</p>
-      <p class="key"><span class="nb">見えない層を，</span><span class="nb">自らの手で考え，つくる．</span><br><span class="nb">そこにこそ，</span><span class="nb">研究の醍醐味があります．</span></p>
+      <p>NISLabが向き合ってきたのは，そのほとんどが目に見えないものです．OS，ミドルウェア，ネットワーク．いずれもあらゆるシステムとアプリケーションを根底で支えながら，その姿が画面に現れることは，まずありません．</p>
+      <p>僕自身，小・中学生のころはゲームやCG，音の面白さに心を奪われ，数多くのCGをつくりました．けれども，目に見えるものの価値は，時代と人の評価によって決まり，やがて移ろっていきます．本当に強いものは何か．学び続けるに値するものは何か．考え抜いた末にたどり着いたのが，OSという層でした．1960年代に生まれたUNIX，そしてその系譜を継ぐLinuxは，半世紀を超えた今，AIの時代にあってもなお中核を担い続けています．</p>
+      <p>そして今，上の層が多様になればなるほど，UNIXやLinuxから広がる分散システムの役割は，ますます大きくなっています．分散システムもまた，OSと同じく表舞台には現れません．しかしそこは，自らの新しい発想と技術を存分に試すことのできる，懐の深い領域です．僕たちはこれを「AI社会のOS」と位置づけ，研究にとどまらず，社会で実際に動くシステムとしての開発を進めています．</p>
+      <p class="key"><span class="nb">目には見えない層を，</span><span class="nb">自らの頭で考え，</span><span class="nb">自らの手でつくる．</span><br><span class="nb">その静かな営みにこそ，</span><span class="nb">研究の醍醐味があります．</span></p>
     </div>
   </div>
 </div>
