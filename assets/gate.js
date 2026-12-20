@@ -5,6 +5,8 @@
      - ほかのページ（story1〜3）：開いたときにポップアップ（とじれば，そのまま見られる）．左下に「学籍番号がまだです」の札
      - とじても NAG 秒たつと，またポップアップが出る（ページを移っても数え続ける．とじた時刻はタブを閉じるまで覚える）
    ・学籍番号は出席確認に使う．入口の入力欄とポップアップに「出席確認として使います．必ず入力を．」と目立たせて出す（2026-12-19）
+   ・入口の入力欄をもっと強調（2026-12-21）：上に黄色の帯，大きな入力欄とボタン（見た目は gate.css）．
+     まだ入れていないあいだ，入力欄が画面の外にあるときは，画面の下に「出席確認：学籍番号を入力」のボタンを出す（押すと入力欄へ移る）
    ・入れた番号はこのブラウザが覚える．受講生名簿（情報システム応用）の番号（H），TA の番号（HT），ためし用の T001〜T003 だけ通る．
      公開ページなので，番号そのものではなく「SALT＋学籍番号」の SHA-256 の先頭20桁だけを持つ
    ・閲覧情報の記録は assets/track.js（専用の記録シート「研究室紹介ページの閲覧ログ」へ送る）
@@ -154,6 +156,36 @@
       '<p class="vi-msg" aria-live="polite"></p>' +
       '<p class="vi-note">' + NOTE + '</p>';
     wire(slot.querySelector('.vi-in'), slot.querySelector('.vi-go'), slot.querySelector('.vi-msg'), inline, '入力欄');
+    callSet();
+  }
+
+  // 入口のページ：まだ入れていないあいだ，入力欄が画面の外にあるときは画面の下に「出席確認：学籍番号を入力」のボタン（2026-12-21）
+  // 押すと入力欄へスクロールして，入力欄にカーソルを置く．入力欄が見えているときと，入れたあとは出さない
+  var call = null, callReady = false, slotSeen = false, slotAbove = false;
+  function callSet(){
+    if (!slot || !callReady) return;
+    if (!call){
+      call = document.createElement('button');
+      call.type = 'button';
+      call.className = 'vg-call vc-off';
+      call.setAttribute('aria-label', '出席確認：学籍番号の入力欄へ移る');
+      call.innerHTML = '<span class="vc-tag">出席確認</span><span>学籍番号を入力</span><span class="vc-ar" aria-hidden="true">↓</span>';
+      call.addEventListener('click', function(){
+        try { slot.scrollIntoView({behavior: 'smooth', block: 'center'}); } catch(e) { slot.scrollIntoView(); }
+        setTimeout(function(){ var i = slot.querySelector('.vi-in'); if (i) { try { i.focus({preventScroll: true}); } catch(e) { i.focus(); } } }, 650);
+      });
+      document.body.appendChild(call);
+    }
+    call.querySelector('.vc-ar').textContent = slotAbove ? '↑' : '↓';
+    call.classList.toggle('vc-off', !!sid || slotSeen);
+  }
+  if (slot && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      var e = es[es.length - 1];
+      slotSeen = e.intersectionRatio >= 0.3;
+      slotAbove = e.boundingClientRect.top < 0;
+      callSet();
+    }, {threshold: [0, 0.3, 0.6, 1]}).observe(slot);
   }
 
   // 入口のページで，番号が入っていないまま先のページへ進もうとしたら止めてポップアップ（とじてから NAG 秒のあいだは止めない）
@@ -194,7 +226,9 @@
   if (SOFT){
     document.addEventListener('click', guard, true);
     inline();
-    if (saved && okForm(saved)) known(saved).then(function(ok){ if (ok){ sid = saved; inline(); } else store(KEY, ''); });
+    // 覚えている番号を確かめ終わってから，画面の下のボタンを出す（入れてある人に一瞬出ないように）
+    if (saved && okForm(saved)) known(saved).then(function(ok){ if (ok){ sid = saved; } else store(KEY, ''); callReady = true; inline(); });
+    else { callReady = true; callSet(); }
   } else if (saved && okForm(saved)) {
     known(saved).then(function(ok){
       if (ok){ sid = saved; tell('auto', 'ページ'); badge(); }

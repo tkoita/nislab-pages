@@ -49,17 +49,34 @@ html.vg-locked, html.vg-locked body{overflow:hidden;}
 .vg-inline .vi-ch{margin-left:auto;padding:5px 12px;font-size:12.5px;color:#EEF3FF;background:none;border:1px solid #6F7DA6;border-radius:7px;cursor:pointer;}
 @media(max-width:560px){.vg-inline .vi-in{flex:1 1 100%;}.vg-inline .vi-go{flex:1 1 auto;}.vg-inline .vi-ch{margin-left:0;}}
 @media print{.vg-inline{display:none!important;}}
-/* 出席確認（2026-12-19）：学籍番号は出席確認に使うので，まだ入れていないあいだは入力欄を目立たせる */
-.vg-inline.vg-need{padding:18px 20px;border:2px solid #FFCF3A;background:linear-gradient(180deg,rgba(255,207,58,.16),rgba(10,19,48,.92) 65%);animation:vg-pulse 2.4s ease-in-out infinite;}
-@keyframes vg-pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,207,58,.10),0 0 22px rgba(255,207,58,.16);}50%{box-shadow:0 0 0 7px rgba(255,207,58,.24),0 0 42px rgba(255,207,58,.36);}}
-@media (prefers-reduced-motion:reduce){.vg-inline.vg-need{animation:none;box-shadow:0 0 0 4px rgba(255,207,58,.18);}}
-.vg-inline .vi-att{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 4px;}
+/* 出席確認（2026-12-19）：学籍番号は出席確認に使うので，まだ入れていないあいだは入力欄を目立たせる
+   2026-12-21：もっと強調．上に黄色の帯（必須・出席確認として使います．必ず入力を．），太い黄色の枠と強い光，大きな入力欄とボタン */
+.vg-inline.vg-need{gap:12px 14px;padding:0 clamp(16px,2.2vw,26px) 20px;border:3px solid #FFCF3A;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,rgba(255,207,58,.14),rgba(6,11,31,.95) 55%);animation:vg-pulse 1.8s ease-in-out infinite;}
+@keyframes vg-pulse{0%,100%{box-shadow:0 0 0 5px rgba(255,207,58,.16),0 0 30px rgba(255,207,58,.28);}50%{box-shadow:0 0 0 11px rgba(255,207,58,.34),0 0 70px rgba(255,207,58,.55);}}
+@media (prefers-reduced-motion:reduce){.vg-inline.vg-need{animation:none;box-shadow:0 0 0 6px rgba(255,207,58,.28),0 0 40px rgba(255,207,58,.35);}}
+.vg-inline .vi-att{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 4px;}
 .vg-inline .vi-tag{padding:6px 14px;font-size:15px;font-weight:900;letter-spacing:.1em;color:#060B1F;background:#FFCF3A;border-radius:980px;}
 .vg-inline .vi-att b{font-size:clamp(19px,2.3vw,26px);font-weight:900;line-height:1.4;color:#FFE08A;}
 .vg-inline .vi-att b span{display:inline-block;}
-.vg-inline.vg-need .vi-l{font-size:17px;}
-.vg-inline.vg-need .vi-in{flex-basis:260px;padding:11px 14px;font-size:22px;border:2px solid #FFCF3A;}
-.vg-inline.vg-need .vi-in:focus{border-color:#FFE08A;box-shadow:0 0 0 3px rgba(255,207,58,.3);}
-.vg-inline.vg-need .vi-go{padding:12px 26px;font-size:17px;background:#FFCF3A;}
-.vg-inline.vg-need .vi-s{font-size:14px;color:#DBE3F8;}
+/* 黄色の帯（枠の上端いっぱい） */
+.vg-inline.vg-need .vi-att{flex-basis:calc(100% + 2 * clamp(16px,2.2vw,26px));box-sizing:border-box;margin:0 calc(-1 * clamp(16px,2.2vw,26px)) 6px;padding:clamp(12px,1.5vw,16px) clamp(16px,2.2vw,26px);background:#FFCF3A;}
+.vg-inline.vg-need .vi-att .vi-tag{padding:7px 16px;font-size:clamp(15px,1.5vw,18px);color:#FFCF3A;background:#060B1F;}
+.vg-inline.vg-need .vi-att b{font-size:clamp(21px,2.7vw,32px);color:#060B1F;}
+.vg-inline.vg-need .vi-l{font-size:clamp(18px,1.8vw,21px);color:#fff;}
+.vg-inline.vg-need .vi-in{flex:0 1 340px;padding:13px 16px;font-size:clamp(24px,2.4vw,30px);color:#fff;background:#03060F;border:3px solid #FFCF3A;border-radius:11px;}
+.vg-inline.vg-need .vi-in::placeholder{color:#5b6788;}
+.vg-inline.vg-need .vi-in:focus{border-color:#FFE08A;box-shadow:0 0 0 4px rgba(255,207,58,.38);}
+.vg-inline.vg-need .vi-go{padding:15px 34px;font-size:clamp(18px,1.8vw,21px);background:#FFCF3A;border-radius:11px;box-shadow:0 4px 18px rgba(255,207,58,.4);}
+.vg-inline.vg-need .vi-go:hover{background:#FFE08A;}
+.vg-inline.vg-need .vi-s{font-size:clamp(14px,1.4vw,16px);font-weight:700;color:#DBE3F8;}
+@media(max-width:560px){.vg-inline.vg-need .vi-in{flex:1 1 100%;}.vg-inline.vg-need .vi-go{flex:1 1 100%;}}
+/* 入力欄が画面の外にあるあいだ，画面の下に出す「出席確認：学籍番号を入力」のボタン（押すと入力欄へ移る．2026-12-21） */
+.vg-call{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));z-index:2147481000;display:flex;align-items:center;gap:10px;max-width:calc(100% - 24px);box-sizing:border-box;padding:12px 22px 12px 12px;font:900 clamp(15px,1.5vw,18px)/1.2 "M PLUS 1","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:#060B1F;background:#FFCF3A;border:0;border-radius:980px;box-shadow:0 10px 32px rgba(0,0,0,.5),0 0 0 5px rgba(255,207,58,.28);cursor:pointer;white-space:nowrap;transform:translate(-50%,0);transition:opacity .25s,transform .25s;}
+.vg-call:hover{background:#FFE08A;}
+.vg-call .vc-tag{padding:6px 12px;font-size:.85em;letter-spacing:.08em;color:#FFCF3A;background:#060B1F;border-radius:980px;}
+.vg-call .vc-ar{display:inline-block;font-size:1.15em;animation:vg-bob 1.1s ease-in-out infinite;}
+@keyframes vg-bob{0%,100%{transform:translateY(-2px);}50%{transform:translateY(4px);}}
+.vg-call.vc-off{opacity:0;pointer-events:none;transform:translate(-50%,24px);}
+@media (prefers-reduced-motion:reduce){.vg-call{transition:none;}.vg-call .vc-ar{animation:none;}}
+@media print{.vg-call{display:none!important;}}
 .vg-att{margin:-6px 0 12px;padding:9px 12px;font-size:15px;font-weight:900;line-height:1.5;color:#7A4A00;background:#FFF3D1;border:1px solid #E5A83B;border-radius:8px;}
