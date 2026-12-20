@@ -289,6 +289,30 @@ DESU = [
 ]
 DESU_USED = set()
 
+# 入口：学籍番号の入力欄のすぐ下に，この回の課題（2026-12-20）
+HW = '''<style>
+.hw{margin:0 0 clamp(20px,2.6vw,30px);padding:16px 20px 18px;border:1.5px solid rgba(143,211,234,.55);border-radius:14px;background:rgba(10,19,48,.86);color:#EEF3FF;font-family:var(--jp)}
+.hw-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}
+.hw-tag{padding:5px 16px;font-size:15px;font-weight:900;letter-spacing:.12em;color:#060B1F;background:#8FD3EA;border-radius:980px}
+.hw-hd b{font-size:clamp(16px,1.8vw,20px);font-weight:800}
+.hw-q{margin:0 0 14px;font-size:clamp(15px,1.65vw,18px);font-weight:700;line-height:1.8}
+.hw-dl{display:flex;flex-wrap:wrap;gap:10px 32px;margin:0}
+.hw-dl div{display:flex;align-items:baseline;gap:10px}
+.hw-dl dt{font-size:13px;font-weight:800;letter-spacing:.08em;color:#A9B6D9}
+.hw-dl dd{margin:0;font-size:clamp(15px,1.65vw,18px);font-weight:700}
+.hw-dl dd b{font-size:clamp(17px,1.9vw,21px);font-weight:900;color:#FFE08A}
+.hw a{color:#8FD3EA;text-underline-offset:3px}
+</style>
+  <section class="hw" aria-label="課題">
+    <div class="hw-hd"><span class="hw-tag">課題</span><b>レポート（A4用紙1枚程度）</b></div>
+    <p class="hw-q">今日の授業内容の感想とNISLab（小板・小比賀）で取り組んでみたいテーマと実現したい技術・社会についてA4用紙1枚程度にまとめよ．</p>
+    <dl class="hw-dl">
+      <div><dt>提出先</dt><dd>e-class（情報システム応用）</dd></div>
+      <div><dt>締切</dt><dd><b>12月25日（金）23:59</b></dd></div>
+    </dl>
+  </section>
+  '''
+
 # 差し込み（target の直前に入れる）
 INSERT_BEFORE = {
     # 小板の研究観：ページ最初の「AI社会のOSをつくる。」のすぐ下（4つのステップの前）に置き，位置づけを最初に見せる
@@ -297,7 +321,7 @@ INSERT_BEFORE = {
     'story2': [('<ol class="steps4" data-story="s2">', VIEW)],
     'story3': [('<ol class="steps4" data-story="s3">', VIEW),
                ('<div class="proj ">', LEGEND)],
-    'index': [],
+    'index': [('<h2 class="pick-h">どの入口から入る？</h2>', HW)],
 }
 
 
