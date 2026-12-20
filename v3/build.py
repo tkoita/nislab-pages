@@ -44,8 +44,9 @@ AW_NOTE = ('<p class="awNote">4つの力のどの研究も，受賞していま�
 
 # 小板の研究観（打合せで「入れてほしい」と言われた話．本人の言葉から）
 # 研究スタンスの文：大御所の深みのあるメッセージの調子に（2026-12-20）
+# 見出しに「とても強く，楽しい．」を足した（2026-12-21）
 VIEW = '''<div class="vw" aria-label="研究スタンス">
-  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">すべてを支えるものは，</span><br><span class="nb">いつも目に見えない</span><span class="nb">ところにある．</span></h4></div>
+  <div class="vwHd"><span class="vwTag">研究スタンス</span><h4><span class="nb">すべてを支えるものは，</span><br><span class="nb">いつも目に見えない</span><span class="nb">ところにある．</span><span class="nb">とても強く，楽しい．</span></h4></div>
   <div class="vwBd">
     <div class="vwSt" aria-hidden="true">
       <div class="see">画面・アプリ<small>見える．だが，移ろう</small></div>
