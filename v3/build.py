@@ -66,7 +66,7 @@ VIEW = '''<div class="vw" aria-label="研究スタンス">
 CSS = '''<style id="v3css">
 /* v3：2026-12-18 の打合せを受けた版 */
 /* しくみで知るの4枚のカード：見出しを 01〜04 の見出しにそろえて長くなったので，1行に収まる大きさに（2026-12-20） */
-.nl-story .steps4[data-story="s1"] .st{font-size:clamp(20px,1.8vw,26px)}
+.nl-story .steps4[data-story="s1"] .st,.nl-story .steps4[data-story="s2"] .st{font-size:clamp(20px,1.8vw,26px)}
 .pillar{max-width:40em;color:#fff}
 .pillar b{display:block;font-weight:900;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-bottom:2px}
 .c4lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 18px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(170,195,255,.22);font:700 14px/1.4 "Noto Sans JP",sans-serif;color:#dbe3f8}
@@ -124,7 +124,7 @@ CONCEPT = [
     ('<div><b>つなぐ</b><span>4つの力を1つにつなぐ</span></div>',
      '<div><b>連携</b><span>4つの力をネットワークでつなぐ</span></div>'),
     ('<div><b>集める</b><span>結果を集めて，答えにする</span></div>',
-     '<div><b>集約</b><span>結果を集めて，1つの答えにする</span></div>'),
+     '<div><b>判断</b><span>結果を集めて，1つの答えにする</span></div>'),  # 「集約」→「判断」（2026-12-20）
 ]
 
 # 研究対象の帯：右の列の小さな「AI社会のOS ＝ 分散システム」を，見出しの下に全幅で大きく力強く（2026-12-18 夜）
@@ -185,6 +185,20 @@ PER_PAGE = {
         ('<b>考える</b><em>AI</em>', '<b>推定</b><em>AI</em>'),
         ('<b>計算する</b><em>CLOUD</em>', '<b>計算</b><em>CLOUD</em>'),
         ('<b>とらえる</b><em>IoT</em>', '<b>計測</b><em>IoT</em>'),
+        # 01〜04 の見出しと上の4枚のカードを置き換え（2026-12-20）
+        ('<h3><span class="nb">洪水の夜，</span><span class="nb">屋根の上で。</span></h3>',
+         '<h3><span class="nb">例：</span><span class="nb">見える世界から</span></h3>'),
+        ('<h3><span class="nb">空から，</span><span class="nb">電波をとらえる。</span></h3>',
+         '<h3><span class="nb">IoTとCloud</span></h3>'),
+        ('<h3><span class="nb">AIと人の知恵で，</span><span class="nb">見つけた。</span></h3>',
+         '<h3><span class="nb">AIとCrowd</span></h3>'),
+        ('<h3><span class="nb">それを</span><span class="nb">動かしていたのが，</span><br><span class="nb gr">AI社会のOS。</span></h3>',
+         '<h3><span class="nb">研究室の取組み</span></h3>'),
+        ('<span class="st">その夜</span>',
+         '<span class="st"><span class="nb">例：</span><span class="nb">見える世界から</span></span>'),
+        ('<span class="st">空から</span>', '<span class="st"><span class="nb">IoTとCloud</span></span>'),
+        ('<span class="st">見つけた</span>', '<span class="st"><span class="nb">AIとCrowd</span></span>'),
+        ('<span class="st">その正体</span>', '<span class="st"><span class="nb">研究室の取組み</span></span>'),
     ],
     'story3': CONCEPT + EQ + [
         # 「知る・つくる・発表する・羽ばたく」はどの研究室でも言えるので，この研究室の言葉に
@@ -212,6 +226,10 @@ PER_PAGE = {
         ('<ol class="steps"><li>知る</li><li>つくる</li><li>発表する</li><li>羽ばたく</li></ol>',
          '<ol class="steps"><li>OSを知る</li><li>研究をつくる</li><li>学会へ</li><li>社会へ</li></ol>'),
         # 「しくみで知る」の4段階も，story1 の 01〜04 の見出しにそろえる（2026-12-20）
+        # 「物語で知る」の4段階も，story2 の 01〜04 の見出しにそろえる（2026-12-20）
+        ('<ol class="steps"><li>その夜</li><li>空から</li><li>見つけた</li><li>その正体</li></ol>',
+         '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>IoTと<wbr>Cloud</li>'
+         '<li>AIと<wbr>Crowd</li><li>研究室の<wbr>取組み</li></ol>'),
         ('<ol class="steps"><li>ばらばら</li><li>つなぐ</li><li>動いた</li><li>どこから<wbr>始める？</li></ol>',
          '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>対象とする<wbr>研究技術</li>'
          '<li>例：<wbr>実現したい<wbr>世界観</li><li>研究室の<wbr>取組み</li></ol>'),
