@@ -313,6 +313,14 @@ HW = '''<style>
   </section>
   '''
 
+# 3つのページの最後（研究室名の一行の直前）に，質問の連絡先（2026-12-20）
+ASK = '''<style>
+.nl-story .ask{box-sizing:border-box;width:calc(100% - 32px);max-width:680px;margin:48px auto 0;padding:16px 20px;text-align:center;font-size:clamp(16px,1.9vw,19px);font-weight:700;line-height:1.7;color:#EEF3FF;border:1.5px solid rgba(143,211,234,.5);border-radius:14px;background:rgba(10,19,48,.82)}
+.nl-story .ask a{color:#8FD3EA;text-underline-offset:3px;word-break:break-all}
+</style>
+<p class="ask">質問は <a href="mailto:tkoita@mail.doshisha.ac.jp">tkoita@mail.doshisha.ac.jp</a> まで</p>
+'''
+
 # 差し込み（target の直前に入れる）
 INSERT_BEFORE = {
     # 小板の研究観：ページ最初の「AI社会のOSをつくる。」のすぐ下（4つのステップの前）に置き，位置づけを最初に見せる
@@ -364,6 +372,8 @@ def build(name):
     for target, block in INSERT_BEFORE[name]:
         s = once(s, target, block + target, name)
     if name.startswith('story'):
+        # ページの最後に質問の連絡先（2026-12-20）
+        s = once(s, '<p class="foot">', ASK + '<p class="foot">', name)
         # 学会発表の件数の期間（2026-12-20）
         s = once(s, '<span>2026年度4月から（延べ・予定を含む）</span>', '<span>2026年4月から（延べ・予定を含む）</span>', name)
         # ブログ一覧の CSCE 2026 の日付を，写真の帯（2026.7）にそろえる（2026-12-20）
