@@ -125,7 +125,7 @@ CONCEPT = [
     ('<div><b>つなぐ</b><span>4つの力を1つにつなぐ</span></div>',
      '<div><b>連携</b><span>4つの力をネットワークでつなぐ</span></div>'),
     ('<div><b>集める</b><span>結果を集めて，答えにする</span></div>',
-     '<div><b>判断</b><span>結果を集めて，1つの答えにする</span></div>'),  # 「集約」→「判断」（2026-12-20）
+     '<div><b>判断</b><span>協働して答えを決める</span></div>'),  # 「集約」→「判断」，説明も（2026-12-20）
 ]
 
 # 研究対象の帯：右の列の小さな「AI社会のOS ＝ 分散システム」を，見出しの下に全幅で大きく力強く（2026-12-18 夜）
@@ -137,10 +137,10 @@ EQ = [('<div class="eq">AI社会のOS <em>＝</em> 分散システム</div></div
 PER_PAGE = {
     'story1': CONCEPT + EQ + [
         ('ばらばらの力を1つにまとめて動かす仕組みが「AI社会のOS」＝分散システム．それが社会の何を変えるのか，4つのステップで．',
-         '分散している力や情報を1つにまとめて動かす仕組み・システムが「AI社会のOS」＝分散システムである．'
-         'AIやIoTなど分散する要素が多くなるほど，見えないコアである分散システムに関する研究は非常に重要となる．'
-         'NISLab では，実社会の問題に対する分散システムの研究による解決を目指す．'
-         '絵に描いた餅ではなく，本当に使える強い研究に取り組んでいる．'),
+         '分散している力や情報を1つにまとめて動かす仕組み・システムが「AI社会のOS」＝分散システムです．'
+         'AIやIoTなど分散する要素が多くなるほど，見えないコアである分散システムに関する研究は非常に重要になります．'
+         'NISLab では，分散システムの研究で，実社会の問題を解決することを目指しています．'
+         '絵に描いた餅ではなく，本当に使える強い研究に取り組んでいます．'),
         ('<p>考える力はある．でも，学ぶデータも計算機も足りない</p>',
          '<p>推定する力はある．でも，学習データも計算機も足りない</p>'),
         ('<p>人の知恵はある．でも，システムに届かない</p>',
@@ -176,12 +176,14 @@ PER_PAGE = {
          ''),
     ],
     'story2': EQ + [
+        # 「平均誤差 約2.1m」は AI 位置推定の説明だけに（同じセクションで2回出ていた）（2026-12-20）
+        ('ドローンでの捜索時間（50m×50mの実験，平均誤差 約2.1m）．', 'ドローンでの捜索時間（50m×50mの実験）．'),
         ('<b>IoT とらえる</b>', '<b>IoT センシング</b>'),
         ('<b>CLOUD 集めて計算</b>', '<b>CLOUD 分散処理</b>'),
         ('<b>AI 考える</b>', '<b>AI 位置推定</b>'),
         ('<b>CROWD 人の知恵</b>', '<b>CROWD 行動を集める（クラウドソーシング）</b>'),
         ('<p>とらえる・計算する・考える・人が決める．4つの層を1つに重ねて動かす分散システム．',
-         '<p>センシング（IoT）・計算（CLOUD）・推定（AI）・人の判断（CROWD）．4つの層を1つに重ねて動かすのが分散システム．'),
+         '<p>この物語を動かしていたのは，センシング（IoT）・計算（CLOUD）・推定（AI）・人の判断（CROWD）の4つの層を1つに重ねる分散システム＝AI社会のOSです．'),
         ('<b>人が決める</b><em>CROWD</em>', '<b>人の判断</b><em>CROWD</em>'),
         ('<b>考える</b><em>AI</em>', '<b>推定</b><em>AI</em>'),
         ('<b>計算する</b><em>CLOUD</em>', '<b>計算</b><em>CLOUD</em>'),
@@ -190,15 +192,15 @@ PER_PAGE = {
         ('<h3><span class="nb">洪水の夜，</span><span class="nb">屋根の上で。</span></h3>',
          '<h3><span class="nb">例：</span><span class="nb">見える世界から</span></h3>'),
         ('<h3><span class="nb">空から，</span><span class="nb">電波をとらえる。</span></h3>',
-         '<h3><span class="nb">IoTとCloud</span></h3>'),
+         '<h3><span class="nb">IoTとCLOUD</span></h3>'),
         ('<h3><span class="nb">AIと人の知恵で，</span><span class="nb">見つけた。</span></h3>',
-         '<h3><span class="nb">AIとCrowd</span></h3>'),
+         '<h3><span class="nb">AIとCROWD</span></h3>'),
         ('<h3><span class="nb">それを</span><span class="nb">動かしていたのが，</span><br><span class="nb gr">AI社会のOS。</span></h3>',
          '<h3><span class="nb">研究室の取組み</span></h3>'),
         ('<span class="st">その夜</span>',
          '<span class="st"><span class="nb">例：</span><span class="nb">見える世界から</span></span>'),
-        ('<span class="st">空から</span>', '<span class="st"><span class="nb">IoTとCloud</span></span>'),
-        ('<span class="st">見つけた</span>', '<span class="st"><span class="nb">AIとCrowd</span></span>'),
+        ('<span class="st">空から</span>', '<span class="st"><span class="nb">IoTとCLOUD</span></span>'),
+        ('<span class="st">見つけた</span>', '<span class="st"><span class="nb">AIとCROWD</span></span>'),
         ('<span class="st">その正体</span>', '<span class="st"><span class="nb">研究室の取組み</span></span>'),
     ],
     'story3': CONCEPT + EQ + [
@@ -206,13 +208,13 @@ PER_PAGE = {
         ('<span class="st">知る</span><span class="ss">AI社会のOSを知る</span>',
          '<span class="st"><span class="nb">対象とする</span><span class="nb">研究技術</span></span><span class="ss">分散システムと4つの力</span>'),
         ('<span class="st">つくる</span><span class="ss">テーマを選んで，研究をつくる</span>',
-         '<span class="st"><span class="nb">応用例</span></span><span class="ss">自分のテーマを持ち込んでもいい</span>'),
+         '<span class="st"><span class="nb">応用例</span></span><span class="ss">6つの研究テーマの例</span>'),
         ('<span class="st">発表する</span><span class="ss">B3から学会へ</span>',
          '<span class="st"><span class="nb">研究発表</span></span><span class="ss">B3から，国内・海外の学会へ</span>'),
         ('<span class="st">羽ばたく</span><span class="ss">起業・就職，その先へ</span>',
          '<span class="st"><span class="nb">社会実装と</span><span class="nb">その先</span></span><span class="ss">研究から2社．そして就職</span>'),
         ('配属されたら，みんなは何をする？ AI社会のOSを知り，研究をつくり，学会で発表し，その先へ．',
-         '配属されたら，みんなは何をする？ AI社会のOSを知り，自分のテーマで研究をつくり，学会で発表し，社会へ．'),
+         '配属されたら，みんなは何をする？ 対象とする研究技術を知り，応用例を自分の手でつくり，学会で発表し，社会実装へ．'),
         ('<span class="nb">テーマを選んで，</span><span class="nb">研究をつくる。</span>',
          '<span class="nb">応用例</span>'),
         ('<p>OSの上で動く研究を，自分の手でつくる．たとえば，こんなテーマ．</p>',
@@ -234,8 +236,8 @@ PER_PAGE = {
         # 「しくみで知る」の4段階も，story1 の 01〜04 の見出しにそろえる（2026-12-20）
         # 「物語で知る」の4段階も，story2 の 01〜04 の見出しにそろえる（2026-12-20）
         ('<ol class="steps"><li>その夜</li><li>空から</li><li>見つけた</li><li>その正体</li></ol>',
-         '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>IoTと<wbr>Cloud</li>'
-         '<li>AIと<wbr>Crowd</li><li>研究室の<wbr>取組み</li></ol>'),
+         '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>IoTと<wbr>CLOUD</li>'
+         '<li>AIと<wbr>CROWD</li><li>研究室の<wbr>取組み</li></ol>'),
         ('<ol class="steps"><li>ばらばら</li><li>つなぐ</li><li>動いた</li><li>どこから<wbr>始める？</li></ol>',
          '<ol class="steps"><li>例：<wbr>見える<wbr>世界から</li><li>対象とする<wbr>研究技術</li>'
          '<li>例：<wbr>実現したい<wbr>世界観</li><li>研究室の<wbr>取組み</li></ol>'),
@@ -244,6 +246,48 @@ PER_PAGE = {
          '<p>分散している力や情報を，1つの「OS」にまとめると何が起きる？'),
     ],
 }
+
+# 文末をです・ます調にそろえる（2026-12-20）．本文の文だけを直し，見出し・図やカードの短い言葉・体言止めはそのまま
+DESU = [
+    # しくみで知る
+    ('洪水で，屋根の上に人が取り残された．どこにいる？ 力はそろっているのに，ばらばらのままでは届かない．',
+     '洪水で，屋根の上に人が取り残されました．どこにいるのでしょう？ 力はそろっているのに，ばらばらのままでは届きません．'),
+    ('AI社会のOSは，4つの力をまとめて研究を動かす．', 'AI社会のOSは，4つの力をまとめて研究を動かします．'),
+    ('実際に結果を出している．', '実際に結果を出しています．'),
+    ('4つの力のどこからでも始められる．入る場所を選べば，その先に学会・起業・就職がある．',
+     '4つの力のどこからでも始められます．入る場所を選べば，その先に学会・起業・就職があります．'),
+    # 物語で知る
+    ('研究室の4つの力がどう動くのかを見てみよう．', '研究室の4つの力がどう動くのかを見てみましょう．'),
+    ('スマホを握りしめた人がいる．でも，広い水の上で，どこにいるのか分からない．',
+     'スマホを握りしめた人がいます．でも，広い水の上で，どこにいるのか分かりません．'),
+    ('<span class="nb">時間がかかる．</span>', '<span class="nb">時間がかかります．</span>'),
+    ('水の中には入れない．救助を待つ人のスマホだけが，電波を出し続けている．',
+     '水の中には入れません．救助を待つ人のスマホだけが，電波を出し続けています．'),
+    ('ドローンが人の上を飛べる時代になった（', 'ドローンが人の上を飛べる時代になりました（'),
+    ('スマホのWi-Fi電波を拾う．電波の強さが，人の居場所の手がかりになる．',
+     'スマホのWi-Fi電波を拾います．電波の強さが，人の居場所の手がかりになります．'),
+    ('すぐに計算する．研究室では，割安だが止まることもあるクラウドを，止まりにくい時間帯で使う研究も（CSCE 2026）．',
+     'すぐに計算します．研究室では，割安ですが止まることもあるクラウドを，止まりにくい時間帯で使う研究もしています（CSCE 2026）．'),
+    ('VRで集めた人の避難行動の知恵を活かす．', 'VRで集めた人の避難行動の知恵を活かします．'),
+    ('人のいる場所を推定する．平均誤差は約2.1m．', '人のいる場所を推定します．平均誤差は約2.1mです．'),
+    ('人がどう逃げるかを集める（2日間で55人）．', '人がどう逃げるかを集めます（2日間で55人）．'),
+    ('防災のほかにも研究が動いている．', '防災のほかにも研究が動いています．'),
+    # 4年間で知る
+    ('配属されたら，みんなは何をする？', '配属されたら，みんなは何をするのでしょう？'),
+    ('1つの考え方でつながっている．4つの力をまとめて動かす分散システム＝AI社会のOS．</p>',
+     '1つの考え方でつながっています．4つの力をまとめて動かす分散システム＝AI社会のOSです．</p>'),
+    ('自分の研究テーマを決める．合同ゼミ2026には5学部・約70名が参加．',
+     '自分の研究テーマを決めます．合同ゼミ2026には5学部・約70名が参加しました．'),
+    ('自分の手でつくる．4つの力のどこから始めてもいいし，自分のやりたいテーマを持ち込んでもいい．たとえば，こんなテーマ．',
+     '自分の手でつくります．4つの力のどこから始めてもよく，自分のやりたいテーマを持ち込んでもかまいません．たとえば，こんなテーマです．'),
+    ('学会で発表する．B3で全国大会に出た先輩も．国内だけでなく，海外の国際会議へも．',
+     '学会で発表します．B3で全国大会に出た先輩もいます．国内だけでなく，海外の国際会議でも発表します．'),
+    ('2つのスタートアップが生まれた．', '2つのスタートアップが生まれました．'),
+    # 3つのページ共通（スタートアップの紹介）
+    ('<em>日本の農業を次の世代へPASS</em>する．', '<em>日本の農業を次の世代へPASS</em>します．'),
+    ('1人が手作業で組んでいた．', '1人が手作業で組んでいました．'),
+]
+DESU_USED = set()
 
 # 差し込み（target の直前に入れる）
 INSERT_BEFORE = {
@@ -268,6 +312,17 @@ def qr_svg(url):
     return f'<svg viewBox="0 0 {n} {n}" shape-rendering="crispEdges"><path d="{d}"/></svg>'
 
 
+def sort_cgal(m):
+    figs = re.findall(r'<figure class="cg">.*?</figure>', m.group(2), flags=re.S)
+    if ''.join(figs) != m.group(2):
+        raise SystemExit('cgal: 写真の帯の中に figure 以外のものがある')
+
+    def key(f):
+        y, mo = re.search(r'<span class="dt">(\d{4})\.(\d{1,2})</span>', f).groups()
+        return -(int(y) * 100 + int(mo))
+    return m.group(1) + ''.join(sorted(figs, key=key)) + m.group(3)
+
+
 def once(s, old, new, name):
     n = s.count(old)
     if n != 1:
@@ -285,6 +340,21 @@ def build(name):
     for target, block in INSERT_BEFORE[name]:
         s = once(s, target, block + target, name)
     if name.startswith('story'):
+        # 学会発表の件数の期間（2026-12-20）
+        s = once(s, '<span>2026年度4月から（延べ・予定を含む）</span>', '<span>2026年4月から（延べ・予定を含む）</span>', name)
+        # ブログ一覧の CSCE 2026 の日付を，写真の帯（2026.7）にそろえる（2026-12-20）
+        s = s.replace('<b>国際会議</b>2026.8</span><span class="oxtt">CSCE 2026（ラスベガス）でM2が発表</span>',
+                      '<b>国際会議</b>2026.7</span><span class="oxtt">CSCE 2026（ラスベガス）でM2が発表</span>')
+        # AGRI-PASS の CEO・CTO（2026-12-20）
+        s = once(s, '<li><b>CEO・CTO</b><span>研究室OB（博士課程在学中）</span></li>',
+                 '<li><b>CEO・CTO</b><span>研究室OB＋博士課程学生（D2）</span></li>', name)
+        # オープンラボの文言（2026-12-20）
+        s = once(s, '<span>（先行配属希望者は，</span><span><b>「早め」</b>に</span><span>小板 or 小比賀まで）</span>',
+                 '<span>（先行配属を希望する人は，</span><span><b>早め</b>に</span><span>小板・小比賀まで連絡を）</span>', name)
+        s = once(s, '<span class="oxPlT">場所</span>恵喜館KE116にて</div>', '<span class="oxPlT">場所</span>恵喜館KE116</div>', name)
+        s = once(s, '（予定） 恵喜館KE116にて">', '（予定） 恵喜館KE116">', name)
+        # 学会の写真の帯を，日付の新しい順に（同じ月はもとの順）（2026-12-20）
+        s = re.sub(r'(<div class="cgal[^"]*">)(.*?)(</div>)', sort_cgal, s, flags=re.S)
         # 紹介ムービーの説明文：社会に活かすことまで言う（2026-12-18）
         s = once(s, '<p>クラウド，クラウドソーシング，AI，IoT．いろんな力を集めて，今までにない大きな力を生み出す研究室です．</p>',
                  '<p>クラウド，クラウドソーシング，AI，IoT．いろんな力を集めて，今までにない新しい大きな力を生み出す研究室です．'
@@ -304,6 +374,11 @@ def build(name):
                  'KEYWORD：センサー（IoT）・計算機（CLOUD）・AI・人（CROWD）</p>', name)
         # QRコードを v3 のURLに
         s = re.sub(r'(<div class="code">)<svg.*?</svg>', lambda m: m.group(1) + qr_svg(URL), s, count=1, flags=re.S)
+    if name.startswith('story'):
+        for old, new in DESU:
+            if old in s:
+                s = s.replace(old, new)
+                DESU_USED.add(old)
     s = once(s, '</head>', '<meta name="robots" content="noindex">\n' + CSS + '</head>', name)
     (HERE / f'{name}.html').write_text(s, encoding='utf-8')
     # トップ（https://tkoita.github.io/nislab-pages/）にも同じ中身を書き出す（2026-12-19〜）
@@ -319,3 +394,6 @@ def build(name):
 if __name__ == '__main__':
     for n in ['index', 'story1', 'story2', 'story3']:
         build(n)
+    missing = [o for o, _ in DESU if o not in DESU_USED]
+    if missing:
+        raise SystemExit(f'です・ます調の置き換えが見つからない：{missing}')
