@@ -52,8 +52,7 @@ h1 .ln{display:block;width:max-content;max-width:100%;
   -webkit-background-clip:text;background-clip:text;color:transparent}
 .ready h1 .ln{animation:sheen 2.4s 1.2s cubic-bezier(.4,0,.2,1) both}
 @keyframes sheen{from{background-position:120% 0}to{background-position:0 0}}
-h1 .c{position:relative}
-h1 .c .r{position:absolute;left:0;top:0;color:var(--sky);opacity:.85;-webkit-text-fill-color:var(--sky);font-weight:700}
+h1 .c .r{position:absolute;color:var(--sky);opacity:.85;-webkit-text-fill-color:var(--sky);font-weight:700}
 h1 .c.wait .f{visibility:hidden}
 .lead{max-width:34em;margin:clamp(18px,2.4vw,26px) 0 0;font-size:clamp(16.5px,1.5vw,19px);color:#d7e0f7}
 .lead b{color:var(--ink);font-weight:800}
@@ -609,7 +608,7 @@ footer a{color:var(--sub);text-underline-offset:3px}
         const c = document.createElement('span'); c.className = 'c wait';
         const f = document.createElement('span'); f.className = 'f'; f.textContent = ch;
         const r = document.createElement('span'); r.className = 'r';
-        c.append(f, r); ln.append(c);
+        c.append(r, f); ln.append(c);
         cs.push({c, r, ch, at: 180 + idx * 70 + Math.random() * 120, set: /[A-Za-z0-9]/.test(ch) ? LAT : KANA}); idx++;
       }
     });

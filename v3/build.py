@@ -369,6 +369,12 @@ def build(name):
         j = s.index('</div>', i) + len('</div>')
         s = s[:j] + LEGEND + s[j:]
     if name == 'index':
+        # 見出し「AI社会のOSをつくる。」が iPhone（Safari）で消える件（2026-12-20）
+        # 文字を1字ずつ position:relative の span に包むと，Safari はグラデーション文字
+        # （background-clip:text）の切り抜きにその文字を含めず，透明のままになる．
+        # 1字ずつの span は位置指定なしにし，化ける文字（.r）は元の文字の直前に置いて重ねる
+        s = once(s, 'h1 .c{position:relative}\nh1 .c .r{position:absolute;left:0;top:0;', 'h1 .c .r{position:absolute;', name)
+        s = once(s, 'c.append(f, r); ln.append(c);', 'c.append(r, f); ln.append(c);', name)
         # 入口：研究室の柱をはっきり置く
         s = once(s, '</h1>', '</h1>\n    <p class="lead pillar"><b>研究室の柱は「分散システム」</b>'
                  'KEYWORD：センサー（IoT）・計算機（CLOUD）・AI・人（CROWD）</p>', name)
