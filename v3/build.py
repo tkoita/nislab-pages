@@ -289,7 +289,7 @@ DESU = [
 ]
 DESU_USED = set()
 
-# 入口：学籍番号の入力欄のすぐ下に，この回の課題（2026-12-20）
+# 入口：学籍番号の入力欄のすぐ上に，この回の課題（2026-12-20．最初は下に置いていた）
 HW = '''<style>
 .hw{margin:0 0 clamp(20px,2.6vw,30px);padding:16px 20px 18px;border:1.5px solid rgba(143,211,234,.55);border-radius:14px;background:rgba(10,19,48,.86);color:#EEF3FF;font-family:var(--jp)}
 .hw-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}
@@ -321,7 +321,7 @@ INSERT_BEFORE = {
     'story2': [('<ol class="steps4" data-story="s2">', VIEW)],
     'story3': [('<ol class="steps4" data-story="s3">', VIEW),
                ('<div class="proj ">', LEGEND)],
-    'index': [('<h2 class="pick-h">どの入口から入る？</h2>', HW)],
+    'index': [('<div class="vg-inline" data-vg-inline></div>', HW)],
 }
 
 
