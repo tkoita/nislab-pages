@@ -290,13 +290,14 @@ DESU = [
 ]
 DESU_USED = set()
 
-# 入口：学籍番号の入力欄のすぐ上に，この回の課題（2026-12-20．最初は下に置いていた）
+# 入口：学籍番号の入力欄のすぐ上に，この回の課題（2026-12-20．最初は下に置いていた．2026-12-29 に人間と情報システムⅡの課題に書き換え）
 HW = '''<style>
 .hw{margin:0 0 clamp(20px,2.6vw,30px);padding:16px 20px 18px;border:1.5px solid rgba(143,211,234,.55);border-radius:14px;background:rgba(10,19,48,.86);color:#EEF3FF;font-family:var(--jp)}
 .hw-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}
 .hw-tag{padding:5px 16px;font-size:15px;font-weight:900;letter-spacing:.12em;color:#060B1F;background:#8FD3EA;border-radius:980px}
 .hw-hd b{font-size:clamp(16px,1.8vw,20px);font-weight:800}
 .hw-q{margin:0 0 14px;font-size:clamp(15px,1.65vw,18px);font-weight:700;line-height:1.8}
+.hw-no{display:inline-block;color:#FFE08A;font-weight:900}
 .hw-dl{display:flex;flex-wrap:wrap;gap:10px 32px;margin:0}
 .hw-dl div{display:flex;align-items:baseline;gap:10px}
 .hw-dl dt{font-size:13px;font-weight:800;letter-spacing:.08em;color:#A9B6D9}
@@ -306,10 +307,10 @@ HW = '''<style>
 </style>
   <section class="hw" aria-label="課題">
     <div class="hw-hd"><span class="hw-tag">課題</span><b>レポート（A4用紙1枚程度）</b></div>
-    <p class="hw-q">今日の授業内容の感想とNISLab（小板・小比賀）で取り組んでみたいテーマと実現したい技術・社会についてA4用紙1枚程度にまとめよ．</p>
+    <p class="hw-q">本日の授業概要と感想，情シスで学びたいことをA4用紙1枚程度にまとめてe-classに提出すること．<span class="hw-no">今回はAI使用は厳禁とする．</span></p>
     <dl class="hw-dl">
-      <div><dt>提出先</dt><dd>e-class（情報システム応用）</dd></div>
-      <div><dt>締切</dt><dd><b>12月25日（金）23:59</b></dd></div>
+      <div><dt>提出先</dt><dd>e-class（人間と情報システムⅡ）</dd></div>
+      <div><dt>締切</dt><dd><b>1月10日（日）23:59</b></dd></div>
     </dl>
   </section>
   '''
