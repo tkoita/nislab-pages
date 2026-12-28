@@ -1,4 +1,4 @@
-/* 学籍番号の入口（情報システム応用．見た目は tkoita/Net 共通/live/viewgate.js と同じ）
+/* 学籍番号の入口（情報システム応用・人間と情報システムⅡ．見た目は tkoita/Net 共通/live/viewgate.js と同じ）
    ・どのページも中身は隠さない．学籍番号が入っていなければ，催促だけする（2026-12-17）
      - 入口のページ（index.html．data-vg-inline の場所がある）：「どの入口から入る？」の上に学籍番号の入力欄．
        入れないまま入口（story1〜3）へ進もうとするとポップアップ．「入れて進む」か「あとで（入れずに進む）」
@@ -7,7 +7,7 @@
    ・学籍番号は出席確認に使う．入口の入力欄とポップアップに「出席確認として使います．必ず入力を．」と目立たせて出す（2026-12-19）
    ・入口の入力欄をもっと強調（2026-12-21）：上に黄色の帯，大きな入力欄とボタン（見た目は gate.css）．
      まだ入れていないあいだ，入力欄が画面の外にあるときは，画面の下に「出席確認：学籍番号を入力」のボタンを出す（押すと入力欄へ移る）
-   ・入れた番号はこのブラウザが覚える．受講生名簿（情報システム応用）の番号（H），TA の番号（HT），ためし用の T001〜T003 だけ通る．
+   ・入れた番号はこのブラウザが覚える．受講生名簿の番号（情報システム応用＝H，人間と情報システムⅡ＝HN．2026-12-29），TA の番号（HT），ためし用の T001〜T003 だけ通る．
      公開ページなので，番号そのものではなく「SALT＋学籍番号」の SHA-256 の先頭20桁だけを持つ
    ・閲覧情報の記録は assets/track.js（専用の記録シート「研究室紹介ページの閲覧ログ」へ送る）
    ★ このファイルに閉じタグの文字列を書かないこと */
@@ -15,11 +15,13 @@
   var COURSE = 'ouyou', KEY = 'viewlog-sid-' + COURSE, NAGKEY = 'vg-nag-' + COURSE, SALT = 'nislab-pages|ouyou|';
   var TEST = ['T001', 'T002', 'T003'];
   var H = ["047dd2d6362931eb7c73", "0aea5354f136fa453f3e", "0ee20d8664d721b5c951", "11ba91fccc21f7287f21", "11c734a29a3c0740cd0b", "15c326ce1bea426198cf", "1c1854c12052732f9e00", "1c3dd8664be78043483c", "1caaefc95ba370d31391", "236f0f18f5802af69c73", "23950e15c0b8874a3d8b", "2fa9d544f693cabf842b", "306a2491337e5068eade", "32c6eab77b1978b6d73a", "33ba9de0f59a5024ae7b", "39cc1a725769b4cf023e", "3aa568f412a921b7e652", "4240073fbb2c5a19ea2e", "455dfcb327021e471c37", "48cdc2cb00c28927df6d", "491d3a1c9b274d090643", "492d2c89c75c972bf61a", "4b83bd48f8a7379a7be4", "51b5dd6b0f83bb3114c2", "57292ddd4622997028a6", "5afa9c0333a48d18d4ab", "5f2a18a29ce011957c72", "6023979030538911f1cc", "62b76ebab47faf695d93", "64130bdb71240dabc1ab", "64924dcb6c002bfbedda", "684be67067b466b08c12", "70611fb8b94ed11d3df9", "770c273d2deb45631ebe", "77c79922d2da693e613d", "80713da799d76b032951", "836c2a5adb2b7d1b9c41", "856746716195b717de9d", "8a9308d21937a714ff4c", "8f86a84686729b3313f6", "9517383bcab3b1a9c1ec", "980830f5c0e0dab52927", "9a2d7e6d278f19923fdf", "9f4d3dcd2a21d74e0f2b", "9f9d66e981881cbd4c4d", "a195965bd3cf6305a374", "a29119060cd3d67b9a61", "a399c89c50137f1c7b48", "a666120eef64c0022f54", "aad57e300ea99afdf964", "aad9c7f468cd10bb2fcb", "b09b810933ecd07419d6", "b5ae2ca1a7a81975b0a6", "ba107293d55f029f7873", "bae74c764205b908a5bd", "bb087b53adc3abbee592", "bbad853d8cf62c301fc9", "bf1ad67c691280a48992", "c28115c4e0540b3c0df7", "c893c6ed27fdf1718684", "cc3eb1486fb33d6bb2d2", "cd2ab16143117f9e90fe", "cf4fbd156dc090401cd4", "d2289259fba8e53f1586", "d528b7c11c367f6ea28b", "d5f19a0df23bac1f1bba", "d75526fb364e8c20b4b8", "d7f4d8e1b47c1f6242e7", "d8a97ac60a3c580bd67c", "e22441e2b07ea2f73ea3", "e5a9dc0496223de9f8cd", "f38c73e1bdf5f2dacadd", "f3bf414571daea9ccb0e", "f7410da9948ac3444541"];
-  // TA（受講生名簿にない人．4人．make_gate.py は H だけを作り直すので，ここはそのまま残る）
+  // 人間と情報システムⅡ（2026-12-29．make_gate.py --course ningen で作り直す）
+  var HN = ["00f1873b7603cf2be7ef", "03a9441247f7181f4f8c", "08d2568f39fcdded4103", "0957a968032b28cded9e", "108e4842483f11177c38", "17948ad5b3412caeae91", "1a0ea79a28c037ac75db", "1b64e9ff16ab652cc948", "1eeb7b5b86e6e9041a55", "29b935b3101bb71eca12", "2ac01f62ea49f65de8e4", "2b8d6bab13d5bacbc0e4", "2bfcd089e4ae900ce672", "320e0f7d6042f2d22301", "351d880728a7f23d46ce", "3b0c4c065e832128f94f", "3d63246bb6fa74528cc7", "3f04ea5f0332e07e438f", "3fe66db27f234e1dea1a", "4175aacacb2af9d370d5", "4240073fbb2c5a19ea2e", "4a1c6e8104f545dcbff0", "4d48aa3492b0183c07d9", "517809c5c48c5b9acb04", "5238df329d34999b543a", "52a632e00d70ca5d7408", "55c40d967a0bfcf1c460", "5db1d9830ac248f8b805", "5e8db0c2ce3d3394d8fc", "62eb8d4f9f29c3843f78", "65dec9ffc0f4f843e9ce", "65ea860903ab3a3b9147", "6bbeba95b12a691b18e3", "7035a477109fd7d53cfc", "73152c0d1366fa7fb7fa", "73a7eda7f52538e59c3e", "73b1c32fc7fdce20327b", "7916d1a99391d5fdd8c1", "79973039600eab281af7", "7abc49dad48a2148ff06", "7d4e8ceadb98caf41f30", "7d888c8147fbc07a3970", "7d8ff3a49bca35fc6b28", "8357a352329437c5d235", "87dea31e2a622c498652", "887fa47efafdce5d4f03", "894230a3cf8d53f70d66", "89b0862e780f49e13a66", "8ea2a31859f0db5342c8", "8ed42b0b408dee8fb142", "9134180beb9c19b01f80", "920fcc9137f280942461", "933862b7e5c8e03ca41c", "98a5737140d1fc9e97f1", "9ada95d046d167888109", "9d4619d036d59156af2a", "9e0305fa417d687fa5d9", "a5fd3b9b4f775021ad6a", "a9616ead77a2956c5b9b", "ab763149cdd5c609f8a7", "b20e72f7f401b0b44669", "b434d9ab673bdcf1cbfd", "b462f4f664b5340b4d9d", "c39130705d54e45fe224", "c653418bcda2d56dd557", "cadf63649741a3a1519e", "cd36dab5d441cf0efdad", "db73003bb1657b7982b1", "dc86cdd6b8b2b04e92ac", "de7e9f320538d1f2ffec", "dfc02dfa6aae63c8abac", "e0c3247cad927e8f6f3e", "e2e15a83616c97e17bd5", "e565cd200226a2f3a041", "e615ecabb2e90cbf33cc", "e6aef1fbfa3361e0efb5", "e6b0e9025e7069b1a4f0", "ed5cb649bb36ee653d99", "f3af3fa5cd8770759624", "f6ef5fc150b6449311ba", "f8bf5490deffff0c865e", "fac53bc9b23fc62fc096", "fc9a4defc1b86c5157db", "fcb64d4b84236e9a7210", "fcc4f23a55de6eea5867", "fea711c000d50a4e15fa"];
+  // TA（受講生名簿にない人．4人．make_gate.py は H・HN だけを作り直すので，ここはそのまま残る）
   var HT = ["11f6999d34cf261fbef6", "353b0d29787a54beaae2", "5023ec5d3d94312128be", "cc63da8052a33733afa9"];
   var NAG = 180;  // ポップアップをとじてから，また出るまでの秒数
   var NOTE = '<span class="vg-rec">このページの閲覧情報を記録します．</span>';
-  var NG = 'この学籍番号は 情報システム応用 の名簿にありません．打ち間違いがないか確かめてください';
+  var NG = 'この学籍番号は 情報システム応用・人間と情報システムⅡ の名簿にありません．打ち間違いがないか確かめてください';
   function store(k, v){ try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch(e) { return ''; } }
   function norm(x){
     return String(x || '').replace(/[０-９Ａ-Ｚａ-ｚ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
@@ -32,7 +34,7 @@
     if (!/^\d{8,10}$/.test(s)) return Promise.resolve(false);
     try {
       return crypto.subtle.digest('SHA-256', new TextEncoder().encode(SALT + s))
-        .then(function(b){ var h = hex(b).slice(0, 20); return H.indexOf(h) >= 0 || HT.indexOf(h) >= 0; });
+        .then(function(b){ var h = hex(b).slice(0, 20); return H.indexOf(h) >= 0 || HN.indexOf(h) >= 0 || HT.indexOf(h) >= 0; });
     } catch(e) { return Promise.resolve(false); }
   }
   var sid = '', gate = null, timer = 0, first = true, slot = document.querySelector('[data-vg-inline]'), SOFT = !!slot;
@@ -96,7 +98,7 @@
       '<div class="vg-t">学籍番号を入れてください</div>' +
       '<p class="vg-d">' + (to
         ? '先に進む前に，学籍番号を入れてください．入れると，そのまま' + (name ? '「' + esc(name) + '」' : '選んだページ') + 'が開きます．'
-        : '情報システム応用の受講生のためのページです．学籍番号を入れてください．') + '</p>' +
+        : '情報システム応用・人間と情報システムⅡの受講生のためのページです．学籍番号を入れてください．') + '</p>' +
       '<p class="vg-att">学籍番号は，出席確認として使います．必ず入力を．</p>' +
       '<label class="vg-l">学籍番号</label>' +
       '<input class="vg-in" inputmode="numeric" placeholder="1116240000" aria-label="学籍番号">' +
